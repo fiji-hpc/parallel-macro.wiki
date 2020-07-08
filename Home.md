@@ -1,1 +1,3 @@
-Welcome to the Ij1MPIWrapper wiki!
+# Welcome to the Parallel-Macro wiki!
+
+If you are a new user please read the [short guide] first.
