@@ -98,5 +98,6 @@ Wait for the job will be queued, run, and finally finish, you can see the state/
 ### Download the results
 One the job has finished running downloading the results will be enabled. Right-click on the job and click on the "Download result" menu item.
 
-For the next steps in using Parallel-Macro through HPC Workflow Manager, it is suggested to read [[ this article | https://imagej.net/HPC_Workflow_Manager]] in Fiji's wiki.
+## Next steps
+For the next steps in using Parallel-Macro through HPC Workflow Manager, it is suggested to read [[ this article | https://imagej.net/HPC_Workflow_Manager]] in Fiji's wiki. It explains step by step how to write a simple parallel macro script.
 
