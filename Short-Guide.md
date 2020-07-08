@@ -11,7 +11,7 @@ Select the type of the paradigm by selecting “HPCWorkflowJobManager” from th
  
 Select the option “WorkflowParadigm over ssh” this will use SSH to communicate with the remote cluster. The other option uses the [[HEAppE middleware | https://code.it4i.cz/ADAS/HEAppE/Middleware/-/wikis/home]] which can be used if it is installed and configured separately from HPC-Workflow-Manager and Parallel-Macro.
  
-Press the “Create” of the “New profile” subsection.
+Press the “Create” button found in the “New profile” subsection.
  
 A new window will open.
  
