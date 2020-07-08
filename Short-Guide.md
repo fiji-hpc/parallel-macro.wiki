@@ -1,11 +1,13 @@
 # A short guide for Parallel-Macro
 ## How to install Parallel-Macro
 First, install the plugins in the two Fiji installations needed. Follow the instructions in Parallel-Macro projects [[read me file | https://github.com/MKrumnikl/Ij1MPIWrapper/blob/master/README.md ]].
-## How to setup the paradigm for Parallel-Macro
+## How to set up the paradigm for Parallel-Macro
+### How to open Paradigm Profiles Manager
 First, open the “Paradigm Profiles Manager” from the menu of Fiji by selecting “Plugins > Scijava parallel > Paradigm Profiles Manager”.
 
 [[images/OpenParadigmProfileManager.png]]
 
+### How to create a new paradigm profile
 Then fill-out a name for example “cluster” in the text field of the “New profile” section.
 
 [[images/ShortGuideFigure1.png]]
@@ -35,6 +37,7 @@ In the HPC setting section it is important to note the following:
 * The remote working directory is on the cluster. Enter a path that you have all the rights. It will be created automatically if you have access.
 Once the information is correct press ok. The settings will be saved.
 
+### How to use the new paradigm profile
 Select the paradigm profile from the combo box in the “All profiles” section.
 
 [[images/ShortGuideFigure5.png]]
@@ -49,8 +52,10 @@ If correctly selected the name and type entered will be displayed in the “Sele
  
 Now the “Paradigm Profile Manager” window can be closed.
 
+If no changes to the settings are needed in the future you only need to create a paradigm profile once. The paradigm profile will be saved for future use.
+
 ## Using HPC Workflow Manager to start a new Macro workflow type job
-### Open the HPC Workflow Manger window
+### Open the HPC Workflow Manager window
 Select “Plugins > Multiview Reconstruction > HPC Workflow Manager”.
 
 [[images/OpenHpcWorkflowManager.png]]
