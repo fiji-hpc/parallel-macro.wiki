@@ -93,10 +93,20 @@ Once the files are uploaded the "Upload" column will display the value "Done" fo
 
 Right-click on the job and click on the "Start job" menu item.
 
+[[images/StartJob.png]]
+
 Wait for the job will be queued, run, and finally finish, you can see the state/status in the "Status" column.
+
+[[images/Status.png]]
 
 ### Download the results
 One the job has finished running downloading the results will be enabled. Right-click on the job and click on the "Download result" menu item.
+
+[[images/DownloadResult.png]]
+
+If a job is downloaded the column "Download" will have the value "Done".
+
+[[images/Downloaded.png]]
 
 ## Next steps
 For the next steps in using Parallel-Macro through HPC Workflow Manager, it is suggested to read [[ this article | https://imagej.net/HPC_Workflow_Manager]] in Fiji's wiki. It explains step by step how to write a simple parallel macro script.
