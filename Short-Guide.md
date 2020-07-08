@@ -14,7 +14,7 @@ Select the type of the paradigm by selecting “HPCWorkflowJobManager” from th
 
 [[images/ShortGuideFigure2.png]]
 
-Select the option “WorkflowParadigm over ssh” this will use SSH to communicate with the remote cluster. The other option uses the [[HEAppE middleware | https://code.it4i.cz/ADAS/HEAppE/Middleware/-/wikis/home]] which can be used if it is installed and configured separately from HPC-Workflow-Manager and Parallel-Macro.
+Select the option “WorkflowParadigm over ssh” this will use SSH to communicate with the remote cluster. The other option uses the [[HEAppE middleware | https://code.it4i.cz/ADAS/HEAppE/Middleware/-/wikis/home]] which can be used if it is installed and configured separately from HPC Workflow Manager and Parallel-Macro.
 
 [[images/ShortGuideFigure3.png]]
 
@@ -50,6 +50,7 @@ If correctly selected the name and type entered will be displayed in the “Sele
 Now the “Paradigm Profile Manager” window can be closed.
 
 ## Using HPC Workflow Manager to start a new Macro workflow type job
+### Open the HPC Workflow Manger window
 Select “Plugins > Multiview Reconstruction > HPC Workflow Manager”.
 
 [[images/OpenHpcWorkflowManager.png]]
@@ -57,18 +58,40 @@ Select “Plugins > Multiview Reconstruction > HPC Workflow Manager”.
 To create a new job right-click anywhere in the “HPC Workflow Manager” window and click on the “Create a new job” item.
 
 [[images/ShortGuideFigure8.png]]
- 
-A new window will open called “Create job”. Select the “Macro Execution” radio button from the “Workflow Type” section.
-Select the third radio button in the “Input data location” section, either type or browse for the file manually (by pressing the “Select” button next to the text field).
-In the “Node Configuration” section select the number of nodes, number of cores per node by pressing the up and down arrows in the numeric input field.
-Finally, enter the PBS queue or SLURM partition name depending on which scheduler is used in your cluster.
-The following is an example of Salomon of a job using 5 nodes and 24 cores per node running on the "qexp" queue of PBS Professional.
+
+### Create a new job
+A new window will open called “Create job”. 
 
 [[images/NewJob.png]]
 
+Perform the following steps:
+* Select the “Macro Execution” radio button from the “Workflow Type” section.
+* Select the third radio button in the “Input data location” section.
+* Either type or browse for the file manually (by pressing the “Select” button next to the text field).
+If you have not written a parallel Fiji macro script already, you can copy the directory of the [[this example | https://github.com/MKrumnikl/Ij1MPIWrapper/tree/master/src/main/resources/ExampleScripts/HelloWorld]] anywhere on your computer and select the "user.ijm" script.
+* In the “Node Configuration” section select the number of nodes, number of cores per node by pressing the up and down arrows in the numeric input field.
+* Finally, enter the PBS queue or SLURM partition name depending on which scheduler is used in your cluster.
+The following is an example of Salomon of a job using 5 nodes and 24 cores per node running on the "qexp" queue of PBS Professional.
 In case the SLURM Workload Manager is used, you need to replace the default text of the “PBS queue or SLURM partition” with the desired SLURM partition. A frequent choice is “batch”.
 
 [[images/ShortGuideFigure9.png]]
+
+Press the "Create" button. This will close the "Create Job" window. A new job will appear on the list of jobs.
+
+### Upload job files
+
+Right-click on the job and click on the "Upload data" menu item. 
+
+Once the files are uploaded the "Upload" column will display the value "Done" for the job.
+
+### Start job
+
+Right-click on the job and click on the "Start job" menu item.
+
+Wait for the job will be queued, run, and finally finish, you can see the state/status in the "Status" column.
+
+### Download the results
+One the job has finished running downloading the results will be enabled. Right-click on the job and click on the "Download result" menu item.
 
 For the next steps in using Parallel-Macro through HPC Workflow Manager, it is suggested to read [[ this article | https://imagej.net/HPC_Workflow_Manager]] in Fiji's wiki.
 
