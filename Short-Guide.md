@@ -1,4 +1,4 @@
-# A short guide of Parallel-Macro
+# A short guide for Parallel-Macro
 ## How to install Parallel-Macro
 First install the plugins in the two Fiji installations needed. Follow the instructions in https://github.com/MKrumnikl/Ij1MPIWrapper/blob/master/README.md 
 ## How to setup the paradigm for Paralell-Macro
@@ -9,7 +9,7 @@ Then fill-out a name for example “cluster” in the text field of the “New p
  
 Select the type of the paradigm by selecting “HPCWorkflowJobManager” from the selection box in the middle of the “New profile” section.
  
-Select the option “WorkflowParadigm over ssh” this will use SSH to communicate with the remote cluster. The other option uses the HEAppE middleware which can be used if it is installed and configured separately from HPC-Workflow-Manager and Parallel-Macro.
+Select the option “WorkflowParadigm over ssh” this will use SSH to communicate with the remote cluster. The other option uses the [[HEAppE middleware | https://code.it4i.cz/ADAS/HEAppE/Middleware/-/wikis/home]] which can be used if it is installed and configured separately from HPC-Workflow-Manager and Parallel-Macro.
  
 Press the “Create” of the “New profile” subsection.
  
