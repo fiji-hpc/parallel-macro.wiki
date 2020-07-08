@@ -35,7 +35,7 @@ In the HPC setting section it is important to note the following:
 * The remote working directory is on the cluster. Enter a path that you have all the rights. It will be created automatically if you have access.
 Once the information is correct press ok. The settings will be saved.
 
-Select the profile from the combo box in the “All profiles” section.
+Select the paradigm profile from the combo box in the “All profiles” section.
 
 [[images/ShortGuideFigure5.png]]
  
@@ -59,9 +59,9 @@ To create a new job right-click anywhere in the “HPC Workflow Manager” windo
 [[images/ShortGuideFigure8.png]]
  
 A new window will open called “Create job”. Select the “Macro Execution” radio button from the “Workflow Type” section.
-Select the third radio button in the “Input data location” section, either type of browse for the file manually (by pressing the “Select” button next to the text field).
+Select the third radio button in the “Input data location” section, either type or browse for the file manually (by pressing the “Select” button next to the text field).
 In the “Node Configuration” section select the number of nodes, number of cores per node by pressing the up and down arrows in the numeric input field.
-Finally, enter the PBS queue or SLURM partition name depending on what on use.
+Finally, enter the PBS queue or SLURM partition name depending on which scheduler is used in your cluster.
 The following is an example of Salomon of a job using 5 nodes and 24 cores per node running on the "qexp" queue of PBS Professional.
 
 [[images/NewJob.png]]
