@@ -1,0 +1,49 @@
+# A short guide of Parallel-Macro
+## How to install Parallel-Macro
+First install the plugins in the two Fiji installations needed. Follow the instructions in https://github.com/MKrumnikl/Ij1MPIWrapper/blob/master/README.md 
+## How to setup the paradigm for Paralell-Macro
+First open the “Paradigm Profiles Manager” from the menu of Fiji by selecting “Plugins > Scijava parallel > Paradigm Profiles Manager”.
+ 
+
+Then fill-out a name for example “cluster” in the text field of the “New profile” section.
+ 
+Select the type of the paradigm by selecting “HPCWorkflowJobManager” from the selection box in the middle of the “New profile” section.
+ 
+Select the option “WorkflowParadigm over ssh” this will use SSH to communicate with the remote cluster. The other option uses the HEAppE middleware which can be used if it is installed and configured separately from HPC-Workflow-Manager and Parallel-Macro.
+ 
+Press the “Create” of the “New profile” subsection.
+ 
+A new window will open.
+ 
+Fill-out the connection details.
+The username and the key file (public certificate) and/or password are the ones of the system that you are connecting to. In the example of the picture they are the credentials to connect to the Salomon supercomputer.
+In the HPC setting section it is important to note the following:
+* You can use any Fiji installation in the remote machine that you would normally have access to if you connected using SSH normally.
+* The remote command is the executable of Fiji in the directory specified previously.
+* The working directory is local, you need to create one before.
+* The remote working directory is on the cluster. Enter a path that you have all the rights. It will be created automatically if you have access.
+Once the information is correct press ok. The settings will be saved.
+
+Select the profile from the combo box in the “All profiles” section.
+ 
+Press the Select button.
+ 
+
+If correctly selected the name and type entered will be displayed in the “Selected profile” section.
+ 
+Now the “Paradigm Profile Manager” window can be closed. 
+Select “Plugins > Multiview Reconstruction > HPC Workflow Manager”.
+ 
+To create a new job right-click anywhere in the “HPC Workflow Manager” window and click on the “Create a new job” item.
+ 
+A new window will open called “Create job”. Select the “Macro Execution” radio button from the “Workflow Type” section.
+Select the third radio button in the “Input data location” section, either type of browse for the file manually (by pressing the “Select” button next to the text field).
+In the “Node Configuration” section select the number of nodes, number of cores per node by pressing the up and down arrows in the numeric input field.
+Finally enter the PBS queue or SLURM partition name depending on what on use.
+The following is an example on Salomon of a job using 5 nodes and 24 cores per node running on the qexp queue of PBS Professional.
+ 
+In case the SLURM Workload Manager is used replace the default text of the “PBS queue or SLURM partition” with the desired SLURM partition. A frequent choice is “batch”.
+ 
+
+For the next steps in using HPC Workflow Manager this article https://imagej.net/HPC_Workflow_Manager in Fiji wiki is suggested.
+
