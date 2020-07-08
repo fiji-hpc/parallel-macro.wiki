@@ -108,6 +108,10 @@ If a job is downloaded the column "Download" will have the value "Done".
 
 [[images/Downloaded.png]]
 
+See the results by opening the job's subdirectory. Right-click the job and click on the "Open job subdirectory" menu button.
+
+[[images/JobSubdirectory.png]]
+
 ## Next steps
 For the next steps in using Parallel-Macro through HPC Workflow Manager, it is suggested to read [[ this article | https://imagej.net/HPC_Workflow_Manager]] in Fiji's wiki. It explains step by step how to write a simple parallel macro script.
 
