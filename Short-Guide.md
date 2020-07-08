@@ -31,7 +31,9 @@ Press the Select button.
 
 If correctly selected the name and type entered will be displayed in the “Selected profile” section.
  
-Now the “Paradigm Profile Manager” window can be closed. 
+Now the “Paradigm Profile Manager” window can be closed.
+
+## Using HPC Workflow Manager to start a new Macro workflow type job
 Select “Plugins > Multiview Reconstruction > HPC Workflow Manager”.
  
 To create a new job right-click anywhere in the “HPC Workflow Manager” window and click on the “Create a new job” item.
