@@ -3,7 +3,7 @@
 First install the plugins in the two Fiji installations needed. Follow the instructions in Parallel-Macro projects [[read me file | https://github.com/MKrumnikl/Ij1MPIWrapper/blob/master/README.md ]].
 ## How to setup the paradigm for Paralell-Macro
 First open the “Paradigm Profiles Manager” from the menu of Fiji by selecting “Plugins > Scijava parallel > Paradigm Profiles Manager”.
-
+[[images/ShortGuideFigure1.png]]
 Then fill-out a name for example “cluster” in the text field of the “New profile” section.
  
 Select the type of the paradigm by selecting “HPCWorkflowJobManager” from the selection box in the middle of the “New profile” section.
