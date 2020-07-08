@@ -67,7 +67,8 @@ The following is an example of Salomon of a job using 5 nodes and 24 cores per n
 [[images/NewJob.png]]
 
 In case the SLURM Workload Manager is used, you need to replace the default text of the “PBS queue or SLURM partition” with the desired SLURM partition. A frequent choice is “batch”.
- 
 
-For the next steps in using HPC Workflow Manager reading [[ this article | https://imagej.net/HPC_Workflow_Manager]] in Fiji wiki is suggested.
+[[images/ShortGuideFigure9.png]]
+
+For the next steps in using Parallel-Macro through HPC Workflow Manager, it is suggested to read [[ this article | https://imagej.net/HPC_Workflow_Manager]] in Fiji's wiki.
 
