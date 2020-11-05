@@ -29,7 +29,7 @@ The username and the key file (public certificate) and/or password are the ones 
 In the HPC setting section it is important to note the following:
 * You can use any Fiji installation in the remote machine that you would normally have access to if you connected using SSH normally.
 * The remote command is the executable of Fiji in the directory specified previously.
-* The working directory is local, you need to create one before.
+* The working directory is local, you need to create one as it is not automatically created.
 * The remote working directory is on the cluster. Enter a path that you have all the rights. It will be created automatically if you have access.
 Once the information is correct press ok. The settings will be saved.
 
