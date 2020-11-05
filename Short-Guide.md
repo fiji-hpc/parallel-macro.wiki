@@ -7,6 +7,8 @@ Follow each part in the following order:
 
 1. [[ Using HPC Workflow Manager to start a new Macro workflow type job | Using-HPC-Workflow-Manager-to-start-a-new-Macro-workflow-type-job ]]
 
+1. [[ How to write a parallel Macro | How-to-write-a-parallel-Macro]]
+
 ## Next steps
 For the next steps in using Parallel-Macro through HPC Workflow Manager, it is suggested to read [[ this article | https://imagej.net/HPC_Workflow_Manager]] in Fiji's wiki. It explains step by step how to write a simple parallel macro script.
 
