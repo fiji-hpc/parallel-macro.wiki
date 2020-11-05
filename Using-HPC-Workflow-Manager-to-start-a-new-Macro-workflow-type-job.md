@@ -18,9 +18,8 @@ Perform the following steps:
 * Either type the path or browse for the file manually (by pressing the “Select” button next to the text field).
 If you have not written a parallel Fiji macro script already, you can copy the directory of the [[this example | https://github.com/MKrumnikl/Ij1MPIWrapper/tree/master/src/main/resources/ExampleScripts/HelloWorld]] anywhere on your computer and select the "user.ijm" script.
 * In the “Node Configuration” section, select the number of nodes, number of cores per node by pressing the up and down arrows in the numeric input field.
-* Finally, enter the PBS queue or SLURM partition name depending on which scheduler is used in your cluster.
-The following is an example of Salomon of a job using 5 nodes and 24 cores per node running on the "qexp" queue of PBS Professional.
-In case the SLURM Workload Manager is used, you need to replace the default text of the “PBS queue or SLURM partition” with the desired SLURM partition. A frequent choice is “batch”.
+* The PBS queue or SLURM partition name is detected automatically depending on which scheduler is used in your cluster. Change it only if you want to use a different queue or partition than the default qexp or batch.
+The following is an example of a job running on Salomon using 5 nodes and 24 cores per node running on the "qexp" queue of PBS Professional.
 
 [[images/ShortGuideFigure9.png]]
 
@@ -43,7 +42,7 @@ Right-click on the job and click on the "Start job" menu item.
 
 [[images/StartJob.png]]
 
-Wait for the job will be queued, run, and finally finish, you can see the state/status in the "Status" column.
+Wait for the job to be queued, run, and finally finish, you can see the state/status in the "Status" column.
 
 [[images/Status.png]]
 
