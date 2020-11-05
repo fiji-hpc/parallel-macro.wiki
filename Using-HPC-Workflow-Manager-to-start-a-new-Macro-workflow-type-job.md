@@ -1,4 +1,3 @@
-# Using HPC Workflow Manager to start a new Macro workflow type job
 ## Open the HPC Workflow Manager window
 Select “Plugins > Multiview Reconstruction > HPC Workflow Manager”.
 
