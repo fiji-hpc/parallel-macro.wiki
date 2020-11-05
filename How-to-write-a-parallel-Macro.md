@@ -1,0 +1,98 @@
+### Simple greeting example
+
+Let's write a simple “greeting” Macro script where each node will greet the rest with a print message and wait for the rest to greet it as well. Then it will announce its departure and end. No node should finish before all of them have introduced themselves. Let’s start:
+
+First, we can write a serial version:
+``` java
+print("The greeting program.");
+print("Hello I am a single node.");
+print("Bye, from the only node.");
+```
+
+Now let’s parallelize this by adding a call to `parInit()` at the beginning in order to start the parallel execution of the program. We must also add a call to `parFinalize()` at the end of our program to stop the parallelization. The code should now look like this:
+
+``` java
+parInit();
+  print("The greeting program.");
+  print("Hello I am a single node.");
+  print("Bye, from the only node.");
+parFinalize();
+```
+
+Very well, our program is now parallelized. However, the messages no longer make sense.
+
+We should get the id of the node and print it instead as well as the total number of the nodes (just for fun).
+
+To get the id of the node (that is its rank) we must call `parGetRank()`.
+``` java
+parInit();  
+  myRank = parGetRank();
+  if (myRank == 0){
+    print("The greeting program.");
+  }
+  print("Hello I am node number: "+myRank);
+  print("Bye, from node number: "+myRank);
+parFinalize();
+```
+
+Notice that we also nested the first `print()` in an if statement comparing the rank with the first one (0), this is done in order to print this message only once.
+
+You may choose any rank of the available nodes, it is not necessary to use the first one although it is the convention. You may run the script with a different amount of nodes in the future and the only rank that is guaranteed to exist is zero (0), this is because there will always be at least one node executing the script and it will have rank zero (0) assigned to it. Thus, the code surrounded in the if statement with rank zero will always be executed and executed by only one node.
+
+To greet all of the nodes let’s add the total number of nodes used to run the script (size) as well by calling get size `parGetSize()`. Add the following line after getting the rank to get the size:
+``` java
+size = parGetSize();
+```
+
+And modify the first print to read:
+
+``` java
+print("Hello to all "+size+" nodes. I am node number: "+myRank);
+```
+
+Very well, our program is now parallelized. Unfortunately, it is incorrect.
+
+If you run it enough times you will notice that sometimes a node will “depart” before all of them give their greetings. This is because some nodes may execute their code faster or slower, there is no guaranty that each line will execute at the same time, or which one will execute first between nodes.
+
+For example, if there are two (2) nodes the redirected output in the “Other output” tab could look like this:
+
+``` text
+The greeting program.
+Hello I am node number: 1
+Bye, form node number: 1
+Hello I am node number: 0
+Bye, from node number: 0
+```
+
+To correct this we will put a barrier to the flow of the execution of the code.
+
+Any node that calls this function will stop until every node has also called this function.
+
+Do this by adding calling `parBarrier()` below the greeting and above the announcement of the departure of the node.
+
+``` java
+print("Hello I am node number: "+myRank);
+parBarrier();
+print("Bye, from node number: "+myRank);
+```
+
+The script will run correctly now, for example for three (3) nodes the following output may be printed:
+
+``` text
+Hello I am node number: 1
+Hello I am node number: 3
+Hello I am node number: 0
+Bye, form node number: 3
+Bye, from node number: 0
+Bye, from node number: 1
+```
+
+Which is correct. Now let us imagine that node number one (1) and only node number one (1) brought with it a cake. And wants to share that information by printing it. You can have code executed in only specific nodes by using an if statement and comparing the rank like so:
+
+``` java
+if(myRank == 1){
+  print("I brought the cake.");
+}
+```
+
+Add the above snippet anywhere in the parallel region (that is between `parInit()` and `parFinalize()`) and before calling `parBarrier()`. 
