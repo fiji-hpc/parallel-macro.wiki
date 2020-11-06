@@ -86,13 +86,6 @@ Bye, form node number: 3
 Bye, from node number: 0
 Bye, from node number: 1
 ```
+Which is correct.
 
-Which is correct. Now let us imagine that node number one (1) and only node number one (1) brought with it a cake. And wants to share that information by printing it. You can have code executed in only specific nodes by using an if statement and comparing the rank like so:
-
-``` java
-if(myRank == 1){
-  print("I brought the cake.");
-}
-```
-
-Add the above snippet anywhere in the parallel region (that is between `parInit()` and `parFinalize()`) and before calling `parBarrier()`. 
+Congratulations, you have learned the basics of parallelizing a Macro.
