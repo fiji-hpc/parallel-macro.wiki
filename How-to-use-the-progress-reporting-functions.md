@@ -1,0 +1,131 @@
+Let's assume that we have recorded a macro that consists of three very slow image operations.
+
+``` java
+imageOperation1();
+imageOperation2();
+imageOperation3(); 
+```
+
+In order to guaranty that the image operations take a long time in any system we are going to use the `wait();` function. Create `imageOperation1`, `imageOperation2`, `imageOperation3` like this:
+
+``` java
+function imageOperation1() {
+  wait(5000); // wait 5 seconds
+}
+```
+
+Often image operations need to be performed on a set of images. Let us assume we need to apply these image operations to 120 images.
+
+``` java
+images = 120
+for (i = 0; i < images; i++) {
+  imageOperation1();
+  imageOperation2();
+  imageOperation3();
+}
+```
+
+`120 images * 3 operations * 5 seconds/operation = 1800 seconds = 30 minutes`
+
+As you can see Macro scripts can take a lot of time to finish.
+
+We need a way to report progress. 
+
+Fortunately, Parallel Macro makes this possible.
+
+Add `parInit();` in the beginning of the Macro and `parFinalize();` at the very end of the Macro.
+
+Now we will split the operations into tasks. The user determines the split as desired.
+
+First we need to set descriptions to the tasks.
+
+Add the following lines after `parInit();` to define the three tasks:
+
+``` java
+parAddTask("First op");
+parAddTask("Second op");
+parAddTask("Third op");
+```
+
+You must report all the tasks before you start changing their progress. to do this you need to add `parReportTasks()` after all desired tasks have been added and before you change the progress of any task.
+
+The Macro should now look like this:
+
+``` java
+parInit();
+  parAddTask("First op");
+  parAddTask("Second op");
+  parAddTask("Third op");
+  
+  images = 120
+  for (i = 0; i < images; i++) {
+    imageOperation1();
+    imageOperation2();
+    imageOperation3();
+  }
+parFinalize();
+```
+
+Add calls to `parReportProgress();` for each task to change the progress.
+Tasks have an autoincremented id starting from zero (0).
+
+``` java
+parInit();
+  parAddTask("First op");
+  parAddTask("Second op");
+  parAddTask("Third op");
+  
+  images = 120
+  for (i = 0; i < images; i++) {
+    imageOperation1();
+    parReportProgress(0, i/images);
+    imageOperation2();
+    parReportProgress(1, i/images);
+    imageOperation3();
+    parReportProgress(2, i/images);
+  }
+parFinalize();
+```
+
+To make the program more easily readable store the id of the tasks into variables like this:
+
+``` java
+parInit();
+  task1 = parAddTask("First op");
+  task2 = parAddTask("Second op");
+  task3 = parAddTask("Third op");
+  
+  images = 120
+  for (i = 0; i < images; i++) {
+    imageOperation1();
+    parReportProgress(task1, i/images);
+    imageOperation2();
+    parReportProgress(task2, i/images);
+    imageOperation3();
+    parReportProgress(task3, i/images);
+  }
+parFinalize();
+```
+
+Because in Macro numbers are double and the progress is integer you may want to set the progress to 100 once it is done to prevent setting the progress to 99 which can be confusing as it is not possible to tell if it was a rounding error or the task finished successfully.
+
+``` java
+parInit();
+  task1 = parAddTask("First op");
+  task2 = parAddTask("Second op");
+  task3 = parAddTask("Third op");
+  
+  images = 120
+  for (i = 0; i < images; i++) {
+    imageOperation1();
+    parReportProgress(task1, i/images);
+    imageOperation2();
+    parReportProgress(task2, i/images);
+    imageOperation3();
+    parReportProgress(task3, i/images);
+  }
+  parReportProgress(task1, i/images);
+  parReportProgress(task2, i/images);
+  parReportProgress(task3, i/images);
+parFinalize();
+```
