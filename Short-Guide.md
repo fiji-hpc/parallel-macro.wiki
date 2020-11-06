@@ -13,6 +13,3 @@ Follow each part in the following order:
 
 1. [[ How to use the progress reporting functions | How-to-use-the-progress-reporting-functions]]
 
-## Next steps
-For the next steps in using Parallel-Macro through HPC Workflow Manager, it is suggested to read [[ this article | https://imagej.net/HPC_Workflow_Manager]] in Fiji's wiki. It explains step by step how to write a simple parallel macro script.
-
