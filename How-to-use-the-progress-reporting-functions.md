@@ -6,7 +6,7 @@ imageOperation2();
 imageOperation3(); 
 ```
 
-In order to guaranty that the image operations take a long time in any system we are going to use the `wait();` function. Create `imageOperation1`, `imageOperation2`, `imageOperation3` like this:
+In order to guaranty that the "image operations" take a long time in any system we are going to use the `wait();` function. Create `imageOperation1`, `imageOperation2` and `imageOperation3` like this:
 
 ``` java
 function imageOperation1() {
@@ -14,7 +14,7 @@ function imageOperation1() {
 }
 ```
 
-Often image operations need to be performed on a set of images. Let us assume we need to apply these image operations to 120 images.
+Often image operations need to be performed on a set of images. Let's assume we need to apply these image operations to 120 images.
 
 ``` java
 images = 120
@@ -78,11 +78,11 @@ parInit();
   images = 120
   for (i = 0; i < images; i++) {
     imageOperation1();
-    parReportProgress(0, i/images);
+    parReportProgress(0, i/images * 100);
     imageOperation2();
-    parReportProgress(1, i/images);
+    parReportProgress(1, i/images * 100);
     imageOperation3();
-    parReportProgress(2, i/images);
+    parReportProgress(2, i/images * 100);
   }
 parFinalize();
 ```
@@ -98,11 +98,11 @@ parInit();
   images = 120
   for (i = 0; i < images; i++) {
     imageOperation1();
-    parReportProgress(task1, i/images);
+    parReportProgress(task1, i/images * 100);
     imageOperation2();
-    parReportProgress(task2, i/images);
+    parReportProgress(task2, i/images * 100);
     imageOperation3();
-    parReportProgress(task3, i/images);
+    parReportProgress(task3, i/images * 100);
   }
 parFinalize();
 ```
@@ -118,14 +118,14 @@ parInit();
   images = 120
   for (i = 0; i < images; i++) {
     imageOperation1();
-    parReportProgress(task1, i/images);
+    parReportProgress(task1, i/images * 100);
     imageOperation2();
-    parReportProgress(task2, i/images);
+    parReportProgress(task2, i/images * 100);
     imageOperation3();
-    parReportProgress(task3, i/images);
+    parReportProgress(task3, i/images * 100);
   }
-  parReportProgress(task1, i/images);
-  parReportProgress(task2, i/images);
-  parReportProgress(task3, i/images);
+  parReportProgress(task1, 100);
+  parReportProgress(task2, 100);
+  parReportProgress(task3, 100);
 parFinalize();
 ```
