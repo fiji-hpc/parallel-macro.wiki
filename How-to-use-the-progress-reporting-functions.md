@@ -49,27 +49,24 @@ parAddTask("Third op");
 
 You must report all the tasks before you start changing their progress. To do this you need to add `parReportTasks()` after all desired tasks have been added and before you change the progress of any task.
 
-The Macro should now look like this:
-
-``` java
-parInit();
-  parAddTask("First op");
-  parAddTask("Second op");
-  parAddTask("Third op");
-  
-  images = 120
-  for (i = 0; i < images; i++) {
-    imageOperation1();
-    imageOperation2();
-    imageOperation3();
-  }
-parFinalize();
-```
-
 Add calls to `parReportProgress();` for each task to change the progress.
 Tasks have an auto-incremented id starting from zero (0).
 
+The Macro should now look like this:
+
 ``` java
+function imageOperation1() {
+  wait(5000); // wait 5 seconds
+}
+
+function imageOperation2() {
+  wait(5000); // wait 5 seconds
+}
+
+function imageOperation3() {
+  wait(5000); // wait 5 seconds
+}
+
 parInit();
   parAddTask("First op");
   parAddTask("Second op");
@@ -90,26 +87,29 @@ parFinalize();
 To make the program more easily readable store the id of the tasks into variables like this:
 
 ``` java
-parInit();
-  task1 = parAddTask("First op");
-  task2 = parAddTask("Second op");
-  task3 = parAddTask("Third op");
-  
-  images = 120
-  for (i = 0; i < images; i++) {
-    imageOperation1();
-    parReportProgress(task1, i/images * 100);
-    imageOperation2();
-    parReportProgress(task2, i/images * 100);
-    imageOperation3();
-    parReportProgress(task3, i/images * 100);
-  }
-parFinalize();
+task1 = parAddTask("First op");
+task2 = parAddTask("Second op");
+task3 = parAddTask("Third op");
+parReportProgress(task1, i/images * 100);
+parReportProgress(task2, i/images * 100);
+parReportProgress(task3, i/images * 100);
 ```
 
 Because in Macro numbers are always of double type and the progress is integer you may want to set the progress to 100 once it is done to prevent setting the progress to 99 which can be confusing as it is not possible to tell if it was a rounding error or the task finished successfully.
 
 ``` java
+function imageOperation1() {
+  wait(5000); // wait 5 seconds
+}
+
+function imageOperation2() {
+  wait(5000); // wait 5 seconds
+}
+
+function imageOperation3() {
+  wait(5000); // wait 5 seconds
+}
+
 parInit();
   task1 = parAddTask("First op");
   task2 = parAddTask("Second op");
