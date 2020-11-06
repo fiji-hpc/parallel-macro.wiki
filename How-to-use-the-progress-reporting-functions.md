@@ -47,7 +47,7 @@ parAddTask("Second op");
 parAddTask("Third op");
 ```
 
-You must report all the tasks before you start changing their progress. to do this you need to add `parReportTasks()` after all desired tasks have been added and before you change the progress of any task.
+You must report all the tasks before you start changing their progress. To do this you need to add `parReportTasks()` after all desired tasks have been added and before you change the progress of any task.
 
 The Macro should now look like this:
 
@@ -67,7 +67,7 @@ parFinalize();
 ```
 
 Add calls to `parReportProgress();` for each task to change the progress.
-Tasks have an autoincremented id starting from zero (0).
+Tasks have an auto-incremented id starting from zero (0).
 
 ``` java
 parInit();
