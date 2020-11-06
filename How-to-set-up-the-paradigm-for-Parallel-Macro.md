@@ -46,6 +46,6 @@ If correctly selected the name and type entered will be displayed in the “Sele
 
 [[images/ShortGuideFigure7.png]]
  
-Now the “Paradigm Profile Manager” window can be closed.
+Now the “Paradigm Profiles Manager” window can be closed.
 
 If no changes to the settings are needed in the future you only need to create a paradigm profile once. The paradigm profile will be saved for future use.
