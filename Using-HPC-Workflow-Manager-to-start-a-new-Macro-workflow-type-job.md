@@ -13,7 +13,7 @@ A new window will open called “Create job”.
 [[images/NewJob.png]]
 
 Perform the following steps:
-* Select the “Macro Execution” radio button from the “Workflow Type” section.
+* Select the “Macro Execution” radio button from the “Job Type” section.
 * Select the third radio button in the “Input data location” section.
 * Either type the path or browse for the file manually (by pressing the “Select” button next to the text field).
 If you have not written a parallel Fiji macro script already, you can copy the directory of the [[this example | https://github.com/MKrumnikl/Ij1MPIWrapper/tree/master/src/main/resources/ExampleScripts/HelloWorld]] anywhere on your computer and select the "user.ijm" script.
