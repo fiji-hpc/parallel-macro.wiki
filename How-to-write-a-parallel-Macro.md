@@ -47,7 +47,7 @@ size = parGetSize();
 And modify the first print to read:
 
 ``` java
-print("Hello to all "+size+" nodes. I am node number: "+myRank);
+print("The greeting program. Welcome to all "+size+" nodes.);
 ```
 
 Very well, our program is now parallelized. Unfortunately, it is incorrect.
