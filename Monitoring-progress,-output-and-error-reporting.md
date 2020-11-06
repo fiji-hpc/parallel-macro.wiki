@@ -4,6 +4,8 @@ There are two ways to inspect the progress of a job.
 
 The first one is by looking at the “Status” of a job. This way you can see whether a job is running on the HPC Cluster or not. In the case of the first figure, the job is “Queued”.
 
+[[images/queued.png]]
+
 _Job is queued._
 
 However, this is a very coarse-grained way to see the progress of the job and when it starts running it does not provide any useful information until it has ended (“Finished”, “Failed” etc.).
@@ -18,6 +20,7 @@ You can see a snapshot of the progress of the tasks of the running job of the ex
 
 Each line represents a different task, each column represents a different compute-node where the task is executed on, except the first column that provides task descriptions. Cells that do not have a progress indicator represent nodes that either will not execute the task at all or they have not started executing the task yet. In the second case, a progress indicator will appear when the progress is updated to zero percent (0%) or more.
 
+[[images/progress.png]]
 
 _The job is running and the progress indicators display the progress for each task on each compute-node._
 
@@ -25,8 +28,8 @@ _The job is running and the progress indicators display the progress for each ta
 
 In the “Job dashboard” there are the following five tabs:
 
-* “Macro Progress” – this tab is described in the previous section Inspecting progress (example);
-* “Error output” - the error output and warnings that are redirected live from the HPC Cluster (example);
-* “Other output”- the live redirected standard output from the cluster in the tab (example);
-* “Job directories” – contains a listing of the job directories (Input, Output and Working) (example); and
-* “Data upload” – contains a listing of the files that were uploaded (example);
+* “Macro Progress” – this tab is described in the previous section Inspecting progress (see [[example | images/Hpc-workflow-manager-macro-progress.png]]);
+* “Error output” - the error output and warnings that are redirected live from the HPC Cluster (see [[example | images/Hpc-workflow-manager-error-output.png]]);
+* “Other output”- the live redirected standard output from the cluster in the tab (see [[example | images/Hpc-workflow-manager-other-output.png]]);
+* “Job directories” – contains a listing of the job directories (Input, Output and Working) (see [[example | images/Hpc-workflow-manager-job-directories.png]]); and
+* “Data upload” – contains a listing of the files that were uploaded (see [[example | images/Hpc-workflow-manager-data-upload.png]]);
