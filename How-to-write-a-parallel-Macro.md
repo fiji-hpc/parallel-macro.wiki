@@ -79,6 +79,7 @@ print("Bye, from node number: "+myRank);
 The script will run correctly now, for example for three (3) nodes the following output may be printed:
 
 ``` text
+The greeting program. Welcome to all 3 nodes.
 Hello I am node number: 1
 Hello I am node number: 3
 Hello I am node number: 0
@@ -87,5 +88,19 @@ Bye, from node number: 0
 Bye, from node number: 1
 ```
 Which is correct.
+
+The final script should look like this:
+``` java
+parInit();  
+  myRank = parGetRank();
+  size = parGetSize();
+  if (myRank == 0){
+    print("The greeting program. Welcome to all "+size+" nodes.");
+  }
+  print("Hello I am node number: "+myRank);
+  parBarrier();
+  print("Bye, from node number: "+myRank);
+parFinalize();
+```
 
 Congratulations, you have learned the basics of parallelizing a Macro.
