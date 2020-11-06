@@ -107,7 +107,7 @@ parInit();
 parFinalize();
 ```
 
-Because in Macro numbers are double and the progress is integer you may want to set the progress to 100 once it is done to prevent setting the progress to 99 which can be confusing as it is not possible to tell if it was a rounding error or the task finished successfully.
+Because in Macro numbers are always of double type and the progress is integer you may want to set the progress to 100 once it is done to prevent setting the progress to 99 which can be confusing as it is not possible to tell if it was a rounding error or the task finished successfully.
 
 ``` java
 parInit();
