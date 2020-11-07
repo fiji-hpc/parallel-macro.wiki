@@ -75,11 +75,11 @@ parInit();
   images = 120
   for (i = 0; i < images; i++) {
     imageOperation1();
-    parReportProgress(0, i/images * 100);
+    parReportProgress(0, (i+1)/images * 100);
     imageOperation2();
-    parReportProgress(1, i/images * 100);
+    parReportProgress(1, (i+1)/images * 100);
     imageOperation3();
-    parReportProgress(2, i/images * 100);
+    parReportProgress(2, (i+1)/images * 100);
   }
 parFinalize();
 ```
@@ -90,9 +90,9 @@ To make the program more easily readable store the id of the tasks into variable
 task1 = parAddTask("First op");
 task2 = parAddTask("Second op");
 task3 = parAddTask("Third op");
-parReportProgress(task1, i/images * 100);
-parReportProgress(task2, i/images * 100);
-parReportProgress(task3, i/images * 100);
+parReportProgress(task1, (i+1)/images * 100);
+parReportProgress(task2, (i+1)/images * 100);
+parReportProgress(task3, (i+1)/images * 100);
 ```
 
 Because in Macro numbers are always of double type and the progress is integer you may want to set the progress to 100 once it is done to prevent setting the progress to 99 which can be confusing as it is not possible to tell if it was a rounding error or the task finished successfully.
@@ -118,11 +118,11 @@ parInit();
   images = 120
   for (i = 0; i < images; i++) {
     imageOperation1();
-    parReportProgress(task1, i/images * 100);
+    parReportProgress(task1, (i+1)/images * 100);
     imageOperation2();
-    parReportProgress(task2, i/images * 100);
+    parReportProgress(task2, (i+1)/images * 100);
     imageOperation3();
-    parReportProgress(task3, i/images * 100);
+    parReportProgress(task3, (i+1)/images * 100);
   }
   parReportProgress(task1, 100);
   parReportProgress(task2, 100);
