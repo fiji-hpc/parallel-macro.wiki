@@ -1,7 +1,7 @@
 ## Parts
 Follow each part in the following order:
 
-1. [[ How to install HPC Workflow Manager client | ]]
+1. [[ How to install HPC Workflow Manager client | How-to-install-HPC-Workflow-Manager-client]]
 
 1. [[ How to install Parallel-Macro | https://github.com/MKrumnikl/Ij1MPIWrapper/blob/master/README.md]].
 
