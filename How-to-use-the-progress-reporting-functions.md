@@ -71,6 +71,7 @@ parInit();
   parAddTask("First op");
   parAddTask("Second op");
   parAddTask("Third op");
+  parReportTasks();
   
   images = 120
   for (i = 0; i < images; i++) {
@@ -114,6 +115,7 @@ parInit();
   task1 = parAddTask("First op");
   task2 = parAddTask("Second op");
   task3 = parAddTask("Third op");
+  parReportTasks();
   
   images = 120
   for (i = 0; i < images; i++) {
