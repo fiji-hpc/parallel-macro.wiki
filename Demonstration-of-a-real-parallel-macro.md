@@ -1,4 +1,3 @@
-```java
 startTime = getTime();
 
 username = "dsv";
@@ -10,8 +9,11 @@ inputFolder = "/home/"+username+"/"+experimentDirectory+"/";
 outputFolder = "/home/"+username+"/"+experimentDirectory+"/OUTPUT/";
 // Basename
 basename = "slp-HisGap_1_t35s";
-// First CZI file
+// CZI file
 rawData = basename+"/slp-HisGap_1_t35s.czi";
+viewPath =  inputFolder + rawData;
+print("View path: "+viewPath);
+
 // Number of views
 views = 9;
 
@@ -23,12 +25,10 @@ outputFolder += "output/";
 exec("mkdir -p "+outputFolder);
 exec("chmod -R 777 "+outputFolder);
 
-for (i=0; i < 9; i++) {
+for (i=0; i < views; i++) {
   startViewTime = getTime();
   
   // Open individual view
-  viewPath =  inputFolder + rawData;
-  print("View path: "+viewPath);
   run("Bio-Formats Macro Extensions");
   Ext.setSeries(i);
   Ext.openImagePlus(viewPath);
@@ -81,4 +81,3 @@ print("Total execution time: "+(getTime() - startTime)/1000+" seconds for "+size
 
 // exit batch mode
 setBatchMode(false);
-```
