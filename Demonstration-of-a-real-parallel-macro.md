@@ -1,3 +1,4 @@
+```java
 startTime = getTime();
 
 username = "dsv";
@@ -81,3 +82,4 @@ print("Total execution time: "+(getTime() - startTime)/1000+" seconds for "+size
 
 // exit batch mode
 setBatchMode(false);
+```
