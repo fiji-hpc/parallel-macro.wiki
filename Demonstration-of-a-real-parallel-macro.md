@@ -210,7 +210,7 @@ parInit();
     startViewTime = getTime();
     
     work += 1;
-	work_done = work/max_work;
+    work_done = work/max_work;
 	
     // Open individual view
     viewPath =  inputFolder + rawData;
@@ -257,24 +257,24 @@ parInit();
     saveAs("Tiff", outputFolder + dataset +"_sub20.tif");
     parReportProgress(enhanceTask,100*work_done);
 
-	// Maximum projection
-	run("Z Project...", "projection=[Max Intensity] all");
-	parReportProgress(maximumProjectionTask,20*work_done);
-	// Get title of maximum projection
-	max = getTitle();
-	parReportProgress(maximumProjectionTask,40*work_done);
-	// Save maximum projection
-	saveAs("Tiff", outputFolder + max);
-	parReportProgress(maximumProjectionTask,60*work_done);
-	// Create and save as AVI movie
-	run("RGB Color", "frames");
-	run("AVI... ", "compression=None frame=15 save="+ outputFolder + max +".avi");
-	parReportProgress(maximumProjectionTask,80*work_done);
-	// MAX
-	close();
-	// Sub
-	close();
-	parReportProgress(maximumProjectionTask,100*work_done);
+    // Maximum projection
+    run("Z Project...", "projection=[Max Intensity] all");
+    parReportProgress(maximumProjectionTask,20*work_done);
+    // Get title of maximum projection
+    max = getTitle();
+    parReportProgress(maximumProjectionTask,40*work_done);
+    // Save maximum projection
+    saveAs("Tiff", outputFolder + max);
+    parReportProgress(maximumProjectionTask,60*work_done);
+    // Create and save as AVI movie
+    run("RGB Color", "frames");
+    run("AVI... ", "compression=None frame=15 save="+ outputFolder + max +".avi");
+    parReportProgress(maximumProjectionTask,80*work_done);
+    // MAX
+    close();
+    // Sub
+    close();
+    parReportProgress(maximumProjectionTask,100*work_done);
     
     print("View "+(i+1)+" time: "+(getTime() - startViewTime)/1000+" seconds");
   }
