@@ -15,3 +15,5 @@ Follow each part in the following order:
 
 1. [[ How to use the progress reporting functions | How-to-use-the-progress-reporting-functions]]
 
+1. [[Demonstration of a real parallel macro | Demonstration-of-a-real-parallel-macro ]]
+
