@@ -1,7 +1,7 @@
 ## Open the HPC Workflow Manager window
 Select "Plugins > Macro > Parallel Macro Client"
 
-[[images/OpenParallelMacro.png]]
+[[images/OpenParallelMacroClient.png]]
 
 Alternatively:
 
