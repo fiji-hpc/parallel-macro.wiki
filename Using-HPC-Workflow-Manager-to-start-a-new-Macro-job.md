@@ -3,12 +3,6 @@ Select "Plugins > Macros > Parallel Macro Client"
 
 [[images/OpenParallelMacroClient.png]]
 
-Alternatively:
-
-Select “Plugins > Multiview Reconstruction > HPC Workflow Manager”.
-
-[[images/OpenHpcWorkflowManager.png]]
-
 ## Create a new job
 To create a new job right-click anywhere in the “HPC Workflow Manager” window and click on the “Create a new job” item.
 
