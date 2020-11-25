@@ -1,8 +1,6 @@
 ## Description
 
-The script used was kindly provided by Bruno Vellutini. It is representative of a typical pipeline found in molecular biology scripts that he has written and uses.
-
-This is a real script that is an example of a macro script that is representative of the embarrassingly parallel type of workload that Parallel-Macro can be used to parallelize.
+The script used in this demonstration was kindly provided by Bruno Vellutini. It is representative of a typical pipeline found in molecular biology scripts that he has written and uses. It is representative of the embarrassingly parallel type of workload that Parallel-Macro can be used to parallelize.
 
 The script performs the computationally intensive conversion of the raw data obtained from a microscope in CZI format to TIFF images and AVI movies that can be opened and visualized on any computer. At the same time it saves the raw and processed data as TIFFs that are to be used in downstream analysis. Specifically it performs the following functions:
 
