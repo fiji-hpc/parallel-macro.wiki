@@ -10,6 +10,3 @@ HPC Workflow Manager client is available to install through its update site.
 * close the window;
 * click `Apply changes`; and
 * restart Fiji.
-
-# Build it from source code
-Follow the instructions [[here | https://github.com/kozusznik/hpc-workflow-manager-full/tree/paradigmOverSSH]].
