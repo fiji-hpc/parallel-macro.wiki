@@ -1,6 +1,3 @@
-There are two ways to install HPC Workflow Manager
-
-# Pre-built
 HPC Workflow Manager client is available to install through its update site.
 
 ## Instructions
