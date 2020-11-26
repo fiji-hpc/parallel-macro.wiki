@@ -56,3 +56,6 @@ If a job is downloaded the column "Download" will have the value "Done".
 See the results by opening the job's subdirectory. Right-click the job and click on the "Open job subdirectory" menu button.
 
 [[images/JobSubdirectory.png]]
+
+
+[[ main hub:house: | Short-Guide]] [[ previous :point_left: | How-to-set-up-the-paradigm-for-Parallel-Macro]] [[ next :point_right: | Monitoring-progress,-output-and-error-reporting]] 
