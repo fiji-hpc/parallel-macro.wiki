@@ -17,7 +17,7 @@ function imageOperation1() {
 Often image operations need to be performed on a set of images. Let's assume we need to apply these image operations to 120 images.
 
 ``` java
-images = 120
+images = 120;
 for (i = 0; i < images; i++) {
   imageOperation1();
   imageOperation2();
@@ -73,7 +73,7 @@ parInit();
   parAddTask("Third op");
   parReportTasks();
   
-  images = 120
+  images = 120;
   for (i = 0; i < images; i++) {
     imageOperation1();
     parReportProgress(0, (i+1)/images * 100);
@@ -117,7 +117,7 @@ parInit();
   task3 = parAddTask("Third op");
   parReportTasks();
   
-  images = 120
+  images = 120;
   for (i = 0; i < images; i++) {
     imageOperation1();
     parReportProgress(task1, (i+1)/images * 100);
@@ -131,5 +131,7 @@ parInit();
   parReportProgress(task3, 100);
 parFinalize();
 ```
+
+[[ give feedback :triangular_flag_on_post: | https://docs.google.com/forms/d/e/1FAIpQLSeGkOO1cV5uEpUn58U-E56tkAGyH0I2uJrm7vNKeUjgh_CVZQ/viewform?usp=sf_link ]]
 
 [[ main hub:house: | Short-Guide]] [[ previous :point_left: | How-to-write-a-parallel-Macro]] [[ next :point_right: | Demonstration-of-a-real-parallel-macro]] 
