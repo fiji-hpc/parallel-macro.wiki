@@ -19,7 +19,7 @@ username = "dsv";
 
 experimentDirectory="bruno";
 // Input folder
-inputFolder = "/home/"+username+"/"+experimentDirectory+"/";
+inputFolder = "/scratch/work/project/dd-20-36/"+experimentDirectory+"/";
 // Output folder
 outputFolder = "/home/"+username+"/"+experimentDirectory+"/OUTPUT/";
 // Basename
@@ -165,7 +165,7 @@ parInit();
   
   experimentDirectory="bruno";
   // Input folder
-  inputFolder = "/home/"+username+"/"+experimentDirectory+"/";
+  inputFolder = "/scratch/work/project/dd-20-36/"+experimentDirectory+"/";
   // Output folder
   outputFolder = "/home/"+username+"/"+experimentDirectory+"/OUTPUT/";
   // Basename
