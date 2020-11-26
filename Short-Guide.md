@@ -1,7 +1,7 @@
 ## Worksheets
 Follow each worksheet in order.
 
-After you have completed a step press the flag icon to fill-out the feedback form.
+After you have completed a worksheet press the flag icon to fill-out the feedback form.
 
 1. [[ How to install HPC Workflow Manager client | How-to-install-HPC-Workflow-Manager-client ]] 
 [[ :triangular_flag_on_post: | https://docs.google.com/forms/d/e/1FAIpQLSftS9nib3znGRp0BcejDM8Mqrouu-7tdWdjIXkmVFMWe66N1Q/viewform?usp=sf_link ]]
