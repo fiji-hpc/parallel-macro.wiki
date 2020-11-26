@@ -8,4 +8,4 @@ HPC Workflow Manager client is available to install through its update site.
 * click `Apply changes`; and
 * restart Fiji.
 
-[[ previous :point_left: | Short-Guide]] [[ next :point_right: | How-to-set-up-the-paradigm-for-Parallel-Macro]] 
+[[ main hub:house: | Short-Guide]] [[ next :point_right: | How-to-set-up-the-paradigm-for-Parallel-Macro]] 
