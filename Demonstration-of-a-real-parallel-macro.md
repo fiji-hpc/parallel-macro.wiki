@@ -287,3 +287,4 @@ parInit();
 
 parFinalize();
 ```
+[[ main hub:house: | Short-Guide]] [[ previous :point_left: | Demonstration-of-a-real-parallel-macro]]
