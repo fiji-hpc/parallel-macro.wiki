@@ -287,4 +287,4 @@ parInit();
 
 parFinalize();
 ```
-[[ main hub:house: | Short-Guide]] [[ previous :point_left: | Demonstration-of-a-real-parallel-macro]]
+[[ main hub:house: | Short-Guide]] [[ previous :point_left: | How-to-use-the-progress-reporting-functions]]
