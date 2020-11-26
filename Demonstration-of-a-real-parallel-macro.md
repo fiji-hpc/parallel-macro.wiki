@@ -287,4 +287,7 @@ parInit();
 
 parFinalize();
 ```
+
+[[ give feedback :triangular_flag_on_post: | https://docs.google.com/forms/d/e/1FAIpQLSfFJDsLga88Sfj4Nl-Q2EEuvZLik-XZg4EpSQbfl3NG2eRcwA/viewform?usp=sf_link ]]
+
 [[ main hub:house: | Short-Guide]] [[ previous :point_left: | How-to-use-the-progress-reporting-functions]]
