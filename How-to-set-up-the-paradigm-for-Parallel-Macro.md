@@ -51,4 +51,4 @@ Now the “Paradigm Profiles Manager” window can be closed.
 If no changes to the settings are needed in the future you only need to create a paradigm profile once. The paradigm profile will be saved for future use.
 
 
-[[ main hub:house: | Short-Guide]] [[ previous :point_left: | How-to-install-HPC-Workflow-Manager-client]] [[ next :point_right: | How-to-set-up-the-paradigm-for-Parallel-Macro]] 
+[[ main hub:house: | Short-Guide]] [[ previous :point_left: | How-to-install-HPC-Workflow-Manager-client]] [[ next :point_right: | Using-HPC-Workflow-Manager-to-start-a-new-Macro-job]] 
