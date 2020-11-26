@@ -33,3 +33,5 @@ In the “Job dashboard” there are the following five tabs:
 * “Other output”- the live redirected standard output from the cluster in the tab (see [[example | images/Hpc-workflow-manager-other-output.png]]);
 * “Job directories” – contains a listing of the job directories (Input, Output and Working) (see [[example | images/Hpc-workflow-manager-job-directories.png]]); and
 * “Data upload” – contains a listing of the files that were uploaded (see [[example | images/Hpc-workflow-manager-data-upload.png]]);
+
+[[ main hub:house: | Short-Guide]] [[ previous :point_left: | Using-HPC-Workflow-Manager-to-start-a-new-Macro-job]] [[ next :point_right: | How-to-write-a-parallel-Macro]] 
