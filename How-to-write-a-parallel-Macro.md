@@ -104,3 +104,5 @@ parFinalize();
 ```
 
 Congratulations, you have learned the basics of parallelizing a Macro.
+
+[[ main hub:house: | Short-Guide]] [[ previous :point_left: | Monitoring-progress,-output-and-error-reporting]] [[ next :point_right: | How-to-use-the-progress-reporting-functions]] 
