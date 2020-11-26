@@ -1,5 +1,5 @@
-## Parts
-Follow each part in order.
+## Worksheets
+Follow each worksheet in order.
 
 After you have completed a step press the flag icon to fill-out the feedback form.
 
