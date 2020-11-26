@@ -131,3 +131,5 @@ parInit();
   parReportProgress(task3, 100);
 parFinalize();
 ```
+
+[[ main hub:house: | Short-Guide]] [[ previous :point_left: | How-to-write-a-parallel-Macro]] [[ next :point_right: | Demonstration-of-a-real-parallel-macro]] 
