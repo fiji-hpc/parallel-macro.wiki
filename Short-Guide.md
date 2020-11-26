@@ -6,9 +6,6 @@ After you have completed a step press the flag icon to fill-out the feedback for
 1. [[ How to install HPC Workflow Manager client | How-to-install-HPC-Workflow-Manager-client ]] 
 [[ :triangular_flag_on_post: | https://docs.google.com/forms/d/e/1FAIpQLSftS9nib3znGRp0BcejDM8Mqrouu-7tdWdjIXkmVFMWe66N1Q/viewform?usp=sf_link ]]
 
-1. [[ How to install Parallel-Macro | https://github.com/MKrumnikl/Ij1MPIWrapper/blob/master/README.md]] 
-[[ :triangular_flag_on_post: | https://docs.google.com/forms/d/e/1FAIpQLSdXkWEIC2npsz01qFvm9QRAbQ8tTFaR71QUT-BLbA9IWlP2lA/viewform?usp=sf_link ]]
-
 1. [[ How to set up the paradigm for Parallel-Macro | How-to-set-up-the-paradigm-for-Parallel-Macro]] 
 [[ :triangular_flag_on_post: | https://docs.google.com/forms/d/e/1FAIpQLSe5DO4ISHnXthu9MZO_Pwaf8Ie16ODkS2ra5FlG0JJJKWudBg/viewform?usp=sf_link ]]
 
@@ -26,3 +23,7 @@ After you have completed a step press the flag icon to fill-out the feedback for
 
 1. [[Demonstration of a real parallel macro | Demonstration-of-a-real-parallel-macro ]] 
 [[ :triangular_flag_on_post: | https://docs.google.com/forms/d/e/1FAIpQLSfFJDsLga88Sfj4Nl-Q2EEuvZLik-XZg4EpSQbfl3NG2eRcwA/viewform?usp=sf_link ]]
+
+## Advanced
+1. [[ How to install Parallel-Macro | https://github.com/MKrumnikl/Ij1MPIWrapper/blob/master/README.md]] 
+[[ :triangular_flag_on_post: | https://docs.google.com/forms/d/e/1FAIpQLSdXkWEIC2npsz01qFvm9QRAbQ8tTFaR71QUT-BLbA9IWlP2lA/viewform?usp=sf_link ]]
