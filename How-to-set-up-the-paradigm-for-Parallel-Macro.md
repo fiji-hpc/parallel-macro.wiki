@@ -1,5 +1,5 @@
 ## How to open Paradigm Profiles Manager
-First, open the “Paradigm Profiles Manager” from the menu of Fiji by selecting “Plugins > Scijava parallel > Paradigm Profiles Manager”.
+First, open the `Paradigm Profiles Manager` from the menu of Fiji by selecting `Plugins` > `Scijava parallel` > `Paradigm Profiles Manager`.
 
 [[images/OpenParadigmProfileManager.png]]
 
