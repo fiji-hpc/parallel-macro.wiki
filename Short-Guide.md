@@ -3,6 +3,8 @@ Follow each worksheet in order.
 
 After you have completed a worksheet press the flag icon to fill-out the feedback form.
 
+First, please provide feedback on the prerequisite steps of installing Fiji and gaining access to HPC. [[ :triangular_flag_on_post: | https://docs.google.com/forms/d/1ZIwHJ3cUVg_BE88bk2ByOOnn56lGFGxKLB01ipqO8fg/viewform?edit_requested=true ]]
+
 1. [[ How to install HPC Workflow Manager client | How-to-install-HPC-Workflow-Manager-client ]] 
 [[ :triangular_flag_on_post: | https://docs.google.com/forms/d/e/1FAIpQLSftS9nib3znGRp0BcejDM8Mqrouu-7tdWdjIXkmVFMWe66N1Q/viewform?usp=sf_link ]]
 
