@@ -1,3 +1,10 @@
+### Reminder
+* Start Fiji.
+* Start the Parallel Macro Client. (`Plugins` > `Macros` > `Parallel Macro Client`).
+* Create a new directory on your local machine called "greetings".
+* Create an empty Macro script called "greetings.ijm" inside the empty directory you created.
+* Create a new job with __three (3) compute node__ selecting the Macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the Macro script. Set three (3) compute nodes. Press the "Create" button.)
+
 ### Simple greeting example
 
 Let's write a simple “greeting” Macro script where each node will greet the rest with a print message and wait for the rest to greet it as well. Then it will announce its departure and end. No node should finish before all of them have introduced themselves. Let’s start:
@@ -102,6 +109,11 @@ parInit();
   print("Bye, from node number: "+myRank);
 parFinalize();
 ```
+
+### Reminder
+* Save the final Macro, or copy-paste the last code snippet and save the Macro.
+* Upload the data before starting the job. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Upload data" context menu item.)
+* Start the job.
 
 Congratulations, you have learned the basics of parallelizing a Macro.
 
