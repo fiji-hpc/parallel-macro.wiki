@@ -12,16 +12,27 @@ For each view basic steps are performed such as selecting the channel colors, ad
 The next steps are specific image processing methods that the biologist does to visualize the data. Noise is removed, the background is subtracted, the maximum intensity projection is performed, which is an easier way to visualize the original 3D data. Finally a movie of the projected data is created, because the data-sets are time-lapses.
 
 ## Original serial script
+* Start Fiji.
+* Start the Parallel Macro Client. (`Plugins` > `Macros` > `Parallel Macro Client`).
+* Create a new directory on your local machine called "bruno_serial".
+* Create an empty Macro script called "bruno_serial.ijm" inside the empty directory you created.
+* Create a new job with __one (1) compute node__ selecting the Macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the Macro script. Press the "Create" button.)
+* Copy the code bellow into the Macro script.
+* __Replace dd-20-36-01 with your username in the Macro script.__
+* Save the script and close the editor.
+* Upload the data. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Upload data" context menu item.)
+* Start the job.
+
 ```java
 startTime = getTime();
 
-username = "dsv";
+username = "dd-20-36-01";
 
 experimentDirectory="bruno";
 // Input folder
 inputFolder = "/scratch/work/project/dd-20-36/"+experimentDirectory+"/";
 // Output folder
-outputFolder = "/home/"+username+"/"+experimentDirectory+"/OUTPUT/";
+outputFolder = "/home/training/"+username+"/"+experimentDirectory+"/OUTPUT/";
 // Basename
 basename = "slp-HisGap_1_t35s";
 // CZI file
@@ -117,6 +128,18 @@ _parallel version_
 
 Let’s parallelize the script by assigning each of the nine iterations of the loop to a separate compute node.
 
+* Start Fiji.
+* Start the Parallel Macro Client. (`Plugins` > `Macros` > `Parallel Macro Client`).
+* Create a new directory on your local machine called "bruno_serial".
+* Create an empty Macro script called "bruno_serial.ijm" inside the empty directory you created.
+* Create a new job with __four (4) compute node__ selecting the Macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the Macro script. Set the compute nodes to four (4). Press the "Create" button.)
+  * _We use only four instead of nine compute nodes due to artificial limitations in the queue created to conserve resources during the workshop._
+* Copy the code bellow into the Macro script.
+* __Replace dd-20-36-01 with your username in the Macro script.__
+* Save the script and close the editor.
+* Upload the data. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Upload data" context menu item.)
+* Start the job.
+
 ```java
 // Calculate the chunk size given 
 // a size and the number of files.
@@ -157,7 +180,7 @@ parInit();
   parReportTasks();
 
   // Username, change this before running:
-  username = "dsv";
+  username = "dd-20-36-01";
 
   // Get the rank of the node and number of nodes available:
   myRank = parseInt(parGetRank());
@@ -167,7 +190,7 @@ parInit();
   // Input folder
   inputFolder = "/scratch/work/project/dd-20-36/"+experimentDirectory+"/";
   // Output folder
-  outputFolder = "/home/"+username+"/"+experimentDirectory+"/OUTPUT/";
+  outputFolder = "/home/training/"+username+"/"+experimentDirectory+"/OUTPUT/";
   // Basename
   basename = "slp-HisGap_1_t35s";
   // First CZI file
