@@ -25,6 +25,19 @@ Fill-out the connection details.
 
 [[images/SshSettings.png]]
 
+| Settings | Value | Action |
+| --- | --- | --- |
+| **Host name** | Salomon.it4i.cz | *copy-paste* |
+| **Port number** | 22 | *copy-paste* |
+| **Username** | dd-20-36-01 | *replace dd-20-36-01 with your username* |
+| **Authentication method** | Key file | *select* |
+| **Key file password** | 123pass | *replace with your password* |
+| **Password** | | *do nothing* |
+| **Remote directory with Fiji** | /scratch/work/project/dd-20-36/Fiji.app | *copy-paste* |
+| **Remote ImageJ command** | ImageJ-linux64 | *copy-paste* |
+| **Working directory** | C:\Documents\WD | *create a directory in you local machine and browse to it* |
+| **Remote working directory** | /home/training/dd-20-36-01/WD | *replace dd-20-36-01 with your username* |
+
 The username and the key file (public certificate) and/or password are the ones of the system that you are connecting to. In the example of the picture, they are the credentials to connect to the Salomon supercomputer.
 In the HPC setting section it is important to note the following:
 * You can use any Fiji installation in the remote machine that you would normally have access to if you connected using SSH normally.
