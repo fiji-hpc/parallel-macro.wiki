@@ -112,7 +112,7 @@ parFinalize();
 
 ### Reminder
 * Save the final Macro, or copy-paste the last code snippet and save the Macro.
-* Upload the data before starting the job. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Upload data" context menu item.)
+* Upload the data before starting the job. (Right-click the row of the job you created in the "HPC Workflow Manager" window and click the "Upload data" context menu item.)
 * Start the job.
 
 Congratulations, you have learned the basics of parallelizing a Macro.
