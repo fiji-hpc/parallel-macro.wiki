@@ -20,7 +20,7 @@ The next steps are specific image processing methods that the biologist does to 
 * Copy the code bellow into the Macro script.
 * __Replace dd-20-36-01 with your username in the Macro script.__
 * Save the script and close the editor.
-* Upload the data. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Upload data" context menu item.)
+* Upload the data. (Right-click the row of the job you created in the "HPC Workflow Manager" window and click the "Upload data" context menu item.)
 * Start the job.
 
 ```java
@@ -137,7 +137,7 @@ Let’s parallelize the script by assigning each of the nine iterations of the l
 * Copy the code bellow into the Macro script.
 * __Replace dd-20-36-01 with your username in the Macro script.__
 * Save the script and close the editor.
-* Upload the data. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Upload data" context menu item.)
+* Upload the data. (Right-click the row of the job you created in the "HPC Workflow Manager" window and click the "Upload data" context menu item.)
 * Start the job.
 
 ```java
