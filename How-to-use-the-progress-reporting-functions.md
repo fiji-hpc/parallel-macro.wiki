@@ -1,3 +1,11 @@
+## Reminder
+* Start Fiji.
+* Start the Parallel Macro Client. (`Plugins` > `Macros` > `Parallel Macro Client`).
+* Create a new directory on your local machine called "progress".
+* Create an empty Macro script called "progress.ijm" inside the empty directory you created.
+* Create a new job with __one (1) compute node__ selecting the Macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the Macro script. Press the "Create" button.)
+
+## The Macro code
 Let's assume that we have recorded a macro that consists of three very slow image operations.
 
 ``` java
@@ -131,6 +139,11 @@ parInit();
   parReportProgress(task3, 100);
 parFinalize();
 ```
+
+## Reminder
+* Save the final Macro, or copy-paste the last code snippet and save the Macro.
+* Upload the data before starting the job. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Upload data" context menu item.)
+* Start the job.
 
 [[ give feedback :triangular_flag_on_post: | https://docs.google.com/forms/d/e/1FAIpQLSeGkOO1cV5uEpUn58U-E56tkAGyH0I2uJrm7vNKeUjgh_CVZQ/viewform?usp=sf_link ]]
 
