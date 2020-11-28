@@ -132,7 +132,7 @@ Let’s parallelize the script by assigning each of the nine iterations of the l
 * Start the Parallel Macro Client. (`Plugins` > `Macros` > `Parallel Macro Client`).
 * Create a new directory on your local machine called "bruno_serial".
 * Create an empty Macro script called "bruno_serial.ijm" inside the empty directory you created.
-* Create a new job with __four (4) compute node__ selecting the Macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the Macro script. Set the compute nodes to four (4). Press the "Create" button.)
+* Create a new job with __four (4) compute nodes__ selecting the Macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the Macro script. Set the compute nodes to four (4). Press the "Create" button.)
   * _We use only four instead of nine compute nodes due to artificial limitations in the queue created to conserve resources during the workshop._
 * Copy the code bellow into the Macro script.
 * __Replace dd-20-36-01 with your username in the Macro script.__
