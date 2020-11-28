@@ -142,7 +142,7 @@ parFinalize();
 
 ### Reminder
 * Save the final Macro, or copy-paste the last code snippet and save the Macro.
-* Upload the data before starting the job. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Upload data" context menu item.)
+* Upload the data before starting the job. (Right-click the row of the job you created in the "HPC Workflow Manager" window and click the "Upload data" context menu item.)
 * Start the job.
 
 [[ give feedback :triangular_flag_on_post: | https://docs.google.com/forms/d/e/1FAIpQLSeGkOO1cV5uEpUn58U-E56tkAGyH0I2uJrm7vNKeUjgh_CVZQ/viewform?usp=sf_link ]]
