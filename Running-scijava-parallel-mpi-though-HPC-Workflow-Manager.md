@@ -1,0 +1,54 @@
+HPC Workflow Manager can also be used with scijava-parallel-mpi.
+
+This tutorial aims to show you how to run a Jython script that contains parallel ops of scijava-parallel-mpi and not how to write one.
+
+We are going to use the famous [Lenna photo](https://en.wikipedia.org/wiki/Lenna) which is considered a standard test image for image processing and use a [Canny edge detector](https://en.wikipedia.org/wiki/Canny_edge_detector) to produce a new output image.
+
+* Start fiji.
+* Click on `Plugins` > `Macros` > `Parallel Macro Client`.
+* right click and click on the "Create a new job" menu item.
+* **At this stage select "Script" instead of "Macro" in the job type section.**
+* Create an empty directory anywhere.
+* Copy the "Lenna.tiff" image found bellow in the directory you created.
+* Create an **empty Jython script** that contains the scijava-parallel-mpi parallel ops. For example name it "Lenna.py". (Note the **.py extension** instead of .ijm)
+* Copy this script in the directory you created were you placed "Lenna.tiff".
+* Browse to the Jython script.
+* Press the create button.
+
+```python
+#@ OpService ops
+#@ SCIFIO scifio
+#@ UIService ui
+#@ DatasetService datasets
+
+from net.imglib2.type.numeric.real import DoubleType
+from net.imglib2.view import Views
+
+# Input and output paths:
+input_path = "./lena_color.tiff"
+output_path = "./output.tif"
+
+rgb = scifio.datasetIO().open(input_path);
+print("Loaded image");
+
+grayscale = ops.run("convert.rgb2grayscale", rgb);
+grayscale = ops.convert().float32(grayscale);
+rgb = None;
+
+gauss_kernel = ops.create().kernel([
+    [1 / 256.0, 4 / 256.0, 6 / 256.0, 4 / 256.0, 1 / 256.0],
+    [4 / 256.0, 14 / 256.0, 24 / 256.0, 14 / 256.0, 4 / 256.0],
+    [6 / 256.0, 24 / 256.0, 36 / 256.0, 24 / 256.0, 6 / 256.0],
+    [4 / 256.0, 14 / 256.0, 24 / 256.0, 14 / 256.0, 4 / 256.0],
+    [1 / 256.0, 4 / 256.0, 6 / 256.0, 4 / 256.0, 1 / 256.0]
+], DoubleType());
+
+print("Created kernel");
+
+without_noise = ops.create().img(grayscale);
+ops.filter().convolve(without_noise, Views.extendMirrorSingle(grayscale), gauss_kernel);
+
+edges = ops.run("edgeDetector", without_noise);
+scifio.datasetIO().save(datasets.create(ops.convert().uint8(ops.math().multiply(edges, 255))), output_path);
+print("Done");
+```
