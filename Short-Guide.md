@@ -29,3 +29,4 @@ First, please provide feedback on the prerequisite steps of installing Fiji and 
 ## Advanced
 1. [[ How to install Parallel-Macro | https://github.com/MKrumnikl/Ij1MPIWrapper/blob/master/README.md]] 
 [[ :triangular_flag_on_post: | https://docs.google.com/forms/d/e/1FAIpQLSdXkWEIC2npsz01qFvm9QRAbQ8tTFaR71QUT-BLbA9IWlP2lA/viewform?usp=sf_link ]]
+1. [[ Running scijava-parallel-mpi though HPC Workflow Manager | ]]
