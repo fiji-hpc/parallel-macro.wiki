@@ -54,3 +54,11 @@ edges = ops.run("edgeDetector", without_noise);
 scifio.datasetIO().save(datasets.create(ops.convert().uint8(ops.math().multiply(edges, 255))), output_path);
 print("Done");
 ```
+
+* Download the results by right-clicking the job and clicking the "Download results" menu item.
+* Right-click the job tow and click the "Open job sub directory" menu item.
+
+In the folder you should now see the edge detected image of Lenna.
+Now you are ready to run Jython jobs with parallel ops in HPC Workflow Manager.
+
+Advanced feature: Parallel-Macro and scijava-parallel-mpi can also be used together either for different parts of the code or the same code using `MPIUtils.split(color, myRank)`.
