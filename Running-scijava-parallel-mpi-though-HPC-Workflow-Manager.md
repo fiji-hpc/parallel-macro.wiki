@@ -27,7 +27,7 @@ from net.imglib2.type.numeric.real import DoubleType
 from net.imglib2.view import Views
 
 # Input and output paths:
-input_path = "./lena_color.tiff"
+input_path = "./lenna.tiff"
 output_path = "./output.tif"
 
 rgb = scifio.datasetIO().open(input_path);
