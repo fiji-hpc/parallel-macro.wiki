@@ -9,7 +9,7 @@ We are going to use the famous [Lenna photo](https://en.wikipedia.org/wiki/Lenna
 * right click and click on the "Create a new job" menu item.
 * **At this stage select "Script" instead of "Macro" in the job type section.**
 * Create an empty directory anywhere.
-* Copy the "lenna.tiff" image found bellow in the directory you created.
+* [[Download lenna.tiff |images/lenna.tiff]] image and place it in the directory you created.
 * Create an **empty Jython script** that contains the scijava-parallel-mpi parallel ops. For example name it "lenna.py". (Note the **.py extension** instead of .ijm)
 * Copy this script in the directory you created were you placed "lenna.tiff".
 * Browse to the Jython script.
