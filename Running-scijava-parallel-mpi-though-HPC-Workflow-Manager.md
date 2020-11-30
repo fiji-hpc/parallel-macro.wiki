@@ -15,7 +15,7 @@ We are going to use the famous [Lenna photo](https://en.wikipedia.org/wiki/Lenna
 * Browse to the Jython script.
 * Press the create button.
 * Right click on the job's row and click upload.
-* One the upload is done, right click on the job's row and click the "Start job" menu item.
+* Once the upload is done, right click on the job's row and click the "Start job" menu item.
 
 ```python
 #@ OpService ops
