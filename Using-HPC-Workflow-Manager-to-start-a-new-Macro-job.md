@@ -59,4 +59,6 @@ See the results by opening the job's subdirectory. Right-click the job and click
 
 [[give feedback :triangular_flag_on_post: | https://docs.google.com/forms/d/e/1FAIpQLSeGOQCTX7G_7_u1nJg03SBzA3JUmq23QQ17ZPebxt6h6j-c3g/viewform?usp=sf_link ]]
 
+[[ watch video :tv: | videos/3_Using_Hpc_Workflow_Manager_To_Start_A_New_Macro_Job.mp4 ]]
+
 [[ main hub:house: | Short-Guide]] [[ previous :point_left: | How-to-set-up-the-paradigm-for-Parallel-Macro]] [[ next :point_right: | Monitoring-progress,-output-and-error-reporting]] 
