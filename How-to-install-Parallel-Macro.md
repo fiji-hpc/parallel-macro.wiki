@@ -17,7 +17,7 @@ The Salomon supercomputer is used as an example of a remote HPC cluster in this 
 * SSH must be available.
 * OpenMPI must be available and installed with java bindings.
 
-## Steps to build and install Parallel-Macro on remote cluster.
+## Download and install Fiji on the remote-cluster
 Execute the following commands after connecting to the remote cluster:
 
 Download the Linux version of Fiji on the remote machine using wget:
@@ -28,7 +28,7 @@ Extract the downloaded archive:
 
 ```unzip fiji-linux64.zip```
 
-## Build
+## Steps to build and install Parallel-Macro the remote cluster.
 ```git clone https://github.com/MKrumnikl/Ij1MPIWrapper.git```
 
 ```cd Ij1MPIWrapper```
