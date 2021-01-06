@@ -20,7 +20,7 @@ The Salomon supercomputer is used as an example of a remote HPC cluster in this 
 ## Steps to build and install Parallel-Macro on remote cluster.
 Execute the following commands after connecting to the remote cluster:
 
-Download Fiji on the remote machine using wget:
+Download the Linux version of Fiji on the remote machine using wget:
 
 ```wget https://downloads.imagej.net/fiji/latest/fiji-linux64.zip```
 
@@ -33,13 +33,19 @@ Extract the downloaded archive:
 
 ```cd Ij1MPIWrapper```
 
+Load the Maven and Java modules on your cluster. The names of the modules may be different on your machine.
+
 ```module load Maven/3.3.9```
 
 ```module load Java/1.8.0_202```
 
+Create the jar file.
+
 ```mvn package```
 
 ```cd target```
+
+Copy the jar file in the jars directory of Fiji.
 
 ```cp ParallelMacro-0.0.1-SNAPSHOT.jar ../../Fiji.app/jars```
 
