@@ -62,5 +62,3 @@ In the folder you should now see the edge detected image of peppers.
 Now you are ready to run Jython jobs with parallel ops in HPC Workflow Manager.
 
 Advanced feature: Parallel-Macro and scijava-parallel-mpi can also be used together either for different parts of the code or the same code using `MPIUtils.split(color, myRank)`.
-
-[[video version :tv: | videos/Bonus_Scijava_Parallel_Mpi.mp4]]
