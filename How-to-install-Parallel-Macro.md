@@ -4,7 +4,7 @@ This guide will help you install the remote part of the Parallel-Macro.
 If you are using Linux or Mac you will need to use the terminal to connect to the remote HPC cluster.
 If you are using Windows please download, install and use [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) to connect to the cluster.
 
-You need to use your username and password or certificate to connect to the cluster. If you are not sure how contact the administrator of the HPC cluster.
+You need to use your username and password or username, certificate and certificate password to connect to the cluster. If you are not sure how contact the administrator of the HPC cluster.
 
 The Salomon supercomputer is used as an example of a remote HPC cluster in this guide.
 
