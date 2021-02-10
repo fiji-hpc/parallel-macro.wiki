@@ -65,8 +65,6 @@ If no changes to the settings are needed in the future you only need to create a
 
 Try clicking `Plugins` > `Macros` > `Parallel Macro Client`. If the connection is successful a new window titled "HPC Workflow Manager" should appear.
 
-[[give feedback :triangular_flag_on_post: | https://docs.google.com/forms/d/e/1FAIpQLSe5DO4ISHnXthu9MZO_Pwaf8Ie16ODkS2ra5FlG0JJJKWudBg/viewform?usp=sf_link ]]
-
 [[ video version :tv: | videos/2_How_To_Set_Up_The_Paradigm_For_Parallel_Macro.mp4]]
 
 [[ main hub:house: | Short-Guide]] [[ previous :point_left: | How-to-install-HPC-Workflow-Manager-client]] [[ next :point_right: | Using-HPC-Workflow-Manager-to-start-a-new-Macro-job]] 
