@@ -34,8 +34,6 @@ In the “Job dashboard” there are the following five tabs:
 * “Job directories” – contains a listing of the job directories (Input, Output and Working) (see [[example | images/Hpc-workflow-manager-job-directories.png]]); and
 * “Data upload” – contains a listing of the files that were uploaded (see [[example | images/Hpc-workflow-manager-data-upload.png]]);
 
-[[ give feedback :triangular_flag_on_post: | https://docs.google.com/forms/d/e/1FAIpQLSdr9kqvclYTL8Dta0wxfv4iiVN26sglxbl65AORUZH7UtRzgw/viewform?usp=sf_link ]]
-
 [[ watch video :tv: | videos/4_Monitoring_Progress_Output_And_Error_Reporting.mp4 ]]
 
 [[ main hub:house: | Short-Guide]] [[ previous :point_left: | Using-HPC-Workflow-Manager-to-start-a-new-Macro-job]] [[ next :point_right: | How-to-write-a-parallel-Macro]] 
