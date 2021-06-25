@@ -29,7 +29,7 @@ Extract the downloaded archive:
 ```unzip fiji-linux64.zip```
 
 ## Steps to build and install Parallel-Macro the remote cluster.
-```git clone https://github.com/MKrumnikl/Ij1MPIWrapper.git```
+```git clone https://github.com/fiji-hpc/Ij1MPIWrapper.git```
 
 ```cd Ij1MPIWrapper```
 
@@ -63,4 +63,4 @@ Execute the build script which will automatically compile and copy the resulting
 ```./build.sh```
 
 ## Parallel-Macro page
-For updated information you may also check the [[ read me | https://github.com/MKrumnikl/Ij1MPIWrapper/blob/master/README.md]] file on the Parallel-Maccro project page.
+For updated information you may also check the [[ read me | https://github.com/fiji-hpc/Ij1MPIWrapper/blob/master/README.md]] file on the Parallel-Maccro project page.
