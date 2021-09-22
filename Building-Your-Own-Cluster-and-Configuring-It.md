@@ -1,5 +1,3 @@
-# Building Your Own Cluster and Configuring It
-
 This guide will show you how to setup three nodes (e.g. Virtual Machines for testing purposes) running [Ubuntu 18.04](https://releases.ubuntu.com/18.04.5/) and configure them for OpenMPI, OpenPBS and installation of Fiji with parallel macro support.
 
 To mimic the HPC installation, we will need to
