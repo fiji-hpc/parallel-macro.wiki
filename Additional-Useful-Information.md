@@ -1,4 +1,3 @@
-## Additional Usefull Information
 ### Ubuntu Server
 You can also set up the nodes of the virtual cluster using [Ubuntu Server 18.04](https://releases.ubuntu.com/18.04.5/).
 
