@@ -9,12 +9,12 @@ Follow each worksheet in order.
 
 1. [[Monitoring progress, output and error reporting | Monitoring-progress,-output-and-error-reporting]]
 
-1. [[ How to write a parallel Macro | How-to-write-a-parallel-Macro]] 
+1. [[ How to write a parallel macro | How-to-write-a-parallel-Macro]] 
 
 1. [[ How to use the progress reporting functions | How-to-use-the-progress-reporting-functions]]
 
 1. [[Demonstration of a real parallel macro | Demonstration-of-a-real-parallel-macro ]]
 
 ## Advanced
-1. [[How to install Parallel-Macro]]
-1. [[ Running scijava-parallel-mpi though HPC Workflow Manager | Running-scijava-parallel-mpi-though-HPC-Workflow-Manager ]]
+1. [[How to install Parallel Macro]]
+1. [[ Running OpenMPI Ops (scijava-parallel-mpi) though HPC Workflow Manager | Running-scijava-parallel-mpi-though-HPC-Workflow-Manager ]]
