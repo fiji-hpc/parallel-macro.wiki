@@ -1,3 +1,5 @@
+>:warning: Please note that if you are using Fiji on either macOS or Linux, you need to download and install [Oracle JDK 8](https://www.oracle.com/java/technologies/downloads/#java8) which includes JavaFX by default or to download and install a compatible JDK distribution along with its distribution of JavaFX.
+
 HPC Workflow Manager client is available to install through its update site.
 
 ## Instructions
