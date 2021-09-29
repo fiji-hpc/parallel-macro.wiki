@@ -16,5 +16,7 @@ Follow each worksheet in order.
 1. [[Demonstration of a real parallel macro | Demonstration-of-a-real-parallel-macro ]]
 
 ## Advanced
-1. [[How to install Parallel Macro]]
-1. [[ Running OpenMPI Ops (scijava-parallel-mpi) though HPC Workflow Manager | Running-scijava-parallel-mpi-though-HPC-Workflow-Manager ]]
+1. [[Building your own cluster and configuring it|Building Your Own Cluster and Configuring It]]
+    1. [[Additional Useful Information|Additional-Useful-Information]]
+1. [[How to install Parallel Macro | How-to-install-Parallel-Macro ]]
+1. [[Running OpenMPI Ops (scijava-parallel-mpi) though HPC Workflow Manager | Running-scijava-parallel-mpi-though-HPC-Workflow-Manager ]]
