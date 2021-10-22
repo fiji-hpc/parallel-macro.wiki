@@ -12,7 +12,7 @@ A new window will open called “Create job”.
 
 The following is an example of a job running on Salomon using 3 nodes and 24 cores per node running on the "qexp" queue of PBS Professional.
 
-[[images/NewJob.png]]
+[[images/NewJobPBS.png]] [[images/NewJobLSF.png]] [[images/NewJobSlurm.png]]
 
 Perform the following steps:
 * Select the “Macro Execution” radio button from the “Job Type” section.
