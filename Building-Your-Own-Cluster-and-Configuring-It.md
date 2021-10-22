@@ -91,8 +91,8 @@ To fully mimic the standard HPC installation, we need to install an OpenPBS, a j
     * `qmgr -c "create node fiji-vm1"` (Add the first node)
     * `qmgr -c "create node fiji-vm2"` (Add the second node)
     * `qmgr -c "create node fiji-vm3"` (Add the third node)
-    * `qmgr -c "create queue work queue_type=e,started=t,enabled=t"` (Create default queue named *work*)
-    * `qmgr -c "set server default_queue=work"` (Set default queue)
+    * `qmgr -c "create queue qexp queue_type=e,started=t,enabled=t"` (Create default queue named *qexp*)
+    * `qmgr -c "set server default_queue=qexp"` (Set default queue)
     * `qmgr -c "set server flatuid=true"` (Set permission policy)
     * `qmgr -c "s s job_history_enable=1"` (Configure OpenPBS to maintain job history)
     * `exit` (Stop root interactive shell)
@@ -149,7 +149,7 @@ At this point you should have configured the first node, which can be checked by
  fiji@fiji-vm1:/etc/openmpi$ qstat
  Job id            Name             User              Time Use S Queue
  ----------------  ---------------- ----------------  -------- - -----
- 4017.fiji-vm1     STDIN            fiji                     0 Q work 
+ 4017.fiji-vm1     STDIN            fiji                     0 Q qexp 
  ```
 
 ### Compiling OpenMPI with Java Bindings
