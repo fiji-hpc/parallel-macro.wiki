@@ -10,6 +10,8 @@ To create a new job right-click anywhere in the “HPC Workflow Manager” windo
 
 A new window will open called “Create job”. 
 
+The following is an example of a job running on Salomon using 3 nodes and 24 cores per node running on the "qexp" queue of PBS Professional.
+
 [[images/NewJob.png]]
 
 Perform the following steps:
@@ -18,12 +20,16 @@ Perform the following steps:
 * Either type the path or browse for the file manually (by pressing the “Select” button next to the text field).
 If you have not written a parallel Fiji macro script already, you can copy the directory of the [[this example | https://github.com/MKrumnikl/Ij1MPIWrapper/tree/master/src/main/resources/ExampleScripts/HelloWorld]] anywhere on your computer and select the "user.ijm" script.
 * In the “Node Configuration” section, select the number of nodes, number of cores per node by pressing the up and down arrows in the numeric input field.
-* The PBS queue or SLURM partition name is detected automatically depending on which scheduler is used in your cluster. Change it only if you want to use a different queue or partition than the default qexp or batch.
-The following is an example of a job running on Salomon using 3 nodes and 24 cores per node running on the "qexp" queue of PBS Professional.
+* HPC Workflow Manager automatically fills in the most common default name of the PBS queue, LSF queue or Slurm partition depending on which scheduler is used in your cluster. Change it only if you want to use a different queue or partition than the default `qexp` or `batch`.
 
-Press the "Create" button. This will close the "Create Job" window. A new job will appear on the list of jobs.
+>:warning: The scheduler's default queue or partition name may be different in your cluster. In this case you may be able to find the name of the default queue or partition in your cluster's documentation. Alternatively, you can login to the cluster using a terminal and follow these [[troubleshooting instructions | Troubleshooting-Instructions#how-to-find-a-schedulers-default-queue-or-partition]] to find the name.
+
+
+Press the "Create" button.
 
 [[images/createButton.png]]
+
+This will close the "Create Job" window. A new job will appear on the list of jobs.
 ## Upload job files
 
 Right-click on the job and click on the "Upload data" menu item.
