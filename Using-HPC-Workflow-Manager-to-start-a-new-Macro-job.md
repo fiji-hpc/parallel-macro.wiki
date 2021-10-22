@@ -10,9 +10,14 @@ To create a new job right-click anywhere in the “HPC Workflow Manager” windo
 
 A new window will open called “Create job”. 
 
-The following is an example of a job running on Salomon using 3 nodes and 24 cores per node running on the "qexp" queue of PBS Professional.
+The following is an example of a job running on Salomon using 3 nodes and 24 cores per node running on the default queue or partition of the scheduler.
+The screenshots of the example show the desired configuration for all supported schedulers.
 
-[[images/NewJobPBS.png]] [[images/NewJobLSF.png]] [[images/NewJobSlurm.png]]
+[[images/NewJobPBS.png]] 
+
+[[images/NewJobLSF.png]]
+
+[[images/NewJobSlurm.png]]
 
 Perform the following steps:
 * Select the “Macro Execution” radio button from the “Job Type” section.
