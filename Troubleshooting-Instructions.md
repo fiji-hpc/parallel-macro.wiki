@@ -27,7 +27,19 @@ set server default_queue = qexp
 ```
 Copy the name on the right hand side of the equals sign, (`qexp` in this case). 
 
-<!-- ### IBM Spectrum LSF -->
+### IBM Spectrum LSF
+Run the command `bqueues -l`
+
+In the results you will find some lines similar to the following snippet that contain the phrase "This is one of the default queues":
+```
+...
+-------------------------------------------------------------------------------
+
+QUEUE: normal
+  -- For normal low priority jobs, running only if hosts are lightly loaded.  This is one of the default queues.
+...
+```
+Copy the name on the right hand side of the `QUEUE:` text, (`normal` in this case). 
 
 ### For all types of schedulers
 Paste the name you copied to the queue or partition text field of the *New job* dialog of HPC Workflow Manager.
