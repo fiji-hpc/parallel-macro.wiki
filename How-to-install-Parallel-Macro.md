@@ -56,7 +56,7 @@ Copy the jar file in the jars directory of Fiji.
 
 ```cd scijava-parallel-mpi```
 
-If you are not using your home directory for the installation, before running the build script change "$HOME" to "..".
+If you are not using your home directory for the installation, before running the build script change `$HOME` to `..`.
 
 Execute the build script which will automatically compile and copy the resulting jar file in the jars directory of Fiji.
 
