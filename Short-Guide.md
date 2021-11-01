@@ -29,6 +29,6 @@ You can follow each one of the worksheets in order or you may skip some of them 
 
 1. [[Demonstration of a real parallel macro | Demonstration-of-a-real-parallel-macro ]]
 
-1. [[Running OpenMPI Ops (scijava-parallel-mpi) though HPC Workflow Manager | Running-scijava-parallel-mpi-though-HPC-Workflow-Manager ]]
+1. [[Running OpenMPI Ops though HPC Workflow Manager | Running-openmpi-ops-though-HPC-Workflow-Manager ]]
 
 
