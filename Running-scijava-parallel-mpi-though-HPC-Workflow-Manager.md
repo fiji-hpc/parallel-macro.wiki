@@ -1,4 +1,4 @@
-HPC Workflow Manager can also be used with scijava-parallel-mpi.
+HPC Workflow Manager can also be used with OpenMPI Ops.
 
 This tutorial aims to show you how to run a Jython script that contains parallel ops of scijava-parallel-mpi and not how to write one.
 
@@ -10,7 +10,7 @@ We are going to use the famous [peppers photo](http://sipi.usc.edu/database/data
 * **At this stage select "Script" instead of "Macro" in the job type section.**
 * Create an empty directory anywhere.
 * [[Download peppers.tiff |images/peppers.tiff]] image and place it in the directory you created.
-* Create an **empty Jython script** that contains the scijava-parallel-mpi parallel ops. For example name it "peppers.py". (Note the **.py extension** instead of .ijm)
+* Create an **empty Jython script** that contains the OpenMPI Ops. For example name it "peppers.py". (Note the **.py extension** instead of .ijm)
 * Copy this script in the directory you created were you placed "peppers.tiff".
 * Browse to the Jython script.
 * Press the create button.
@@ -61,6 +61,8 @@ print("Done");
 In the folder you should now see the edge detected image of peppers.
 Now you are ready to run Jython jobs with parallel ops in HPC Workflow Manager.
 
-Advanced feature: Parallel-Macro and scijava-parallel-mpi can also be used together either for different parts of the code or the same code using `MPIUtils.split(color, myRank)`.
+Advanced feature: Parallel-Macro and OpenMPI Ops can also be used together either for different parts of the code or the same code using `MPIUtils.split(color, myRank)`.
 
 [[ video version :tv: | videos/Bonus_Scijava_Parallel_Mpi.mp4 ]]
+
+[[ main hub:house: | Short-Guide]] [[ previous :point_left: | Demonstration of a real parallel macro]] 
