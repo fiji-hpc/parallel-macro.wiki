@@ -8,7 +8,7 @@ HPC Workflow Manager client is available to install through its update site.
   * if there are updates listed in the "ImageJ Updater" window press `Apply changes`;
   * restart Fiji;
   * go to `Help  `› `Update...`  › `Manage update sites`;
-* tick `P2E-IT4Innovations`;
+* tick `HPC-ParallelTools`;
 * close the window;
 * click `Apply changes`; and
 * restart Fiji.
