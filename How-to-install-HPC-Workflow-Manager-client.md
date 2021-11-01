@@ -3,14 +3,14 @@
 HPC Workflow Manager client is available to install through its update site.
 
 ## Instructions
-* [[Download | https://imagej.net/Fiji/Downloads ]], install and launch Fiji;
-* go to `Help  `› `Update...`  › `Manage update sites`;
-  * if there are updates listed in the "ImageJ Updater" window press `Apply changes`;
-  * restart Fiji;
-  * go to `Help  `› `Update...`  › `Manage update sites`;
-* tick `HPC-ParallelTools`;
-* close the window;
-* click `Apply changes`; and
+* [[Download | https://imagej.net/Fiji/Downloads ]], install and launch Fiji,
+* go to `Help  `› `Update...`  › `Manage update sites`,
+  * if there are updates listed in the "ImageJ Updater" window press `Apply changes`,
+  * restart Fiji,
+  * go to `Help  `› `Update...`  › `Manage update sites`,
+* tick `HPC-ParallelTools`,
+* close the window,
+* click `Apply changes`, and
 * restart Fiji.
 
 If the plugin has been installed successfully the option `Plugins` > `Macros` > `Parallel Macro Client` should be available.
