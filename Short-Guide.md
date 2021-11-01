@@ -1,6 +1,20 @@
-## Worksheets
-Follow each worksheet in order.
+This short guide has been designed as a series of *worksheets*. 
 
+
+You will need to configure both:
+*  Fiji on the remote cluster, the machine which will process the macros in parallel,
+* and Fiji on your local computer (e.g. a laptop or desktop computer).
+
+You can follow each one of the worksheets in order or you may skip some of them depending on your remote cluster setup.
+
+## Remote cluster
+
+1. [[Building your own cluster and configuring it|Building Your Own Cluster and Configuring It]] (If you have access to an HPC cluster then skip this step.)
+    1. [[Additional Useful Information|Additional-Useful-Information]] (If you have access to an HPC cluster then skip this step.)
+
+1. [[How to install Parallel Macro | How-to-install-Parallel-Macro ]]
+
+## Local computer
 1. [[ How to install HPC Workflow Manager client | How-to-install-HPC-Workflow-Manager-client ]]
 
 1. [[ How to set up the paradigm for Parallel-Macro | How-to-set-up-the-paradigm-for-Parallel-Macro]]
@@ -15,8 +29,6 @@ Follow each worksheet in order.
 
 1. [[Demonstration of a real parallel macro | Demonstration-of-a-real-parallel-macro ]]
 
-## Advanced
-1. [[Building your own cluster and configuring it|Building Your Own Cluster and Configuring It]]
-    1. [[Additional Useful Information|Additional-Useful-Information]]
-1. [[How to install Parallel Macro | How-to-install-Parallel-Macro ]]
 1. [[Running OpenMPI Ops (scijava-parallel-mpi) though HPC Workflow Manager | Running-scijava-parallel-mpi-though-HPC-Workflow-Manager ]]
+
+
