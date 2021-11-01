@@ -1,6 +1,6 @@
 HPC Workflow Manager can also be used with OpenMPI Ops.
 
-This tutorial aims to show you how to run a Jython script that contains parallel ops of scijava-parallel-mpi and not how to write one.
+This tutorial aims to show you how to run a Jython script that contains call to parallel image operations of OpenMPI Ops and not how to write one.
 
 We are going to use the famous [peppers photo](http://sipi.usc.edu/database/database.php?volume=misc&image=13#top) which is considered a standard test image for image processing and use a [Canny edge detector](https://en.wikipedia.org/wiki/Canny_edge_detector) to produce a new output image.
 
