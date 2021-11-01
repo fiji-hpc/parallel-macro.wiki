@@ -8,7 +8,7 @@ To mimic the HPC installation, we will need to
 * [Setup OpenPBS](#Installation-and-Configuration-of-OpenPBS)
 * [Install Fiji with Parallel Macro Plugins](#Fiji-Installation-with-Parallel-Macro-and-OpenMPI-Ops-Support)
 
-We also provide some [[additional useful information | Additional Useful Information ]] to help you reduce the time needed to set up the virtual cluster.
+> :information_source: We also provide some [[additional useful information | Additional Useful Information ]] to help you reduce the time needed to set up the virtual cluster.
 
 ### Basic Installation and Network Setup
 * Install [Ubuntu 18.04](https://releases.ubuntu.com/18.04.5/).  We will use user `fiji` as a default user. 
