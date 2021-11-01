@@ -1,6 +1,9 @@
 In this page you will find a list of common problems and their solutions.
 
+
 ## How to find the default queue or partition of a scheduler.
+<details>
+<summary>Click to expand or collapse this solution.</summary>
 
 The first step is to connect to the cluster using a terminal.
 
@@ -43,3 +46,4 @@ Copy the name on the right hand side of the `QUEUE:` text, (`normal` in this cas
 
 ### For all types of schedulers
 Paste the name you copied to the queue or partition text field of the *New job* dialog of HPC Workflow Manager.
+</details>
