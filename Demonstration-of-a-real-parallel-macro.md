@@ -313,4 +313,4 @@ parFinalize();
 
 [[video version :tv: | videos/7_Demonstration_Of_A_Real_Parallel_Macro.mp4 ]]
 
-[[ main hub:house: | Short-Guide]] [[ previous :point_left: | How-to-use-the-progress-reporting-functions]] [[ next :point_right: | Running scijava parallel mpi though HPC Workflow Manager]] 
+[[ main hub:house: | Short-Guide]] [[ previous :point_left: | How-to-use-the-progress-reporting-functions]] [[ next :point_right: | Running OpenMPI Ops though HPC Workflow Manager]] 
