@@ -244,3 +244,5 @@ The results will be produced to text files `.o<TID>` `.e<TID>` in the current wo
      Java HotSpot(TM) 64-Bit Server VM warning: Using incremental CMS is deprecated and will likely be removed in a future release
 
 Now you should be able to access *fiji-vm1* within the Fiji UI using the *WorkflowParadigm over SSH*.
+
+[[ main hub:house: | Short-Guide]] [[ next :point_right: | How to install Parallel Macro]] 
