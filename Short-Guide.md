@@ -1,7 +1,7 @@
 This short guide has been designed as a series of *worksheets*. 
 
 
-The worksheet will show you how to configure both:
+The worksheets will show you how to configure both:
 * Fiji on the remote cluster, the machine which will process the macros in parallel,
 * and Fiji on your local computer (e.g. a laptop or desktop computer).
 
