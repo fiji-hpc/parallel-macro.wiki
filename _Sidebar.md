@@ -9,7 +9,7 @@
 ## Local computer
 1. [[ How to install HPC Workflow Manager client | How-to-install-HPC-Workflow-Manager-client ]]
 
-1. [[ How to set up the paradigm for Parallel-Macro | How-to-set-up-the-paradigm-for-Parallel-Macro]]
+1. [[ How to set up the paradigm for Parallel Macro | How-to-set-up-the-paradigm-for-Parallel-Macro]]
 
 1. [[ Using HPC Workflow Manager to start a new Macro job | Using-HPC-Workflow-Manager-to-start-a-new-Macro-job]]
 
