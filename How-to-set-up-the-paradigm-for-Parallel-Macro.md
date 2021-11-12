@@ -60,7 +60,7 @@ If correctly selected the name and type entered will be displayed in the “Sele
 
 ![The Profile is Now Selected](images/ShortGuideFigure7.png)
 
-Now the “Paradigm Profiles Configurator” window can be closed.
+Now the “Paradigm Profiles Configurator” window can be closed by pressing the OK button.
 
 If no changes to the settings are needed in the future you only need to create a paradigm profile once. The paradigm profile will be saved for future use.
 
