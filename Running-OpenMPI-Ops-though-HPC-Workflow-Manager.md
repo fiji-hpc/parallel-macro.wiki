@@ -65,4 +65,4 @@ Advanced feature: Parallel-Macro and OpenMPI Ops can also be used together eithe
 
 [video version :tv:](videos/Bonus_Scijava_Parallel_Mpi.mp4)
 
-[main hub:house:](Short-Guide) [previous :point_left:](Demonstration of a real parallel macro) 
+[main hub:house:](Short-Guide) [previous :point_left:](Demonstration-of-a-real-parallel-macro) 

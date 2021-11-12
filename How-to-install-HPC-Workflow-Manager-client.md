@@ -17,5 +17,5 @@ If the plugin has been installed successfully the option `Plugins` > `Macros` > 
 
 [video version :tv:](videos/1_How_To_Install_Hpc_Workflow_Manager_Client.mp4)
 
-[main hub:house:](Short-Guide) [previous :point_left:](How to install Parallel Macro)  [next :point_right:](How-to-set-up-the-paradigm-for-Parallel-Macro)
+[main hub:house:](Short-Guide) [previous :point_left:](How-to-install-Parallel-Macro)  [next :point_right:](How-to-set-up-the-paradigm-for-Parallel-Macro)
 

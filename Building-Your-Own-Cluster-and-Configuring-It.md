@@ -246,4 +246,4 @@ The results will be produced to text files `.o<TID>` `.e<TID>` in the current wo
 
 Now you should be able to access *fiji-vm1* within the Fiji UI using the *WorkflowParadigm over SSH*.
 
-[main hub:house:](Short-Guide)  [next :point_right:](How to install Parallel Macro)
+[main hub:house:](Short-Guide)  [next :point_right:](How-to-install-Parallel-Macro)
