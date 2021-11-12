@@ -63,6 +63,6 @@ Execute the build script which will automatically compile and copy the resulting
 `./build.sh`
 
 ## Parallel Macro page
-For updated information you may also check the [[ read me | https://github.com/fiji-hpc/Ij1MPIWrapper/blob/master/README.md]] file on the Parallel Macro project page.
+For updated information you may also check the [read me]( https://github.com/fiji-hpc/parallel-macro/blob/master/README.md) file on the Parallel Macro project page.
 
-[[ main hub:house: | Short-Guide]] [[ previous :point_left: | Building Your Own Cluster and Configuring It]]  [[ next :point_right: | How to install HPC Workflow Manager client]] 
+[main hub:house:](Short-Guide) [previous :point_left:](Building-Your-Own-Cluster-and-Configuring-It)  [next :point_right:](How-to-install-HPC-Workflow-Manager-client)

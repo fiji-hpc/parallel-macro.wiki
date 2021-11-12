@@ -117,6 +117,6 @@ parFinalize();
 
 Congratulations, you have learned the basics of parallelizing a Macro.
 
-[[ video version :tv: | videos/5_How_To_Write_A_Parallel_Macro.mp4 ]]
+[video version :tv:](videos/5_How_To_Write_A_Parallel_Macro.mp4)
 
-[[ main hub:house: | Short-Guide]] [[ previous :point_left: | Monitoring-progress,-output-and-error-reporting]] [[ next :point_right: | How-to-use-the-progress-reporting-functions]] 
+[main hub:house:](Short-Guide) [previous :point_left:](Monitoring-progress,-output-and-error-reporting) [next :point_right:](How-to-use-the-progress-reporting-functions)

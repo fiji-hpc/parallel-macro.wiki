@@ -8,7 +8,7 @@ To mimic the HPC installation, we will need to
 * [Setup OpenPBS](#Installation-and-Configuration-of-OpenPBS)
 * [Install Fiji with Parallel Macro Plugins](#Fiji-Installation-with-Parallel-Macro-and-OpenMPI-Ops-Support)
 
-> :information_source: We also provide some [[additional useful information | Additional Useful Information ]] to help you reduce the time needed to set up the virtual cluster.
+> :information_source: We also provide some [additional useful information](Additional-Useful-Information) to help you reduce the time needed to set up the virtual cluster.
 
 ### Basic Installation and Network Setup
 * Install [Ubuntu 18.04](https://releases.ubuntu.com/18.04.5/).  We will use user `fiji` as a default user. 
@@ -34,8 +34,9 @@ For sharing the application and data files, we will use NFS (Network File System
   * We can also create a shared working directory there with `mkdir /mnt/shared/work`
   * In `/etc/exports` add the following line giving the access to the second and third node to this shared directory
           
+    
         /mnt/shared  fiji-vm2(rw,sync)  fiji-vm3(rw,sync)
-
+  
 * Install the NFS client on remaining nodes *fiji-vm2* and *fiji-vm3*
   * `sudo apt install nfs-common`
   * Create automatic mount for the shared directory on *fiji-vm2* and *fiji-vm3*. In `/etc/fstab` add the following line
@@ -52,7 +53,7 @@ To access the nodes remotely, install the SSH server and distribute the *fiji-vm
     *  Append the content of `/home/fiji/.ssh/id_rsa.pub` on *fiji-vm1* to `/home/fiji/.ssh/authorized_keys` on *fiji-vm2* and *fiji-vm3*
     * To do this copy *fiji-vm1*'s public key (only) to the shared directory: `cp /home/fiji/.ssh/id_rsa.pub /mnt/shared/fiji-vm1.pub`
     * On the rest of the nodes append the contents of *fiji-vm1*'s public key to `authorized_keys` with the command: `cat /mnt/shared/fiji-vm1.pub >> /home/fiji/.ssh/authorized_keys`
- 
+
  Now you should be able to SSH from *fiji-vm1* to other nodes without requiring the password (try `ssh fiji-vm2` on *fiji-vm1*)
 
 ### Installation and Configuration of OpenPBS
@@ -173,7 +174,7 @@ In order to use OpenMPI with Java we need to compile OpenMPI from sources as the
     fiji-vm2 slots=1
     fiji-vm3 slots=1
     ```
- 
+
  If all is set correctly, you should be able to use OpenMPI and run jobs. To test it, run from the first node *fiji-vm1* `mpirun -np 3 -hostfile /etc/openmpi/openmpi-default-hostfile hostname`. Parameter *-np* defines how many processes you want to run, *-hostfile* defines the list of working nodes and *hostname* is a Unix utility that will printout the hostname of the node on which is executed.
  You should get the following result. If you do not want to run jobs on the first node remove the `fiji-vm1 slots=1` from the hostfile.
   ```
@@ -209,7 +210,7 @@ In order to have exactly the same installation of Fiji on all nodes, we will ins
     * `unzip fiji-linux64.zip`
   * Run and update the Fiji
   * Install the plugins from the *P2E-IT4Innovations* update site
-  
+
  We need to compile the MPI binding for the Fiji
    * Install the prerequisites
      * `sudo apt install maven git`
@@ -245,4 +246,4 @@ The results will be produced to text files `.o<TID>` `.e<TID>` in the current wo
 
 Now you should be able to access *fiji-vm1* within the Fiji UI using the *WorkflowParadigm over SSH*.
 
-[[ main hub:house: | Short-Guide]] [[ next :point_right: | How to install Parallel Macro]] 
+[main hub:house:](Short-Guide)  [next :point_right:](How to install Parallel Macro)

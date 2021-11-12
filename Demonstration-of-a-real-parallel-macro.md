@@ -110,7 +110,7 @@ setBatchMode(false);
 ```
 
 ## Grouping into tasks for monitoring purposes
-[[images/serial.png]]
+![Serial](images/serial.png)
 
 _Serial version_
 
@@ -122,7 +122,7 @@ Let's group the fourteen (14) steps in the following four (4) tasks:
 * **M**aximum projection:  Maximum projection calculation, get title of maxi-mum projection, save maximum projection, create and save AVI movie.
 
 ## Parallelization
-[[images/parallel.png]]
+![Parallel](images/parallel.png)
 
 _parallel version_
 
@@ -311,6 +311,6 @@ parInit();
 parFinalize();
 ```
 
-[[video version :tv: | videos/7_Demonstration_Of_A_Real_Parallel_Macro.mp4 ]]
+[video version :tv:](videos/7_Demonstration_Of_A_Real_Parallel_Macro.mp4)
 
-[[ main hub:house: | Short-Guide]] [[ previous :point_left: | How-to-use-the-progress-reporting-functions]] [[ next :point_right: | Running OpenMPI Ops though HPC Workflow Manager]] 
+[main hub:house:](Short-Guide) [previous :point_left:](How-to-use-the-progress-reporting-functions) [next :point_right:]( Running OpenMPI Ops though HPC Workflow Manager)

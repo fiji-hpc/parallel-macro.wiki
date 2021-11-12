@@ -9,7 +9,7 @@ We are going to use the famous [peppers photo](http://sipi.usc.edu/database/data
 * right click and click on the "Create a new job" menu item.
 * **At this stage select "Script" instead of "Macro" in the job type section.**
 * Create an empty directory anywhere.
-* [[Download peppers.tiff |images/peppers.tiff]] image and place it in the directory you created.
+* [Download peppers.tiff](images/peppers.tiff) image and place it in the directory you created.
 * Create an **empty Jython script** that contains the OpenMPI Ops. For example name it "peppers.py". (Note the **.py extension** instead of .ijm)
 * Copy this script in the directory you created were you placed "peppers.tiff".
 * Browse to the Jython script.
@@ -63,6 +63,6 @@ Now you are ready to run Jython jobs with parallel ops in HPC Workflow Manager.
 
 Advanced feature: Parallel-Macro and OpenMPI Ops can also be used together either for different parts of the code or the same code using `MPIUtils.split(color, myRank)`.
 
-[[ video version :tv: | videos/Bonus_Scijava_Parallel_Mpi.mp4 ]]
+[video version :tv:](videos/Bonus_Scijava_Parallel_Mpi.mp4)
 
-[[ main hub:house: | Short-Guide]] [[ previous :point_left: | Demonstration of a real parallel macro]] 
+[main hub:house:](Short-Guide) [previous :point_left:](Demonstration of a real parallel macro) 

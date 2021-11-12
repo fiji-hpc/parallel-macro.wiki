@@ -75,4 +75,4 @@ Turn off the *fiji-vm1* virtual machine, and set the new NAT Network with the fo
 
 Start *fiji-vm1*, now you should be able to connect using the `fiji` username and password you set to connect though SSH.
 
-[[ main hub:house: | Short-Guide]] [[ parent worksheet :point_up: | Building Your Own Cluster and Configuring It]]
+[main hub:house:](Short-Guide) [parent worksheet :point_up:](Building Your Own Cluster and Configuring It)
