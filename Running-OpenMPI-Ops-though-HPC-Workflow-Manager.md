@@ -5,7 +5,7 @@ This tutorial aims to show you how to run a Jython script that contains call to 
 We are going to use the famous [peppers photo](http://sipi.usc.edu/database/database.php?volume=misc&image=13#top) which is considered a standard test image for image processing and use a [Canny edge detector](https://en.wikipedia.org/wiki/Canny_edge_detector) to produce a new output image.
 
 * Start fiji.
-* Click on `Plugins` > `Macros` > `Parallel Macro Client`.
+* Click on `Plugins` > `HPC-ParallelTools` > `HPC Workflow Manager`.
 * right click and click on the "Create a new job" menu item.
 * **At this stage select "Script" instead of "Macro" in the job type section.**
 * Create an empty directory anywhere.

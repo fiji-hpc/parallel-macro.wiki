@@ -1,5 +1,5 @@
-## How to open Paradigm Profiles Manager
-First, open the `Paradigm Profiles Manager` from the menu of Fiji by selecting `Plugins` > `Scijava parallel` > `Paradigm Profiles Manager`.
+## How to open Paradigm Profiles Configurator
+First, open the `Paradigm Profiles Configurator` from the menu of Fiji by selecting `Plugins` > `HPC-ParallelTools` > `Paradigm Profiles Configurator`.
 
 ![Open Paradigm Profile Manager](images/OpenParadigmProfileManager.png)
 
@@ -60,11 +60,11 @@ If correctly selected the name and type entered will be displayed in the “Sele
 
 ![The Profile is Now Selected](images/ShortGuideFigure7.png)
 
-Now the “Paradigm Profiles Manager” window can be closed.
+Now the “Paradigm Profiles Configurator” window can be closed.
 
 If no changes to the settings are needed in the future you only need to create a paradigm profile once. The paradigm profile will be saved for future use.
 
-Try clicking `Plugins` > `Macros` > `Parallel Macro Client`. If the connection is successful a new window titled "HPC Workflow Manager" should appear.
+Try clicking `Plugins` > `HPC-ParallelTools` > `HPC Workflow Manager`. If the connection is successful a new window titled "HPC Workflow Manager" should appear.
 
 [video version :tv:](videos/2_How_To_Set_Up_The_Paradigm_For_Parallel_Macro.mp4)
 

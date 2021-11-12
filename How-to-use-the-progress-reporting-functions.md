@@ -1,6 +1,6 @@
 ### Reminder
 * Start Fiji.
-* Start the Parallel Macro Client. (`Plugins` > `Macros` > `Parallel Macro Client`).
+* Start the Parallel Macro Client. (``Plugins` > `HPC-ParallelTools` > `HPC Workflow Manager`).
 * Create a new directory on your local machine called "progress".
 * Create an empty Macro script called "progress.ijm" inside the empty directory you created.
 * Create a new job with __one (1) compute node__ selecting the Macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the Macro script. Press the "Create" button.)

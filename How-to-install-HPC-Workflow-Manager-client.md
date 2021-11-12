@@ -13,7 +13,7 @@ HPC Workflow Manager client is available to install through its update site.
 * click `Apply changes`, and
 * restart Fiji.
 
-If the plugin has been installed successfully the option `Plugins` > `Macros` > `Parallel Macro Client` should be available.
+If the plugin has been installed successfully the option `Plugins` > `HPC-ParallelTools` should be available.
 
 [video version :tv:](videos/1_How_To_Install_Hpc_Workflow_Manager_Client.mp4)
 

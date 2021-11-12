@@ -1,6 +1,6 @@
 ## Description
 
-The script used in this demonstration was kindly provided by Bruno Vellutini. It is representative of a typical pipeline found in molecular biology scripts that he has written and uses. It is representative of the embarrassingly parallel type of workload that Parallel-Macro can be used to parallelize.
+The script used in this demonstration was kindly provided by Bruno Vellutini. It is representative of a typical pipeline found in molecular biology scripts that he has written and uses. It is representative of the embarrassingly parallel type of workload that Parallel Macro can be used to parallelize.
 
 The script performs the computationally intensive conversion of the raw data obtained from a microscope in CZI format to TIFF images and AVI movies that can be opened and visualized on any computer. At the same time it saves the raw and processed data as TIFFs that are to be used in downstream analysis. Specifically it performs the following functions:
 
@@ -13,7 +13,7 @@ The next steps are specific image processing methods that the biologist does to 
 
 ## Original serial script
 * Start Fiji.
-* Start the Parallel Macro Client. (`Plugins` > `Macros` > `Parallel Macro Client`).
+* Start the Parallel Macro Client. (`Plugins` > `HPC-ParallelTools` > `HPC Workflow Manager`).
 * Create a new directory on your local machine called "bruno_serial".
 * Create an empty Macro script called "bruno_serial.ijm" inside the empty directory you created.
 * Create a new job with __one (1) compute node__ selecting the Macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the Macro script. Press the "Create" button.)
@@ -129,7 +129,7 @@ _parallel version_
 Let’s parallelize the script by assigning each of the nine iterations of the loop to a separate compute node.
 
 * Start Fiji.
-* Start the Parallel Macro Client. (`Plugins` > `Macros` > `Parallel Macro Client`).
+* Start the Parallel Macro Client. (`Plugins` > `HPC-ParallelTools` > `HPC Workflow Manager`).
 * Create a new directory on your local machine called "bruno_serial".
 * Create an empty Macro script called "bruno_serial.ijm" inside the empty directory you created.
 * Create a new job with __four (4) compute nodes__ selecting the Macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the Macro script. Set the compute nodes to four (4). Press the "Create" button.)

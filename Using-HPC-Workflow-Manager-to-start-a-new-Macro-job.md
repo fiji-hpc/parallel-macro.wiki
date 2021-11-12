@@ -1,5 +1,5 @@
 ## Open the HPC Workflow Manager window
-Select `Plugins` > `Macros` > `Parallel Macro Client`
+Select `Plugins` > `HPC-ParallelTools` > `HPC Workflow Manager`
 
 ![Open HPC Workflow Manager](images/OpenParallelMacroClient.png)
 
