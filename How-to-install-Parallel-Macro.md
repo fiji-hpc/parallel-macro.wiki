@@ -15,7 +15,7 @@ The Salomon supercomputer is used as an example of a remote HPC cluster in this 
   * IBM Spectrum LSF
 * Bash or compatible shell.
 * SSH must be available.
-* OpenMPI must be available and installed with java bindings.
+* Open MPI must be available and installed with java bindings.
 
 ## Download and install Fiji on the remote-cluster
 Execute the following commands after connecting to the remote cluster:

@@ -48,10 +48,10 @@ This section will show you how to configure Oracle VirtualBox in order to:
 
 Follow the steps:
 * From the main menu of Oracle VirtualBox select `File > Preferences` to open the `Preferences` window.
-* Select the Network tab from the left side of the window.
+* Select the `Network` tab from the left side of the window.
 * Select the green plus button from the right side of the window.
-* Select the newly created item on the `NAT Networks` list.
-* Set the `Eneble Network` select box.
+* Double click the newly created item on the `NAT Networks` list.
+* Set the `Enable Network` select box.
 * Set the text value of the field `Network Name` to "TheNatNetwork".
 * Set the text value of the field `Network CIDR` to "10.0.2.0/24".
 * Click on the `Port Forwarding` button, a new window will appear.

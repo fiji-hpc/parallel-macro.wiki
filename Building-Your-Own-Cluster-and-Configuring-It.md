@@ -1,10 +1,10 @@
-This guide will show you how to setup three nodes (e.g. Virtual Machines for testing purposes) running [Ubuntu 18.04](https://releases.ubuntu.com/18.04.5/) and configure them for OpenMPI, OpenPBS and installation of Fiji with parallel macro support.
+This guide will show you how to setup three nodes (e.g. Virtual Machines for testing purposes) running [Ubuntu 18.04](https://releases.ubuntu.com/18.04.5/) and configure them for Open MPI, OpenPBS and installation of Fiji with parallel macro support.
 
 To mimic the HPC installation, we will need to
 * [Install Virtual Machines (VMs) and configure their network](#Basic-Installation-and-Network-Setup)
 * [Setup shared storage](#Setting-NFS-Shared-Storage)
 * [Setup remote access](#Setting-remote-access-via-SSH)
-* [Setup OpenMPI](#Compiling-OpenMPI-with-Java-Bindings)
+* [Setup Open MPI](#Compiling-OpenMPI-with-Java-Bindings)
 * [Setup OpenPBS](#Installation-and-Configuration-of-OpenPBS)
 * [Install Fiji with Parallel Macro Plugins](#Fiji-Installation-with-Parallel-Macro-and-OpenMPI-Ops-Support)
 
@@ -83,7 +83,7 @@ To fully mimic the standard HPC installation, we need to install an OpenPBS, a j
     *  `sudo nano /var/spool/pbs/mom_priv/config` and change `$clienthost CHANGE_THIS_TO_PBS_SERVER_HOSTNAME` to `$clienthost fiji-vm1`
   * Only on the server node (*fiji-vm1*):
     * `sudo apt --fix-broken install ./openpbs-server_20.0.1-1_amd64.deb` (Install the server with all dependencies)
-    * `sudo apt --fix-broken install ./openpbs-devel_20.0.1-1_amd64.deb` (This is necessary to be able to make OpenMPI work with OpenPBS when we manually build OpenMPI as you will see in the next section)
+    * `sudo apt --fix-broken install ./openpbs-devel_20.0.1-1_amd64.deb` (This is necessary to be able to make Open MPI work with OpenPBS when we manually build Open MPI as you will see in the next section)
   * We need to configure OpenPBS only on the first node:
     * `sudo su` (The following commands must be executed in the superuser) 
     * `. /etc/profile.d/pbs.sh` (Sets the environment variables)
@@ -153,30 +153,31 @@ At this point you should have configured the first node, which can be checked by
  4017.fiji-vm1     STDIN            fiji                     0 Q qexp 
  ```
 
-### Compiling OpenMPI with Java Bindings
-In order to use OpenMPI with Java we need to compile OpenMPI from sources as the OpenMPI in Ubuntu packages are not compiled with the Java feature.
+### Compiling Open MPI with Java Bindings
+In order to use Open MPI with Java we need to compile Open MPI from sources as the Open MPI in Ubuntu packages are not compiled with the Java feature.
   * Install the prerequisites (C and Java compiler)
     * `sudo apt install build-essential`
     * `sudo apt install openjdk-8-jdk openjdk-8-jre` (we need to use Java 8 and not a default 11 due to an older version of Java used in Fiji)
     * `sudo apt install libssl-dev libz-dev` (dependencies for correct build with PBS support)  
-  * Download OpenMPI from www.open-mpi.org and extract it
+  * Download Open MPI from www.open-mpi.org and extract it
     * `wget https://download.open-mpi.org/release/open-mpi/v4.1/openmpi-4.1.1.tar.gz`
     * `tar xvfz openmpi-4.1.1.tar.gz`
-  * Configure the OpenMPI to install to shared directory, enable OpenPBS and Java bindings.
+  * Configure the Open MPI to install to shared directory, enable OpenPBS and Java bindings.
     * `cd openmpi-4.1.1`
     * `./configure --prefix=/mnt/shared/openmpi/ --with-tm=/opt/pbs --enable-mpi-java`
   * Compile and install the binaries and register the libraries
     * `sudo make install`
     * `sudo ldconfig`   
-  * On the first node *fiji-vm1* add all nodes to the default OpenMPI hostfile `/etc/openmpi/openmpi-default-hostfile`
+  * On the first node *fiji-vm1* add all nodes to the default Open MPI hostfile `/etc/openmpi/openmpi-default-hostfile`
     ```
     fiji-vm1 slots=1
     fiji-vm2 slots=1
     fiji-vm3 slots=1
     ```
 
- If all is set correctly, you should be able to use OpenMPI and run jobs. To test it, run from the first node *fiji-vm1* `mpirun -np 3 -hostfile /etc/openmpi/openmpi-default-hostfile hostname`. Parameter *-np* defines how many processes you want to run, *-hostfile* defines the list of working nodes and *hostname* is a Unix utility that will printout the hostname of the node on which is executed.
+ If all is set correctly, you should be able to use Open MPI and run jobs. To test it, run from the first node *fiji-vm1* `mpirun -np 3 -hostfile /etc/openmpi/openmpi-default-hostfile hostname`. Parameter *-np* defines how many processes you want to run, *-hostfile* defines the list of working nodes and *hostname* is a Unix utility that will printout the hostname of the node on which is executed.
  You should get the following result. If you do not want to run jobs on the first node remove the `fiji-vm1 slots=1` from the hostfile.
+
   ```
   fiji@fiji-vm1:~$ mpirun -np 3 -hostfile /etc/openmpi/openmpi-default-hostfile hostname
   fiji-vm3
@@ -185,15 +186,15 @@ In order to use OpenMPI with Java we need to compile OpenMPI from sources as the
   ```
 
 ### Installation of Environment Module
-We need to set the environment variables on all compute nodes that use OpenMPI when we need to use it. To do this we will install [Environment Modules](https://modules.readthedocs.io/en/latest/) and create an OpenMPI module that will set the correct paths.
+We need to set the environment variables on all compute nodes that use Open MPI when we need to use it. To do this we will install [Environment Modules](https://modules.readthedocs.io/en/latest/) and create an Open MPI module that will set the correct paths.
 * Install the Ubuntu Environment Module package `sudo apt-get install -y environment-modules` 
-* Create a directory for the OpenMPI module `sudo mkdir /usr/share/modules/modulefiles/openmpi`
-* Create the file that describes the OpenMPI module `sudo nano /usr/share/modules/modulefiles/openmpi/4.1.1-GCC-7.5.0-3`
-* Enter the following in the module file (named `4.1.1-GCC-7.5.0-3` for the version of OpenMPI and GCC used to compile it):
+* Create a directory for the Open MPI module `sudo mkdir /usr/share/modules/modulefiles/openmpi`
+* Create the file that describes the Open MPI module `sudo nano /usr/share/modules/modulefiles/openmpi/4.1.1-GCC-7.5.0-3`
+* Enter the following in the module file (named `4.1.1-GCC-7.5.0-3` for the version of Open MPI and GCC used to compile it):
   ```
   #%Module 1.0
   #
-  #  OpenMPI module for use with 'environment-modules' package:
+  #  Open MPI module for use with 'environment-modules' package:
   #
   conflict                mpi
   prepend-path            PATH            /mnt/shared/openmpi/bin
@@ -220,7 +221,7 @@ In order to have exactly the same installation of Fiji on all nodes, we will ins
      * `mvn package`
    * Copy the JAR binary to shared Fiji installation
      * `cp target/ParallelMacro-0.0.1-SNAPSHOT.jar /mnt/shared/Fiji.app/jars/`
-   * Copy the OpenMPI Java binding to the Fiji as well (not necessary, should be automatically detected)
+   * Copy the Open MPI Java binding to the Fiji as well (not necessary, should be automatically detected)
      * `cp /usr/local/lib/mpi.jar /mnt/shared/Fiji.app/jars/`  
 
 ### Test Fiji with Parallel Macro in CLI
@@ -244,6 +245,6 @@ The results will be produced to text files `.o<TID>` `.e<TID>` in the current wo
      Java HotSpot(TM) 64-Bit Server VM warning: ignoring option PermSize=128m; support was removed in 8.0
      Java HotSpot(TM) 64-Bit Server VM warning: Using incremental CMS is deprecated and will likely be removed in a future release
 
-Now you should be able to access *fiji-vm1* within the Fiji UI using the *WorkflowParadigm over SSH*.
+Now you should be able to access *fiji-vm1* within the Fiji UI using the *SSH*.
 
 [main hub:house:](Short-Guide)  [next :point_right:](How-to-install-Parallel-Macro)
