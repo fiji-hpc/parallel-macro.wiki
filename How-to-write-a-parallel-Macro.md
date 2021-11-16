@@ -2,12 +2,12 @@
 * Start Fiji.
 * Start the HPC Workflow Manager. (`Plugins` > `HPC-ParallelTools` > `HPC Workflow Manager`).
 * Create a new directory on your local machine called "greetings".
-* Create an empty Macro script called "greetings.ijm" inside the empty directory you created.
-* Create a new job with __three (3) compute node__ selecting the Macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the Macro script. Set three (3) compute nodes. Press the "Create" button.)
+* Create an empty macro script called "greetings.ijm" inside the empty directory you created.
+* Create a new job with __three (3) compute node__ selecting the macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the macro script. Set three (3) compute nodes. Press the "Create" button.)
 
 ### Simple greeting example
 
-Let's write a simple “greeting” Macro script where each node will greet the rest with a print message and wait for the rest to greet it as well. Then it will announce its departure and end. No node should finish before all of them have introduced themselves. Let’s start:
+Let's write a simple “greeting” macro script where each node will greet the rest with a print message and wait for the rest to greet it as well. Then it will announce its departure and end. No node should finish before all of them have introduced themselves. Let’s start:
 
 First, we can write a serial version:
 ``` java
@@ -26,7 +26,7 @@ parInit();
 parFinalize();
 ```
 
-Very well, our program is now parallelized. However, the messages no longer make sense.
+Very well, our program is now parallelized. However, the messages no longer make sense as they will be printed tree times.
 
 We should get the id of the node and print it instead as well as the total number of the nodes (just for fun).
 
@@ -111,11 +111,11 @@ parFinalize();
 ```
 
 ### Reminder
-* Save the final Macro, or copy-paste the last code snippet and save the Macro.
+* Save the final macro, or copy-paste the last code snippet and save the macro.
 * Upload the data before starting the job. (Right-click the row of the job you created in the "HPC Workflow Manager" window and click the "Upload data" context menu item.)
 * Start the job.
 
-Congratulations, you have learned the basics of parallelizing a Macro.
+Congratulations, you have learned the basics of parallelizing a macro.
 
 [video version :tv:](videos/5_How_To_Write_A_Parallel_Macro.mp4)
 

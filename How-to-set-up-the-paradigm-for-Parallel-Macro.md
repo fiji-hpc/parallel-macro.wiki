@@ -4,19 +4,19 @@ First, open the `Paradigm Profiles Configurator` from the menu of Fiji by select
 ![Open Paradigm Profile Manager](images/OpenParadigmProfileManager.png)
 
 ## How to create a new paradigm profile
-Then fill-out a name for example “cluster” in the text field of the “New profile” section.
+Then fill-out a name for example “cluster” in the text field of the “Create new profile” section.
 
 ![Profile Name](images/ShortGuideFigure1.png)
 
-Select the type of the paradigm by selecting “HPCWorkflowJobManager” from the selection box in the middle of the “New profile” section.
+Select the type of the paradigm by selecting “HPCWorkflowJobManager” from the selection box in the middle of the “Create new profile” section.
 
 ![Select Paradigm Type](images/ShortGuideFigure2.png)
 
-Select the option “WorkflowParadigm over ssh” this will use SSH to communicate with the remote cluster. The other option uses the [HEAppE middleware ](https://code.it4i.cz/ADAS/HEAppE/Middleware/-/wikis/home) which can be used if it is installed and configured separately from HPC Workflow Manager and Parallel-Macro.
+Select the option “SSH” this will use SSH to communicate with the remote cluster. The other option uses the [HEAppE middleware ](https://code.it4i.cz/ADAS/HEAppE/Middleware/-/wikis/home) which can be used if it is installed and configured separately from HPC Workflow Manager and Parallel Macro.
 
 ![Select Paradigm Manager](images/ShortGuideFigure3.png)
 
-Press the “Create” button found in the “New profile” subsection.
+Press the “Create” button found in the “Create new profile” subsection.
 
 ![Press the Create Button](images/ShortGuideFigure4.png)
 
@@ -48,7 +48,7 @@ In the HPC setting section it is important to note the following:
 Once the information is correct press ok. The settings will be saved.
 
 ## How to use the new paradigm profile
-Select the paradigm profile from the combo box in the “All profiles” section.
+Select the paradigm profile you created from the combo box in the “Choose an existing profile” section.
 
 ![Choose Existing Profile](images/ShortGuideFigure5.png)
 
@@ -56,7 +56,7 @@ Press the Select button.
 
 ![Select Existing Profile](images/ShortGuideFigure6.png)
 
-If correctly selected the name and type entered will be displayed in the “Selected profile” section.
+If correctly selected, the name and type entered will be displayed in the “Currently selected profile” section.
 
 ![The Profile is Now Selected](images/ShortGuideFigure7.png)
 

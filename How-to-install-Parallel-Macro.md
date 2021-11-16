@@ -51,7 +51,7 @@ Copy the jar file in the jars directory of Fiji.
 
 `cd ../..`
 
-## How to install scijava-parallel-mpi on the same remote Fiji
+## How to install OpenMPI Ops on the same remote Fiji
 `git clone https://github.com/fiji-hpc/scijava-parallel-mpi`
 
 `cd scijava-parallel-mpi`

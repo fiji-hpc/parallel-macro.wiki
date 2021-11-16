@@ -2,10 +2,10 @@
 * Start Fiji.
 * Start the HPC Workflow Manager. (``Plugins` > `HPC-ParallelTools` > `HPC Workflow Manager`).
 * Create a new directory on your local machine called "progress".
-* Create an empty Macro script called "progress.ijm" inside the empty directory you created.
-* Create a new job with __one (1) compute node__ selecting the Macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the Macro script. Press the "Create" button.)
+* Create an empty macro script called "progress.ijm" inside the empty directory you created.
+* Create a new job with __one (1) compute node__ selecting the macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the macro script. Press the "Create" button.)
 
-### The Macro code
+### The macro code
 Let's assume that we have recorded a macro that consists of three very slow image operations.
 
 ``` java
@@ -35,13 +35,13 @@ for (i = 0; i < images; i++) {
 
 `120 images * 3 operations * 5 seconds/operation = 1800 seconds = 30 minutes`
 
-As you can see Macro scripts can take a lot of time to finish.
+As you can see macro scripts can take a lot of time to finish.
 
 We need a way to report progress. 
 
 Fortunately, Parallel Macro makes this possible.
 
-Add `parInit();` in the beginning of the Macro and `parFinalize();` at the very end of the Macro.
+Add `parInit();` in the beginning of the macro and `parFinalize();` at the very end of the macro.
 
 Now we will split the operations into tasks. The user determines the split as desired.
 
@@ -60,7 +60,7 @@ You must report all the tasks before you start changing their progress. To do th
 Add calls to `parReportProgress();` for each task to change the progress.
 Tasks have an auto-incremented id starting from zero (0).
 
-The Macro should now look like this:
+The macro should now look like this:
 
 ``` java
 function imageOperation1() {
@@ -104,7 +104,7 @@ parReportProgress(task2, (i+1)/images * 100);
 parReportProgress(task3, (i+1)/images * 100);
 ```
 
-Because in Macro numbers are always of double type and the progress is integer you may want to set the progress to 100 once it is done to prevent setting the progress to 99 which can be confusing as it is not possible to tell if it was a rounding error or the task finished successfully.
+Because in macro numbers are always of double type and the progress is integer you may want to set the progress to 100 once it is done to prevent setting the progress to 99 which can be confusing as it is not possible to tell if it was a rounding error or the task finished successfully.
 
 ``` java
 function imageOperation1() {
@@ -141,7 +141,7 @@ parFinalize();
 ```
 
 ### Reminder
-* Save the final Macro, or copy-paste the last code snippet and save the Macro.
+* Save the final macro, or copy-paste the last code snippet and save the macro.
 * Upload the data before starting the job. (Right-click the row of the job you created in the "HPC Workflow Manager" window and click the "Upload data" context menu item.)
 * Start the job.
 
