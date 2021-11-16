@@ -22,7 +22,7 @@ Before following the same steps as with the Ubuntu Desktop, you need to:
 * `sudo netplan apply` apply the new settings.
 * Repeat for each virtual machine in the virtual cluster with the correct address as mentioned in the [network setup](#Basic-Installation-and-Network-Setup) section.
 
-### Clone a Virtual Machine
+### Clone a virtual machine
 Provided you are using Oracle VirtualBox, to save time during installation you can clone the virtual machine. To do this, follow the steps:
 * Start VirtualBox.
 * Right-click the *fiji-vm1* virtual machine and select the `clone` menu item.
@@ -42,6 +42,7 @@ Permanently change the hostname of the virtual machine:
 You can repeat this process for `fiji-vm3` after you have followed all steps necessary to set up a compute node.
 
 ### Accessing the Virtual Machine in Host
+
 This section will show you how to configure Oracle VirtualBox in order to:
 * use HPC Workflow Manager from the host and connect to the virtual cluster. 
 * connect to the virtual machine using terminal from the host. On Microsoft Windows, [PuTTY](https://www.putty.org/) can be  used. This way it is easy to copy and paste while following this guide, without the need to install VirtualBox Guest Additions, or in the case a GUI is not available on the virtual cluster (Ubuntu Server).
@@ -74,6 +75,28 @@ Turn off the *fiji-vm1* virtual machine, and set the new NAT Network with the fo
 * Click the OK button.
 
 Start *fiji-vm1*, now you should be able to connect using the `fiji` username and password you set to connect though SSH.
+
+
+
+### SSH Paradigm Manager Settings
+
+These settings should work if you followed the worksheet's instructions step by step without any modification to the instructions.
+
+| Settings                       | Value               | Your Action                                                  |
+| ------------------------------ | ------------------- | ------------------------------------------------------------ |
+| **Host name**                  | localhost           | *Copy-paste the value.*                                      |
+| **Port number**                | 4444                | *Copy-paste the value.*                                      |
+| **Username**                   | fiji                | *Copy-paste the value.*                                      |
+| **Authentication method**      | Password            | *Select the "Password" radio button.*                        |
+| **Key File**                   | -                   | *Do nothing.*                                                |
+| **Key file password**          | -                   | *Do nothing.*                                                |
+| **Password**                   | 123pass             | *Replace with the password you chose during installation of ubuntu.* |
+| **Remote directory with Fiji** | /home/user/Fiji.app | *Copy-paste the value.*                                      |
+| **Remote working directory**   | /mnt/shared/work    | Copy-paste the value.                                        |
+| **Working directory**          | C:\Documents\WD     | *Create a directory in you local machine and browse to it*.  |
+| **Advanced settings**          | Selected            | *Do nothing, selected by default.*                           |
+
+
 
 [main hub:house:](Short-Guide) [parent worksheet :point_up:](Building-Your-Own-Cluster-and-Configuring-It)
 

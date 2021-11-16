@@ -28,11 +28,12 @@ _The job is running and the progress indicators display the progress for each ta
 
 In the “Job dashboard” there are the following five tabs:
 
-* “Macro progress” – this tab is described in the previous section Inspecting progress (see [example]( images/Hpc-workflow-manager-macro-progress.png)),
-* “Error output” - the error output and warnings that are redirected live from the HPC cluster (see [example](images/Hpc-workflow-manager-error-output.png)),
-* “Other output”- the live redirected standard output from the cluster in the tab (see [example](images/Hpc-workflow-manager-other-output.png)),
-* “Job directories” – contains a listing of the job directories (Input, Output and Working) (see [example](images/Hpc-workflow-manager-job-directories.png)), and
-* “Data upload” – contains a listing of the files that were uploaded (see [example](images/Hpc-workflow-manager-data-upload.png)).
+* "Macro progress" – this tab is described in the previous section Inspecting progress (see [example]( images/Hpc-workflow-manager-macro-progress.png)),
+* "Error output" - the error output and warnings that are redirected live from the HPC cluster (see [example](images/Hpc-workflow-manager-error-output.png)),
+* "Other output"- the live redirected standard output from the cluster in the tab (see [example](images/Hpc-workflow-manager-other-output.png)),
+* "Job directories" – contains a listing of the job directories (Input, Output and Working) (see [example](images/Hpc-workflow-manager-job-directories.png)),
+* "Data upload" – contains a listing of the files that were uploaded (see [example](images/Hpc-workflow-manager-data-upload.png)), and
+* "Remote job info" – contains a display of the remote job information as well as the ability to preview the remote command (see [example](images/RemoteJobInfo.png)).
 
 [video version :tv:](videos/4_Monitoring_Progress_Output_And_Error_Reporting.mp4)
 

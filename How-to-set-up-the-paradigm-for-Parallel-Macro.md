@@ -21,38 +21,39 @@ Press the “Create” button found in the “Create new profile” subsection.
 ![Press the Create Button](images/ShortGuideFigure4.png)
 
 A new window will open.
-Fill-out the connection details.
 
 ![SSH Settings](images/SshSettings.png)
 
-| Settings | Value | Action |
-| --- | --- | --- |
-| **Host name** | Salomon.it4i.cz | *copy-paste* |
-| **Port number** | 22 | *copy-paste* |
-| **Username** | dd-20-36-01 | *replace dd-20-36-01 with your username* |
-| **Authentication method** | Key file | *select* |
-| **Key file password** | 123pass | *replace with your password* |
-| **Password** | | *do nothing* |
-| **Remote directory with Fiji** | /scratch/work/project/dd-20-36/Fiji.app | *copy-paste* |
-| **Remote ImageJ command** | ImageJ-linux64 | *copy-paste* |
-| **Working directory** | C:\Documents\WD | *create a directory in you local machine and browse to it* |
-| **Remote working directory** | /home/training/dd-20-36-01/WD | *replace dd-20-36-01 with your username* |
+Fill-out the connection details according to the instractions in the table bellow.
 
-The username and the key file (public certificate) and/or password are the ones of the system that you are connecting to. In the example of the picture, they are the credentials to connect to the Salomon supercomputer.
-In the HPC setting section it is important to note the following:
+> :information_source: If you are using the virtual cluster based on the ["Building your own cluster and configuring it"](Building-Your-Own-Cluster-and-Configuring-It) worksheet, then adapt the values from [this table](Additional-Useful-Information#SSH Paradigm Manager Settings).
+>
+> If you are participating a workshop organized by IT4Innovations adapt the values from [this table](Workshop#SSH Paradigm Manager Settings).
 
-* You can use any Fiji installation in the remote machine that you would normally have access to if you connected using SSH normally.
-* The remote command is the executable of Fiji in the directory specified previously.
-* The working directory is local, you need to create one as it is not automatically created.
-* The remote working directory is on the cluster. Enter a path that you have all the rights. It will be created automatically if you have access.
-Once the information is correct press ok. The settings will be saved.
+
+| Settings                       | Example Value                           | Your Action                                                  |
+| ------------------------------ | --------------------------------------- | ------------------------------------------------------------ |
+| **Host name**                  | Salomon.it4i.cz                         | *Replace "Salomon.it4i.cz" with the host name of the remote cluster you are connecting to.* |
+| **Port number**                | 22                                      | *Replace the port number with the one of your remote cluster, usualy it is port number 22.* |
+| **Username**                   | dd-20-36-01                             | *Replace "dd-20-36-01" with your username for the remote cluster.* |
+| **Authentication method**      | Key file                                | *Select "Key file" radio button.*                            |
+| **Key File**                   | C:\Documents\id_rsa-dd-20-36-01         | *Select the remote cluster's certificate location in your local computer.* |
+| **Key file password**          | 123pass                                 | *Replace with your password.*                                |
+| **Password**                   | -                                       | *Do nothing.*                                                |
+| **Remote directory with Fiji** | /scratch/work/project/dd-20-36/Fiji.app | *You can use any Fiji installation in the remote machine that you would normally have all of the access  rights to if you connected using SSH normally. One suggestion would be a new directory within your remote cluster home directory. Enter the path to the remote Fiji of your choice. The specified remote working directory will be created automatically on the cluster.* |
+| **Remote working directory**   | /home/training/dd-20-36-01/WD           | *Replace dd-20-36-01 with your username.*                    |
+| **Working directory**          | C:\Documents\WD                         | *The working directory is local, you need to create one as it is not automatically created. Create a directory in you local machine and browse to it*. |
+
+In the example, the settings for a connection to IT4Innovations Salomon supercomputer are given by the user.
+
+Once the information is correct press the "OK" button. The settings will be saved.
 
 ## How to use the new paradigm profile
 Select the paradigm profile you created from the combo box in the “Choose an existing profile” section.
 
 ![Choose Existing Profile](images/ShortGuideFigure5.png)
 
-Press the Select button.
+Press the "Select" button.
 
 ![Select Existing Profile](images/ShortGuideFigure6.png)
 
@@ -60,7 +61,7 @@ If correctly selected, the name and type entered will be displayed in the “Cur
 
 ![The Profile is Now Selected](images/ShortGuideFigure7.png)
 
-Now the “Paradigm Profiles Configurator” window can be closed by pressing the OK button.
+Now the “Paradigm Profiles Configurator” window can be closed by pressing the "OK" button.
 
 If no changes to the settings are needed in the future you only need to create a paradigm profile once. The paradigm profile will be saved for future use.
 
@@ -68,4 +69,4 @@ Try clicking `Plugins` > `HPC-ParallelTools` > `HPC Workflow Manager`. If the co
 
 [video version :tv:](videos/2_How_To_Set_Up_The_Paradigm_For_Parallel_Macro.mp4)
 
-[main hub:house:](Short-Guide) [previous :point_left:](How-to-install-HPC-Workflow-Manager-client) [next :point_right:](Using-HPC-Workflow-Manager-to-start-a-new-Macro-job)
+[main hub :house:](Short-Guide) [previous :point_left:](How-to-install-HPC-Workflow-Manager-client) [next :point_right:](Using-HPC-Workflow-Manager-to-start-a-new-Macro-job)

@@ -20,10 +20,10 @@ The screenshots of the example show the desired configuration for all supported 
 ![New Job Slurm](images/NewJobSlurm.png)
 
 Perform the following steps:
-* Select the “Macro Execution” radio button from the “Job Type” section.
+* Select the “Macro” radio button from the “Job Type” section.
 * Select the third radio button in the “Input data location” section.
 * Either type the path or browse for the file manually (by pressing the “Select” button next to the text field).
-If you have not written a parallel Fiji macro script already, you can copy the directory of the [this example]( https://github.com/fiji-hpc/parallel-macro/blob/master/src/main/resources/ExampleScripts/HelloWorld) anywhere on your computer and select the "user.ijm" script.
+If you have not written a parallel Fiji macro script already, you can copy the directory of [this example]( https://github.com/fiji-hpc/parallel-macro/blob/master/src/main/resources/ExampleScripts/HelloWorld) anywhere on your computer and select the "user.ijm" script.
 * In the “Node Configuration” section, select the number of nodes, number of cores per node by pressing the up and down arrows in the numeric input field.
 * HPC Workflow Manager automatically fills in the most common default name of the PBS queue, LSF queue or Slurm partition depending on which scheduler is used in your cluster. Change it only if you want to use a different queue or partition than the default `qexp` or `batch`.
 
