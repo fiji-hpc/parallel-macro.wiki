@@ -1,6 +1,6 @@
 # Welcome to the Parallel Macro wiki!
 
-Parallel Macro ([source code](https://github.com/fiji-hpc/Ij1MPIWrapper)) is a plugin that enables the parallelization of existing ImageJ1 macro scripts, as well as progress reporting of tasks. 
+Parallel Macro ([source code](https://github.com/fiji-hpc/parallel-macro)) is a plugin that enables the parallelization of existing ImageJ macro scripts, as well as progress reporting of tasks. 
 
 Parallel Macro can be used in conjunction with [HPC Workflow Manager](https://imagej.net/plugins/hpc-workflow-manager) ([source code](https://github.com/fiji-hpc/hpc-workflow-manager-full)) which provides a graphical user interface that automates the creation of new jobs, uploading of data and scripts to the remote cluster, submission of jobs, downloading of results, visual inspection of parallelized task progress, live redirection of standard output and error output and editing of a job's Macro or Jython script using the existing Fiji [Script Editor](https://imagej.net/scripting/script-editor) with added autocompletion support for the new parallel and progress functions. 
 

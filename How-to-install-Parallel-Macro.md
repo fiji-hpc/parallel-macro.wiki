@@ -4,7 +4,7 @@ This worksheet will help you install the remote part of the Parallel Macro.
 If you are using Linux or Mac you will need to use the terminal to connect to the remote HPC cluster.
 If you are using Windows please download, install and use [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) to connect to the cluster.
 
-You need to use your username and password, or username and certificate and certificate password, to connect to the cluster. If you are not sure, please contact the administrator of the HPC cluster.
+You need to use your username and password, or username and certificate with it's password, to connect to the cluster. If you are not sure, please contact the administrator of the HPC cluster.
 
 The Salomon supercomputer is used as an example of a remote HPC cluster in this guide.
 
@@ -28,10 +28,10 @@ Extract the downloaded archive:
 
 `unzip fiji-linux64.zip`
 
-## Build and install Parallel-Macro on the remote cluster
-`git clone https://github.com/fiji-hpc/Ij1MPIWrapper.git`
+## Build and install Parallel Macro on the remote cluster
+`git clone https://github.com/fiji-hpc/parallel-macro.git`
 
-`cd Ij1MPIWrapper`
+`cd parallel-macro`
 
 Load the Maven and Java modules on your cluster. The names of the modules may be different on your machine.
 

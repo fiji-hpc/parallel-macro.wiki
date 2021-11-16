@@ -13,7 +13,7 @@ The next steps are specific image processing methods that the biologist does to 
 
 ## Original serial script
 * Start Fiji.
-* Start the Parallel Macro Client. (`Plugins` > `HPC-ParallelTools` > `HPC Workflow Manager`).
+* Start the HPC Workflow Manager. (`Plugins` > `HPC-ParallelTools` > `HPC Workflow Manager`).
 * Create a new directory on your local machine called "bruno_serial".
 * Create an empty Macro script called "bruno_serial.ijm" inside the empty directory you created.
 * Create a new job with __one (1) compute node__ selecting the Macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the Macro script. Press the "Create" button.)
@@ -129,7 +129,7 @@ _parallel version_
 Let’s parallelize the script by assigning each of the nine iterations of the loop to a separate compute node.
 
 * Start Fiji.
-* Start the Parallel Macro Client. (`Plugins` > `HPC-ParallelTools` > `HPC Workflow Manager`).
+* Start the HPC Workflow Manager. (`Plugins` > `HPC-ParallelTools` > `HPC Workflow Manager`).
 * Create a new directory on your local machine called "bruno_serial".
 * Create an empty Macro script called "bruno_serial.ijm" inside the empty directory you created.
 * Create a new job with __four (4) compute nodes__ selecting the Macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the Macro script. Set the compute nodes to four (4). Press the "Create" button.)

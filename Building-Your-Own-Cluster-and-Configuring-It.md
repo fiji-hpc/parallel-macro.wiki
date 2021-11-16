@@ -216,8 +216,8 @@ In order to have exactly the same installation of Fiji on all nodes, we will ins
    * Install the prerequisites
      * `sudo apt install maven git`
    * Download and build the binding
-     * `git clone https://github.com/fiji-hpc/Ij1MPIWrapper.git`
-     * `cd Ij1MPIWrapper/`
+     * `git clone https://github.com/fiji-hpc/parallel-macro.git`
+     * `cd parallel-macro/`
      * `mvn package`
    * Copy the JAR binary to shared Fiji installation
      * `cp target/ParallelMacro-0.0.1-SNAPSHOT.jar /mnt/shared/Fiji.app/jars/`
