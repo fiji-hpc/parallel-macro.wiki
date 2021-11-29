@@ -20,3 +20,4 @@ You must have acquired a temporary account with a username of a similar format t
 
 In this case a single shared Fiji is used for all users.
 
+[main hub:house:](Short-Guide)
