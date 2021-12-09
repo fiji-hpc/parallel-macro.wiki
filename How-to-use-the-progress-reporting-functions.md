@@ -145,6 +145,12 @@ parFinalize();
 * Upload the data before starting the job. (Right-click the row of the job you created in the "HPC Workflow Manager" window and click the "Upload data" context menu item.)
 * Start the job.
 
+
+
+For future reference a table with all of the progress reporting functions can be found [here](Available-Functions#Progress-logging-functions).
+
+
+
 [video version :tv:](videos/6_How_To_Use_The_Progress_Reporting_Functions.mp4)
 
 [main hub:house:](Short-Guide) [previous :point_left:](How-to-write-a-parallel-Macro) [next :point_right:](Demonstration-of-a-real-parallel-macro)
