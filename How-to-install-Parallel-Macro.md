@@ -15,7 +15,7 @@ The Salomon supercomputer is used as an example of a remote HPC cluster in this 
   * IBM Spectrum LSF
 * Bash or compatible shell.
 * SSH must be available.
-* Open MPI must be available and installed with java bindings.
+* Open MPI must be available and installed.
 
 ## Download and install Fiji on the remote-cluster
 Execute the following commands after connecting to the remote cluster:
@@ -39,28 +39,20 @@ Load the Maven and Java modules on your cluster. The names of the modules may be
 
 `module load Java/1.8.0_202`
 
-Create the jar file.
+Run the following script which will build and install Parallel Macro in the Fiji located in your remote cluster home directory:
 
-`mvn package`
+`bash build.sh`
 
-`cd target`
-
-Copy the jar file in the jars directory of Fiji.
-
-`cp ParallelMacro-0.0.1-SNAPSHOT.jar ../../Fiji.app/jars`
-
-`cd ../..`
+> :information_source: If you are not using your home directory for the installation, you have to provide the full path of Fiji to the build script. For example, `bash build.sh /mnt/shared/Fiji.app`.
 
 ## How to install OpenMPI Ops on the same remote Fiji
 `git clone https://github.com/fiji-hpc/scijava-parallel-mpi`
 
 `cd scijava-parallel-mpi`
 
-If you are not using your home directory for the installation, before running the build script change `$HOME` to `..` (two dots, the one-level-up folder).
-
 Execute the build script which will automatically compile and copy the resulting jar file in the jars directory of Fiji.
 
-`./build.sh`
+`bash build.sh`
 
 ## Parallel Macro page
 For updated information you may also check the [read me]( https://github.com/fiji-hpc/parallel-macro/blob/master/README.md) file on the Parallel Macro project page.

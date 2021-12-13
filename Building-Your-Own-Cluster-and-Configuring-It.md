@@ -1,4 +1,4 @@
-This guide will show you how to setup three nodes (e.g. Virtual Machines for testing purposes) running [Ubuntu 18.04](https://releases.ubuntu.com/18.04.5/) and configure them for Open MPI, OpenPBS and installation of Fiji with parallel macro support.
+This guide will show you how to setup three nodes (e.g. Virtual Machines for testing purposes) running [Ubuntu 18.04](https://releases.ubuntu.com/18.04.5/) and configure them for Open MPI, OpenPBS and installation of Fiji with parallel macro and OpenMPI Ops support.
 
 To mimic the HPC installation, we will need to
 * [Install Virtual Machines (VMs) and configure their network](#Basic-Installation-and-Network-Setup)
@@ -153,7 +153,10 @@ At this point you should have configured the first node, which can be checked by
  4017.fiji-vm1     STDIN            fiji                     0 Q qexp 
  ```
 
+Open the file `sudo nano /etc/environment` to append the path `:/opt/pbs/bin/` at the end of the string. This will make it possible for HPC Workflow Manager to use the OpenPBS commands using SSH.
+
 ### Compiling Open MPI with Java Bindings
+
 In order to use Open MPI with Java we need to compile Open MPI from sources as the Open MPI in Ubuntu packages are not compiled with the Java feature.
   * Install the prerequisites (C and Java compiler)
     * `sudo apt install build-essential`
@@ -186,12 +189,13 @@ In order to use Open MPI with Java we need to compile Open MPI from sources as t
   ```
 
 ### Installation of Environment Module
+
 We need to set the environment variables on all compute nodes that use Open MPI when we need to use it. To do this we will install [Environment Modules](https://modules.readthedocs.io/en/latest/) and create an Open MPI module that will set the correct paths.
 * Install the Ubuntu Environment Module package `sudo apt-get install -y environment-modules` 
 * Create a directory for the Open MPI module `sudo mkdir /usr/share/modules/modulefiles/openmpi`
 * Create the file that describes the Open MPI module `sudo nano /usr/share/modules/modulefiles/openmpi/4.1.1-GCC-7.5.0-3`
 * Enter the following in the module file (named `4.1.1-GCC-7.5.0-3` for the version of Open MPI and GCC used to compile it):
-  ```
+  ```bash
   #%Module 1.0
   #
   #  Open MPI module for use with 'environment-modules' package:
@@ -203,6 +207,26 @@ We need to set the environment variables on all compute nodes that use Open MPI 
 
 ### Fiji Installation with Parallel Macro and OpenMPI Ops Support
 
+#### JNA Support
+
+Both Parallel Macro and OpenMPI Ops use the Java Native Access (JNA) to use Open MPI. To make use of it you need to download and install two packages:
+
+* Download the first package
+  * `wget http://archive.ubuntu.com/ubuntu/pool/main/libf/libffi/libffi8ubuntu1_3.4~20200819gead65ca871-0ubuntu5_amd64.deb`
+* Install the first package
+  * `sudo dpkg -i libffi8ubuntu1_3.4~20200819gead65ca871-0ubuntu5_amd64.deb`.
+* Download the second package 
+  * `https://answers.launchpad.net/ubuntu/+source/libjna-java/5.5.0-1.1/+build/19871301/+files/libjna-jni_5.5.0-1.1_amd64.deb`
+* Install the second package
+  * `sudo dpkg -i libjna-jni_5.5.0-1.1_amd64.deb`
+
+#### Install Maven 
+
+* Install the maven in order to be able to build Parallel Macro and OpenMPI Ops in the following steps:
+  * `sudo apt install maven git`
+
+#### Shared Fiji Installation
+
 In order to have exactly the same installation of Fiji on all nodes, we will install it to the shared directory.
 
   * Download the Fiji from https://imagej.net/software/fiji/downloads and extract it to a shared directory
@@ -210,19 +234,19 @@ In order to have exactly the same installation of Fiji on all nodes, we will ins
     * `wget https://downloads.imagej.net/fiji/latest/fiji-linux64.zip`
     * `unzip fiji-linux64.zip`
   * Run and update the Fiji
-  * Install the plugins from the *P2E-IT4Innovations* update site
+  * Install the plugins from the `HPC-ParallelTools` update site
 
- We need to compile the MPI binding for the Fiji
-   * Install the prerequisites
-     * `sudo apt install maven git`
-   * Download and build the binding
-     * `git clone https://github.com/fiji-hpc/parallel-macro.git`
-     * `cd parallel-macro/`
-     * `mvn package`
-   * Copy the JAR binary to shared Fiji installation
-     * `cp target/ParallelMacro-0.0.1-SNAPSHOT.jar /mnt/shared/Fiji.app/jars/`
-   * Copy the Open MPI Java binding to the Fiji as well (not necessary, should be automatically detected)
-     * `cp /usr/local/lib/mpi.jar /mnt/shared/Fiji.app/jars/`  
+#### Download and Build Parallel Macro
+
+* `git clone https://github.com/fiji-hpc/parallel-macro.git`
+* `cd parallel-macro/`
+* `bash build.sh /mnt/shared/Fiji.app/`
+
+#### Download and Build OpenMPI Ops
+
+* `git clone https://github.com/fiji-hpc/scijava-parallel-mpi.git`
+* `cd scijava-parallel-mpi/`
+* `bash build.sh /mnt/shared/Fiji.app/`
 
 ### Test Fiji with Parallel Macro in CLI
 
@@ -234,8 +258,6 @@ The results will be produced to text files `.o<TID>` `.e<TID>` in the current wo
      4018.fiji-vm1
      
      fiji@fiji-vm1:~$ cat STDIN.o4018
-     The path of MPI.jar is: /usr/local/lib/mpi.jar
-     The path of MPI.jar is: /usr/local/lib/mpi.jar
      Hello from node 0
      Hello from node 1
     
