@@ -67,6 +67,8 @@ If no changes to the settings are needed in the future you only need to create a
 
 Try clicking `Plugins` > `HPC-ParallelTools` > `HPC Workflow Manager`. If the connection is successful a new window titled "HPC Workflow Manager" should appear.
 
+> :warning: If the scheduler or Open MPI module is not automatically detected successfully you can specify them manually in the [advanced settings](Troubleshooting-Instructions#Advanced-Settings).
+
 [video version :tv:](videos/2_How_To_Set_Up_The_Paradigm_For_Parallel_Macro.mp4)
 
 [main hub :house:](Short-Guide) [previous :point_left:](How-to-install-HPC-Workflow-Manager-client) [next :point_right:](Using-HPC-Workflow-Manager-to-start-a-new-Macro-job)
