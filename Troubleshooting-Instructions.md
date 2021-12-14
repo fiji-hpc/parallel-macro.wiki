@@ -56,7 +56,7 @@ In the "SSH Settings" window of your desired SSH paradigm profile:
 * Set the "Advanced settings" checkbox.
 * The "SSH Advanced Settings" window will open.
 * Select the "Job Scheduler" that is present in the remote cluster.
-* Type the "Remote ImageJ command" which is the name of the executable of Fiji (unless it has been renamed) the name is most likely `ImageJ-linux64`.
+* Type the "Remote ImageJ command" which is the name of the executable of Fiji (unless it has been renamed). The name is most likely `ImageJ-linux64`.
 * Lastly you must specify the "Open MPI module name", you must find out a valid module name for your cluster. One way to do this is login to the cluster using a terminal and attempt to list all available modules using the command `module avail`  and attempt to locate Open MPI. Another is to locate the documentation of the remote cluster you are using, this is very important information it it must be listed there.
 
 ![SSH Advanced Settings](images/AdvancedSettings.png)
