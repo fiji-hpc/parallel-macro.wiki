@@ -36,7 +36,7 @@ Press the "Create" button.
 
 This will close the "Create Job" window. A new job will appear on the list of jobs.
 
-> :information_source: You can click the "Preview Remote Command" button to see an approximation of the command that will be executed in the remote cluster based on your input in the "Create job" dialog. After the job has been created, the remote command can be previewed by clicking the "Preview Remote Command" button in the last tab of the job's dashboard.
+> :information_source: You can click the "Preview Remote Command" button to see an approximation of the command that will be executed in the remote cluster based on your input in the "Create job" dialog. After the job has been created, the remote command can be previewed by clicking the "Preview Remote Command" button in the [last tab of the job's dashboard](images/RemoteJobInfo.png).
 
 ## Upload job files
 
