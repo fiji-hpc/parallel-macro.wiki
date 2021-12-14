@@ -28,7 +28,7 @@ Fill-out the connection details according to the instructions in the table bello
 
 > :information_source: If you are using the virtual cluster based on the ["Building your own cluster and configuring it"](Building-Your-Own-Cluster-and-Configuring-It) worksheet, then adapt the values from [this table](Additional-Useful-Information#ssh-paradigm-manager-settings).
 >
-> If you are participating a workshop organized by IT4Innovations adapt the values from [this table](Workshop#ssh-paradigm-manager-settings).
+> If you are participating in a workshop organized by IT4Innovations adapt the values from [this table](Workshop#ssh-paradigm-manager-settings).
 
 
 | Settings                       | Example Value                           | Your Action                                                  |
