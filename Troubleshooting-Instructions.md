@@ -63,3 +63,4 @@ In the "SSH Settings" window of your desired SSH paradigm profile:
 
 </details>
 
+[main hub :house:](Short-Guide) [parent worksheet :point_up:](How-to-set-up-the-paradigm-for-Parallel-Macro)
