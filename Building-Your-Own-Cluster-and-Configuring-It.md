@@ -4,7 +4,7 @@ To mimic the HPC installation, we will need to
 * [Install Virtual Machines (VMs) and configure their network](#Basic-Installation-and-Network-Setup)
 * [Setup shared storage](#Setting-NFS-Shared-Storage)
 * [Setup remote access](#Setting-remote-access-via-SSH)
-* [Setup Open MPI](#Compiling-OpenMPI-with-Java-Bindings)
+* [Setup Open MPI with OpenPBS support](#Compiling-OpenMPI-with-Java-Bindings)
 * [Setup OpenPBS](#Installation-and-Configuration-of-OpenPBS)
 * [Install Fiji with Parallel Macro Plugins](#Fiji-Installation-with-Parallel-Macro-and-OpenMPI-Ops-Support)
 
@@ -155,9 +155,9 @@ At this point you should have configured the first node, which can be checked by
 
 Open the file `sudo nano /etc/environment` to append the path `:/opt/pbs/bin/` at the end of the string. This will make it possible for HPC Workflow Manager to use the OpenPBS commands using SSH.
 
-### Compiling Open MPI with Java Bindings
+### Compiling Open MPI with OpenPBS support
 
-In order to use Open MPI with Java we need to compile Open MPI from sources as the Open MPI in Ubuntu packages are not compiled with the Java feature.
+In order to use Open MPI we need to compile it from sources as the Open MPI in Ubuntu packages are not compiled with OpenPBS suport.
   * Install the prerequisites (C and Java compiler)
     * `sudo apt install build-essential`
     * `sudo apt install openjdk-8-jdk openjdk-8-jre` (we need to use Java 8 and not a default 11 due to an older version of Java used in Fiji)

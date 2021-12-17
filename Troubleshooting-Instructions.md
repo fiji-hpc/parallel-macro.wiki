@@ -63,4 +63,79 @@ In the "SSH Settings" window of your desired SSH paradigm profile:
 
 </details>
 
+## How to Create a Custom Open MPI Module
+<details>
+<summary>Click to expand or collapse this solution.</summary>
+
+The following steps will help you create a custom Open MPI module on your remote cluster.
+
+> :warning: You may need to adjust the commands based on the configuration of your remote cluster (IT4Innovation's Barbora supercomputer is used in this example).
+
+
+* Login to the remote cluster using a terminal.
+* Configure, compile from source code, and install Open MPI manually to your home directory.
+  * Load modules for the prerequisites.
+    * Load the GNU C compiler module: `module load GCC/10.3.0` 
+  * Download Open MPI from www.open-mpi.org and extract it:
+    * `wget https://download.open-mpi.org/release/open-mpi/v4.1/openmpi-4.1.1.tar.gz`
+    * `tar xvfz openmpi-4.1.1.tar.gz`
+  * Configure the Open MPI to install to a directory in your home directory.
+    * `cd openmpi-4.1.1`
+    
+    * `./configure --prefix=$HOME/openmpi-4.1.1-GCC10.3.0 --enable-shared --enable-mpi-thread-multiple --with-verbs --enable-mpirun-prefix-by-default --with-hwloc=$EBROOTHWLOC --with-tm=/opt/pbs --enable-mpi-cxx --with-ucx=$EBROOTUCX`
+    
+    * If there is this warning as a result of the configuration process:
+      ```
+      configure: WARNING: Expected file /opt/pbs/include/tm.h not found
+      ```
+      Then thre is a critical error as this message prints:    
+      ```
+      configure: error: Cannot continue
+      ```
+      And OpenMPI will fail.
+      ***The solution is to build and install OpenMPI using an interactive job.***
+      
+    * Append the line `btl_openib_allow_ib = true` at the end of the file `openmpi-mca-params.conf` in the `etc` directory of Open MPI if you get warnings like this one`WARNING: There was an error initializing an OpenFabrics device.` while running a job:
+    
+      * You can use this command:`echo 'btl_openib_allow_ib = true' >> /home/dsv/openmpi-4.1.1-GCC10.3.0/etc/openmpi-mca-params.conf`
+  * Compile and install the binaries:
+    * `make install`
+
+
+* Create the directory of the modules in your home directory:
+  * `mkdir -p $HOME/Modules/modulefiles/OpenMpi`
+
+* Create the module file, it is the naming convention to use the version of the Module and the compiler used to compile it:
+
+  * `nano 4.1.1-GCC10.3.0`
+
+  * Copy and paste the following text as the content of the file, you may need to change the names of the GCC and/or the Java module in the last two lines:
+
+    * ```bash
+      #%Module 1.0
+      #
+      #  Open MPI module for use with 'environment-modules' package:
+      #
+      conflict mpi
+      set basedir "${HOME}/openmpi-4.1.1-GCC10.3.0/"
+      prepend-path PATH "${basedir}/bin"
+      prepend-path LD_LIBRARY_PATH "${basedir}/lib"
+      module load GCC/10.3.0
+      module load Java/1.8.0_221
+      ```
+
+* Add the following line at the end of the `$HOME/.bashrc` file. This line will make the custom module available in Environment Modules for this user.
+
+  * `module use --append $HOME/Modules/modulefiles`
+
+* Test this by using the command `module avail openmpi`. In addition to all the existing Open MPI modules available in your cluster, you should now see the module you created under the location of your private modules.
+
+  * ```
+    ------------------------ /home/user/Modules/modulefiles -------------------------
+       OpenMpi/4.1.1-GCC10.3.0 (L)
+    ```
+
+</details>
+
 [main hub :house:](Short-Guide) [parent worksheet :point_up:](How-to-set-up-the-paradigm-for-Parallel-Macro)
+
