@@ -92,12 +92,12 @@ The following steps will help you create a custom Open MPI module on your remote
       ```
       configure: error: Cannot continue
       ```
-      And OpenMPI will fail.
-      ***The solution is to build and install OpenMPI using an interactive job.***
+      And Open MPI will fail.
+      ***The solution is to build and install Open MPI using an interactive job.***
       
     * Append the line `btl_openib_allow_ib = true` at the end of the file `openmpi-mca-params.conf` in the `etc` directory of Open MPI if you get warnings like this one`WARNING: There was an error initializing an OpenFabrics device.` while running a job:
     
-      * You can use this command:`echo 'btl_openib_allow_ib = true' >> /home/dsv/openmpi-4.1.1-GCC10.3.0/etc/openmpi-mca-params.conf`
+      * You can use this command:`echo 'btl_openib_allow_ib = true' >> $HOME/openmpi-4.1.1-GCC10.3.0/etc/openmpi-mca-params.conf`
   * Compile and install the binaries:
     * `make install`
 
