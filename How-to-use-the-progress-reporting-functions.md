@@ -41,13 +41,11 @@ We need a way to report progress.
 
 Fortunately, Parallel Macro makes this possible.
 
-Add `parInit();` in the beginning of the macro and `parFinalize();` at the very end of the macro.
-
 Now we will split the operations into tasks. The user determines the split as desired.
 
 First we need to set descriptions to the tasks.
 
-Add the following lines after `parInit();` to define the three tasks:
+Add the following lines after the the function declarations to define the three tasks:
 
 ``` java
 parAddTask("First op");
@@ -75,22 +73,20 @@ function imageOperation3() {
   wait(5000); // wait 5 seconds
 }
 
-parInit();
-  parAddTask("First op");
-  parAddTask("Second op");
-  parAddTask("Third op");
-  parReportTasks();
-  
-  images = 120;
-  for (i = 0; i < images; i++) {
+parAddTask("First op");
+parAddTask("Second op");
+parAddTask("Third op");
+parReportTasks();
+
+images = 120;
+for (i = 0; i < images; i++) {
     imageOperation1();
     parReportProgress(0, (i+1)/images * 100);
     imageOperation2();
     parReportProgress(1, (i+1)/images * 100);
     imageOperation3();
     parReportProgress(2, (i+1)/images * 100);
-  }
-parFinalize();
+}
 ```
 
 To make the program more easily readable store the id of the tasks into variables like this:
@@ -119,25 +115,23 @@ function imageOperation3() {
   wait(5000); // wait 5 seconds
 }
 
-parInit();
-  task1 = parAddTask("First op");
-  task2 = parAddTask("Second op");
-  task3 = parAddTask("Third op");
-  parReportTasks();
-  
-  images = 120;
-  for (i = 0; i < images; i++) {
+task1 = parAddTask("First op");
+task2 = parAddTask("Second op");
+task3 = parAddTask("Third op");
+parReportTasks();
+
+images = 120;
+for (i = 0; i < images; i++) {
     imageOperation1();
     parReportProgress(task1, (i+1)/images * 100);
     imageOperation2();
     parReportProgress(task2, (i+1)/images * 100);
     imageOperation3();
     parReportProgress(task3, (i+1)/images * 100);
-  }
-  parReportProgress(task1, 100);
-  parReportProgress(task2, 100);
-  parReportProgress(task3, 100);
-parFinalize();
+}
+parReportProgress(task1, 100);
+parReportProgress(task2, 100);
+parReportProgress(task3, 100);
 ```
 
 ### Reminder

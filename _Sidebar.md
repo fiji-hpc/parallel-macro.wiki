@@ -11,7 +11,7 @@
 
 1. [ How to set up the paradigm for Parallel Macro](How-to-set-up-the-paradigm-for-Parallel-Macro)
 
-1. [ Using HPC Workflow Manager to start a new Macro job](Using-HPC-Workflow-Manager-to-start-a-new-Macro-job)
+1. [ Using HPC Workflow Manager to start a new macro job](Using-HPC-Workflow-Manager-to-start-a-new-Macro-job)
 
 1. [Monitoring progress, output and error reporting](Monitoring-progress,-output-and-error-reporting)
 

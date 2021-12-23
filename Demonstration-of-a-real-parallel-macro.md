@@ -15,10 +15,10 @@ The next steps are specific image processing methods that the biologist does to 
 * Start Fiji.
 * Start the HPC Workflow Manager. (`Plugins` > `HPC-ParallelTools` > `HPC Workflow Manager`).
 * Create a new directory on your local machine called "bruno_serial".
-* Create an empty Macro script called "bruno_serial.ijm" inside the empty directory you created.
-* Create a new job with __one (1) compute node__ selecting the Macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the Macro script. Press the "Create" button.)
-* Copy the code bellow into the Macro script.
-* __Replace dd-20-36-01 with your username in the Macro script.__
+* Create an empty macro script called "bruno_serial.ijm" inside the empty directory you created.
+* Create a new job with __one (1) compute node__ selecting the macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the macro script. Press the "Create" button.)
+* Copy the code bellow into the macro script.
+* __Replace dd-20-36-01 with your username in the macro script.__
 * Save the script and close the editor.
 * Upload the data. (Right-click the row of the job you created in the "HPC Workflow Manager" window and click the "Upload data" context menu item.)
 * Start the job.
@@ -115,10 +115,9 @@ setBatchMode(false);
 _Serial version_
 
 Let's group the fourteen (14) steps in the following four (4) tasks:
-* **P**repossessing:  Open individual view, rename, get stack title.
+* **P**reprocessing:  Open individual view, rename, get stack title.
 * **R**otate:  Reset levels, orient stack properly, save rotated data.
-* **E**nhance image: Remove some noise, subtract background to improve maxprojection, 
-* **R**eset new levels, save processed data as new stack. 
+* **E**nhance image: Remove some noise, subtract background to improve maxprojection, reset new levels, save processed data as new stack. 
 * **M**aximum projection:  Maximum projection calculation, get title of maxi-mum projection, save maximum projection, create and save AVI movie.
 
 ## Parallelization
@@ -131,11 +130,11 @@ Let’s parallelize the script by assigning each of the nine iterations of the l
 * Start Fiji.
 * Start the HPC Workflow Manager. (`Plugins` > `HPC-ParallelTools` > `HPC Workflow Manager`).
 * Create a new directory on your local machine called "bruno_serial".
-* Create an empty Macro script called "bruno_serial.ijm" inside the empty directory you created.
-* Create a new job with __four (4) compute nodes__ selecting the Macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the Macro script. Set the compute nodes to four (4). Press the "Create" button.)
+* Create an empty macro script called "bruno_serial.ijm" inside the empty directory you created.
+* Create a new job with __four (4) compute nodes__ selecting the macro script. (Right-click inside the table of the "HPC Workflow Manager" window and click the "Create a new job" context menu item. Select the macro script. Set the compute nodes to four (4). Press the "Create" button.)
   * _We use only four instead of nine compute nodes due to artificial limitations in the queue created to conserve resources during the workshop._
-* Copy the code bellow into the Macro script.
-* __Replace dd-20-36-01 with your username in the Macro script.__
+* Copy the code bellow into the macro script.
+* __Replace dd-20-36-01 with your username in the macro script.__
 * Save the script and close the editor.
 * Upload the data. (Right-click the row of the job you created in the "HPC Workflow Manager" window and click the "Upload data" context menu item.)
 * Start the job.
@@ -170,69 +169,68 @@ function calculateInterval(size, chunk, start, end){
   }
 }
 
-parInit();
-  startTime = getTime();
-  
-  preprocessingTask = parAddTask("Preprocessing");
-  rotateTask = parAddTask("Rotate");
-  enhanceTask = parAddTask("Enhance image");
-  maximumProjectionTask = parAddTask("Maximum projection");
-  parReportTasks();
+startTime = getTime();
 
-  // Username, change this before running:
-  username = "dd-20-36-01";
+preprocessingTask = parAddTask("Preprocessing");
+rotateTask = parAddTask("Rotate");
+enhanceTask = parAddTask("Enhance image");
+maximumProjectionTask = parAddTask("Maximum projection");
+parReportTasks();
 
-  // Get the rank of the node and number of nodes available:
-  myRank = parseInt(parGetRank());
-  size = parseInt(parGetSize());
-  
-  experimentDirectory="bruno";
-  // Input folder
-  inputFolder = "/scratch/work/project/dd-20-36/"+experimentDirectory+"/";
-  // Output folder
-  outputFolder = "/home/training/"+username+"/"+experimentDirectory+"/OUTPUT/";
-  // Basename
-  basename = "slp-HisGap_1_t35s";
-  // First CZI file
-  rawData = basename+"/slp-HisGap_1_t35s.czi";
-  viewPath =  inputFolder + rawData;
-  print("View path: "+viewPath);
+// Username, change this before running:
+username = "dd-20-36-01";
 
-  // Number of views
-  views = 9;
+// Get the rank of the node and number of nodes available:
+myRank = parseInt(parGetRank());
+size = parseInt(parGetSize());
 
-  // batch mode on
-  setBatchMode(true);
+experimentDirectory="bruno";
+// Input folder
+inputFolder = "/scratch/work/project/dd-20-36/"+experimentDirectory+"/";
+// Output folder
+outputFolder = "/home/training/"+username+"/"+experimentDirectory+"/OUTPUT/";
+// Basename
+basename = "slp-HisGap_1_t35s";
+// First CZI file
+rawData = basename+"/slp-HisGap_1_t35s.czi";
+viewPath =  inputFolder + rawData;
+print("View path: "+viewPath);
 
-  // Also save the output in a directory by size (total number of nodes):
-  outputFolder += "parallel/";
-  exec("mkdir -p "+outputFolder);
-  exec("chmod -R 777 "+outputFolder);
+// Number of views
+views = 9;
 
-  print("My rank: "+myRank+", number of nodes: "+size);
+// batch mode on
+setBatchMode(true);
 
-  // Split the workload (the number of views) into evenly 
-  // distributed parts for each compute node if possible.
-  
-  // Deal the workload iterations evenly:
-  start = newArray(size);
-  end = newArray(size);
-  
-  chunk = calculateChunkSize(size, views);
-  
-  // Create the iteration start and end for each node:
-  calculateInterval(size, chunk, start, end);
+// Also save the output in a directory by size (total number of nodes):
+outputFolder += "parallel/";
+exec("mkdir -p "+outputFolder);
+exec("chmod -R 777 "+outputFolder);
 
-  print("Rank: "+myRank+" size: "+size+" start: "+start[myRank]+" end: "+end[myRank]+" part size: "+chunk[myRank]);
+print("My rank: "+myRank+", number of nodes: "+size);
 
-  max_work = chunk[myRank];
-  work = 0;
-  for (i=start[myRank]; i < end[myRank]; i++) {
+// Split the workload (the number of views) into evenly 
+// distributed parts for each compute node if possible.
+
+// Deal the workload iterations evenly:
+start = newArray(size);
+end = newArray(size);
+
+chunk = calculateChunkSize(size, views);
+
+// Create the iteration start and end for each node:
+calculateInterval(size, chunk, start, end);
+
+print("Rank: "+myRank+" size: "+size+" start: "+start[myRank]+" end: "+end[myRank]+" part size: "+chunk[myRank]);
+
+max_work = chunk[myRank];
+work = 0;
+for (i=start[myRank]; i < end[myRank]; i++) {
     startViewTime = getTime();
-    
+
     work += 1;
     work_done = work/max_work;
-	
+
     // Open individual view
     viewPath =  inputFolder + rawData;
     print("View path: "+viewPath);
@@ -296,19 +294,17 @@ parInit();
     // Sub
     close();
     parReportProgress(maximumProjectionTask,100*work_done);
-    
-    print("View "+(i+1)+" time: "+(getTime() - startViewTime)/1000+" seconds");
-  }
-  print("Rank: "+myRank+" total time before the barrier: "+(getTime() - startTime)/1000+" seconds.");
-  parBarrier();
-  if(myRank == 0){
-    print("Total execution time: "+(getTime() - startTime)/1000+" seconds for "+size+" nodes.");
-  }
-  print("Rank "+myRank+" finished.");
-  // exit batch mode
-  setBatchMode(false);
 
-parFinalize();
+    print("View "+(i+1)+" time: "+(getTime() - startViewTime)/1000+" seconds");
+}
+print("Rank: "+myRank+" total time before the barrier: "+(getTime() - startTime)/1000+" seconds.");
+parBarrier();
+if(myRank == 0){
+    print("Total execution time: "+(getTime() - startTime)/1000+" seconds for "+size+" nodes.");
+}
+print("Rank "+myRank+" finished.");
+// exit batch mode
+setBatchMode(false);
 ```
 
 [video version :tv:](videos/7_Demonstration_Of_A_Real_Parallel_Macro.mp4)

@@ -250,7 +250,7 @@ In order to have exactly the same installation of Fiji on all nodes, we will ins
 
 ### Test Fiji with Parallel Macro in CLI
 
-From command line of *fiji-vm1* we can create a job to run Fiji on two nodes and execute simple parallel Macro with just printout of node IDs - `echo /usr/local/bin/mpirun -np 2 -hostfile /etc/openmpi/openmpi-default-hostfile /mnt/shared/Fiji.app/ImageJ-linux64 -Djava.library.path=/usr/local/lib -- --headless --console -macro /mnt/shared/work/2/parallelMacroWrappedScript.ijm | qsub
+From command line of *fiji-vm1* we can create a job to run Fiji on two nodes and execute simple parallel macro with just printout of node IDs - `echo /usr/local/bin/mpirun -np 2 -hostfile /etc/openmpi/openmpi-default-hostfile /mnt/shared/Fiji.app/ImageJ-linux64 -Djava.library.path=/usr/local/lib -- --headless --console -macro /mnt/shared/work/2/parallelMacroWrappedScript.ijm | qsub
 4018.fiji-vm1`.
 The results will be produced to text files `.o<TID>` `.e<TID>` in the current working directory
 

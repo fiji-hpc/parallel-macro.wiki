@@ -4,11 +4,11 @@ Many of the functions have an MPI equivalent which is also listed  in the table 
 
 | Function name | Input | Output                  | Description                                                  | MPI equivalent |
 | ------------- | ----- | ----------------------- | ------------------------------------------------------------ | -------------- |
-| parInit       | None  | None                    | Initializes parallelization, it should be called at the beginning of the parallel code. | MPI_Init       |
-| parFinalize   | None  | None                    | Finalizes parallelization, it should be called at the end of the parallel code. | MPI_Finalize   |
 | parGetRank    | None  | Id of the current node. | Returns the id of the current node.                          | MPI_Comm_rank  |
 | parGetSize    | None  | Total number of nodes.  | Returns the total number of nodes.                           | MPI_Comm_size  |
 | parBarrier    | None  | None                    | Parallel barrier, all nodes must reach the point of calling  this function for any of them to continue further. Provides  synchronization. | MPI_Barrier    |
+
+(Initialization and finalization of the Open MPI implementation is automatic. )
 
 For an example of usage see [how to write a parallel macro](How-to-write-a-parallel-Macro).
 

@@ -16,30 +16,40 @@ print("Hello I am a single node.");
 print("Bye, from the only node.");
 ```
 
-Now let’s parallelize this by adding a call to `parInit()` at the beginning in order to start the parallel execution of the program. We must also add a call to `parFinalize()` at the end of our program to stop the parallelization. The code should now look like this:
+If you run this script using your local Fiji you will get the following output:
 
-``` java
-parInit();
-  print("The greeting program.");
-  print("Hello I am a single node.");
-  print("Bye, from the only node.");
-parFinalize();
+```
+The greeting program.
+Hello I am a single node.
+Bye, from the only node.
+```
+
+To run this script in parallel, all we need to do, is to run it with a Fiji that has the Parallel Macro plugin installed. Parallel Macro will automatically start the parallel execution of the macro and stop it when it ends. If you upload the maco and run it though the HPC Workflow Manager, the output will look like this:
+
+```
+The greeting program.
+Hello I am a single node.
+Bye, from the only node.
+The greeting program.
+Hello I am a single node.
+Bye, from the only node.
+The greeting program.
+Hello I am a single node.
+Bye, from the only node.
 ```
 
 Very well, our program is now parallelized. However, the messages no longer make sense as they will be printed tree times.
 
 We should get the id of the node and print it instead as well as the total number of the nodes (just for fun).
 
-To get the id of the node (that is its rank) we must call `parGetRank()`.
+To get the id of the node (also called its rank) we must call `parGetRank()`.
 ``` java
-parInit();  
-  myRank = parGetRank();
-  if (myRank == 0){
+myRank = parGetRank();
+if (myRank == 0){
     print("The greeting program.");
-  }
-  print("Hello I am node number: "+myRank);
-  print("Bye, from node number: "+myRank);
-parFinalize();
+}
+print("Hello I am node number: "+myRank);
+print("Bye, from node number: "+myRank);
 ```
 
 Notice that we also nested the first `print()` in an if statement comparing the rank with the first one (0), this is done in order to print this message only once.
@@ -57,7 +67,7 @@ And modify the first print to read:
 print("The greeting program. Welcome to all "+size+" nodes.);
 ```
 
-Very well, our program is now parallelized. Unfortunately, it is incorrect.
+Now, the program is much better! Unfortunately, it is still incorrect.
 
 If you run it enough times you will notice that sometimes a node will “depart” before all of them give their greetings. This is because some nodes may execute their code faster or slower, there is no guaranty that each line will execute at the same time, or which one will execute first between nodes.
 
@@ -98,16 +108,14 @@ Which is correct.
 
 The final script should look like this:
 ``` java
-parInit();  
-  myRank = parGetRank();
-  size = parGetSize();
-  if (myRank == 0){
+myRank = parGetRank();
+size = parGetSize();
+if (myRank == 0){
     print("The greeting program. Welcome to all "+size+" nodes.");
-  }
-  print("Hello I am node number: "+myRank);
-  parBarrier();
-  print("Bye, from node number: "+myRank);
-parFinalize();
+}
+print("Hello I am node number: "+myRank);
+parBarrier();
+print("Bye, from node number: "+myRank);
 ```
 
 ### Reminder
