@@ -115,8 +115,8 @@ setBatchMode(false);
 _Serial version_
 
 Let's group the fourteen (14) steps in the following four (4) tasks:
-* **P**reprocessing:  Open individual view, rename, get stack title.
-* **R**otate:  Reset levels, orient stack properly, save rotated data.
+* **P**re-process:  Open individual view, rename, get stack title.
+* **A**djust:  Reset levels, orient stack properly, save rotated data.
 * **E**nhance image: Remove some noise, subtract background to improve maxprojection, reset new levels, save processed data as new stack. 
 * **M**aximum projection:  Maximum projection calculation, get title of maxi-mum projection, save maximum projection, create and save AVI movie.
 
