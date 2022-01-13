@@ -71,7 +71,7 @@ Turn off the *fiji-vm1* virtual machine, and set the new NAT Network with the fo
 * Select the `Network` tab from the left.
 * Set `Enable Network Adapter` checkbox.
 * Set the `Attached to` option to "NAT Network" option.
-* Set the `Name` to the "NatNetwork" option.
+* Set the `Name` to the "TheNatNetwork" option.
 * Click the OK button.
 
 Start *fiji-vm1*, now you should be able to connect using the `fiji` username and password you set to connect though SSH.
