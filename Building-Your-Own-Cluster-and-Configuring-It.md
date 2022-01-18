@@ -216,7 +216,7 @@ Both Parallel Macro and OpenMPI Ops use the Java Native Access (JNA) to use Open
 * Install the first package
   * `sudo dpkg -i libffi8ubuntu1_3.4~20200819gead65ca871-0ubuntu5_amd64.deb`.
 * Download the second package 
-  * `https://answers.launchpad.net/ubuntu/+source/libjna-java/5.5.0-1.1/+build/19871301/+files/libjna-jni_5.5.0-1.1_amd64.deb`
+  * `wget https://answers.launchpad.net/ubuntu/+source/libjna-java/5.5.0-1.1/+build/19871301/+files/libjna-jni_5.5.0-1.1_amd64.deb`
 * Install the second package
   * `sudo dpkg -i libjna-jni_5.5.0-1.1_amd64.deb`
 
