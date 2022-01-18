@@ -209,7 +209,7 @@ We need to set the environment variables on all compute nodes that use Open MPI 
 
 #### JNA Support
 
-Both Parallel Macro and OpenMPI Ops use the Java Native Access (JNA) to use Open MPI. To make use of it you need to download and install two packages:
+Both Parallel Macro and OpenMPI Ops use the Java Native Access (JNA) to use Open MPI. To make use of it you need to download and install two packages (on all nodes):
 
 * Download the first package
   * `wget http://archive.ubuntu.com/ubuntu/pool/main/libf/libffi/libffi8ubuntu1_3.4~20200819gead65ca871-0ubuntu5_amd64.deb`
@@ -222,7 +222,7 @@ Both Parallel Macro and OpenMPI Ops use the Java Native Access (JNA) to use Open
 
 #### Install Maven 
 
-* Install the maven in order to be able to build Parallel Macro and OpenMPI Ops in the following steps:
+* Install the maven in order to be able to build Parallel Macro and OpenMPI Ops in the following steps (only on the login node *fiji-vm1*):
   * `sudo apt install maven git`
 
 #### Shared Fiji Installation
