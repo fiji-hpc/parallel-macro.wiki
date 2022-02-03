@@ -94,6 +94,7 @@ The following steps will help you create a custom Open MPI module on your remote
       ```
       And Open MPI will fail.
       ***The solution is to build and install Open MPI using an interactive job.***
+      (You can start an interactive job with this command: `qsub -q qexp -l select=1 -I`)
       
 
   * Compile and install the binaries:
