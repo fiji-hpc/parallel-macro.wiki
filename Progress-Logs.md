@@ -15,6 +15,31 @@ There are four tasks in this example, all have finished. Each task of a node mus
 
 Also listed are the total number of nodes and the timestamp when the progress log was last updated (in [UNIX Epoch time](https://en.wikipedia.org/wiki/Unix_time)). It is used by HPC Workflow Manager not to parse an old progress log file again while a job is running.
 
+## XML
+``` XML
+<?xml version="1.0" encoding="UTF-8"?>
+<job>
+	<nodes>2</nodes>
+	<task id="0">
+		<description>Message overlay generation.</description>
+		<progress>100</progress>
+	</task>
+	<task id="1">
+		<description>Flatten message overlays.</description>
+		<progress>100</progress>
+	</task>
+	<task id="2">
+		<description>Add noise multiple times.</description>
+		<progress>100</progress>
+	</task>
+	<task id="3">
+		<description>Draw random lines.</description>
+		<progress>100</progress>
+	</task>
+	<lastUpdated>1643900602419</lastUpdated>
+</job>
+```
+
 ## CSV
 ```csv
 2
@@ -147,29 +172,4 @@ Also listed are the total number of nodes and the timestamp when the progress lo
 3,98
 3,99
 3,100
-```
-
-## XML
-``` XML
-<?xml version="1.0" encoding="UTF-8"?>
-<job>
-	<nodes>2</nodes>
-	<task id="0">
-		<description>Message overlay generation.</description>
-		<progress>100</progress>
-	</task>
-	<task id="1">
-		<description>Flatten message overlays.</description>
-		<progress>100</progress>
-	</task>
-	<task id="2">
-		<description>Add noise multiple times.</description>
-		<progress>100</progress>
-	</task>
-	<task id="3">
-		<description>Draw random lines.</description>
-		<progress>100</progress>
-	</task>
-	<lastUpdated>1643900602419</lastUpdated>
-</job>
 ```
