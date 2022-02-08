@@ -1,4 +1,4 @@
-The progress logs are created in the remote job directory. They can be downloaded along with the job's results from HPC Workflow Manager context menu of the main window. 
+If the user opts to use the progress reporting functions [already described](How-to-use-the-progress-reporting-functions) then progress logs will be created as files. The progress logs are created in the remote job directory. They can be downloaded along with the job's results from HPC Workflow Manager context menu of the main window. 
 
 The progress logs have the `*.plog` extension. Each log file of a job corresponds to a node of the cluster where the job is running on. For example, `progress_0.plog`, `progress_1.plog` would be the progress logs for two nodes, counting from zero.
 
@@ -173,3 +173,5 @@ Also listed are the total number of nodes and the timestamp when the progress lo
 3,99
 3,100
 ```
+
+[main hub:house:](Short-Guide)
