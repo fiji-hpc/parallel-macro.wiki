@@ -13,7 +13,7 @@ The following is an example of a progress log from a single node in each one of 
 
 There are four tasks in this example, all have finished. Each task of a node must have a unique description. Different nodes may have different tasks. If a task description exists in more than one node it will be displayed on the same line in HPC Workflow Manager's dashboard's progress tab.
 
-Also listed are the total number of nodes and the timestamp when the progress log was last updated (in [UNIX Epoch time](https://en.wikipedia.org/wiki/Unix_time)). It is used by HPC Workflow Manager not to parse an old progress log file again while a job is running.
+Also listed are the total number of nodes and the timestamp when the progress log was last updated (in [UNIX Epoch time](https://en.wikipedia.org/wiki/Unix_time) format in milliseconds). It is used by HPC Workflow Manager not to parse an old progress log file again while a job is running.
 
 ## XML
 ``` XML
