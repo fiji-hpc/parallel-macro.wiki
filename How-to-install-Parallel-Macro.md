@@ -1,5 +1,5 @@
 ## Introduction
-This worksheet will help you install the remote part of the Parallel Macro.
+This worksheet will help you install the remote part of the Parallel Macro and then OpenMPI Ops.
 
 If you are using Linux or Mac you will need to use the terminal to connect to the remote HPC cluster.
 If you are using Windows please download, install and use [putty](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) to connect to the cluster.
