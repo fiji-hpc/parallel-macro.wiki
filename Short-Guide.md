@@ -31,3 +31,5 @@ You can follow each one of the worksheets in order or you may skip some of them 
 
 1. [Running OpenMPI Ops though HPC Workflow Manager](Running-openmpi-ops-though-HPC-Workflow-Manager)
 
+## More Information
+1. [Troubleshooting Instructions](Troubleshooting-Instructions)
