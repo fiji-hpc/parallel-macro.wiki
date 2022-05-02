@@ -1,4 +1,4 @@
-# Short Guide Worksheets
+# [Short Guide](Short-Guide) Worksheets
 ## Remote cluster
 
 1. [Building your own cluster and configuring it](Building-Your-Own-Cluster-and-Configuring-It)
