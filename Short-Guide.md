@@ -34,6 +34,8 @@ You can follow each one of the worksheets in order or you may skip some of them 
 ## More Information
 1. [The official web pages about this HPC Parallel Tools](https://fiji-hpc.github.io/hpc-parallel-tools/)
 
+1. [Cheatsheet and a poster about the tool :clipboard:](images/HPCWfM_2022_Poster.pdf)
+
 1. [Tutorial video :tv:](https://helenos.fi.muni.cz/files/HPC-Workflow-Manager-For-Fiji-2022.webm) from [I2K conference](https://www.i2kconference.org/) 2022 workshop series
 
 1. [Troubleshooting instructions](Troubleshooting-Instructions)
