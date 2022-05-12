@@ -147,4 +147,4 @@ For future reference a table with all of the progress reporting functions can be
 
 [video version :tv:](videos/6_How_To_Use_The_Progress_Reporting_Functions.mp4)
 
-[main hub:house:](Short-Guide) [previous :point_left:](How-to-write-a-parallel-macro-part 2) [next :point_right:](Demonstration-of-a-real-parallel-macro)
+[main hub:house:](Short-Guide) [previous :point_left:](How-to-write-a-parallel-macro-part-2) [next :point_right:](Demonstration-of-a-real-parallel-macro)
