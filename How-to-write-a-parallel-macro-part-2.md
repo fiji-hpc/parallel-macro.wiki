@@ -65,3 +65,5 @@ This macro is already functional and can be well used in conjunction with the HP
 ### Parallel code with progress reporting
 Finally, a couple of rather cosmetic changes were introduced to arrive
 to a [parallel macro with progress reporting](examples/segment_HuhData_parallel_withProgresBars.ijm).
+
+[main hub:house:](Short-Guide) [previous :point_left:](How-to-write-a-parallel-Macro) [next :point_right:](How-to-use-the-progress-reporting-functions)
