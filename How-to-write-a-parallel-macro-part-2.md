@@ -52,7 +52,7 @@ for (i = parGetRank(); i < 30; i += workers) {
 }
 ```
 
-which uses the `parGetRank()` and `parGetRank()` functions to enable this macro to process different
+which uses the `parGetSize()` and `parGetRank()` functions to enable this macro to process different
 images from the input folder when this one code is executed in multiple instances on multiple nodes
 inside some cluster.
 
