@@ -42,7 +42,7 @@ for (i = 0; i < 30; ++i) {
 
 
 ### Parallel code
-Following up the manual put forth in this Short Guide, we ["parallelized" the macro](examples/segment_HuhData_parallel.ijm).
+Following up the manual put forth in this [Short Guide](Short-Guide), we ["parallelized" the macro](examples/segment_HuhData_parallel.ijm).
 In particular, we changed the main loop into
 
 ``` java
