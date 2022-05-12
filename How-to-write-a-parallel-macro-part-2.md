@@ -21,7 +21,7 @@ has been created by using the Macro recorder (`Plugins` -> `Macros` -> `Record..
 input image has been opened in Fiji. This piece of code thresholds the image, converts it into a true
 (segmentation) mask in which the segments are dilated (despite the name of the operations) a few
 times to extend the masks to roughly match the expected extent. In real life :wink:, one wants to replace
-this snippet with something more appropriate to her input data in question.
+this snippet with something more appropriate to one's input data in question.
 
 We wrapped this segmentation code into a separate function `segmentHuhData()`.
 
