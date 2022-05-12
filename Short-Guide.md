@@ -25,6 +25,8 @@ You can follow each one of the worksheets in order or you may skip some of them 
 
 1. [How to write a parallel macro](How-to-write-a-parallel-Macro)
 
+1. [How to write a parallel macro part 2](How-to-write-a-parallel-macro-part-2)
+
 1. [How to use the progress reporting functions](How-to-use-the-progress-reporting-functions)
 
 1. [Demonstration of a real parallel macro](Demonstration-of-a-real-parallel-macro)
