@@ -17,7 +17,7 @@ To mimic the HPC installation, we will need to
   * `sudo apt-get upgrade`
 * Configure a local network for all three nodes
   * For the network we will use private range `192.168.1.xxx/24`, where the first node will have the hostname *fiji-vm1* and IP address `192.168.1.1`, *fiji-vm2* with `192.168.1.2`, etc.
-  * If you are using VirtualBox, leave the first network adapter in NAT to have the access to Internet and add the second interface to the private network shared among the virtual hosts.
+  * If you are using VirtualBox, leave the first network adapter in NAT to have the access to Internet and add the second (Intenal Network) interface to the private network shared among the virtual hosts.
 
 To provide correct node names mapping, add the following lines to `/etc/hosts`
  ```
