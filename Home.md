@@ -13,3 +13,5 @@ If you do not have access to an HPC cluster, you can try to set up and use a vir
 ***
 
 Btw, this is a [link to the official web pages about this project](https://fiji-hpc.github.io/hpc-parallel-tools/).
+
+You may report any issues you are experiencing [here](https://github.com/fiji-hpc/parallel-macro/issues).
