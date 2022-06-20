@@ -33,11 +33,11 @@ Extract the downloaded archive:
 
 `cd parallel-macro`
 
-Load the Maven and Java modules on your cluster. The names of the modules may be different on your machine.
-
-`module load Maven/3.3.9`
-
-`module load Java/1.8.0_202`
+Make sure that the Java Development Kit (JDK) 8 and Apache Maven are available in your cluster by trying the following:
+* `javac -version` if a message with a version number in the 1.8 series is displayed, then JDK 8 is installed.
+  *  If the version is not in the 1.8 series or the command is not found, then try to load a Java module (in the 1.8 series) on your cluster, for example `module load Java/1.8.0_202`. 
+* `mvn -version` if a message with any version number is displayed, then Maven is installed.
+  * If this command is not found, try loading the default Apache Maven module on your cluster with the `module load Maven` command. If there is no available module, try to install Apache Maven manually.
 
 Run the following script which will build and install Parallel Macro in the Fiji located in your remote cluster home directory:
 
