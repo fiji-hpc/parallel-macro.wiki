@@ -33,6 +33,10 @@ Extract the downloaded archive:
 
 `cd parallel-macro`
 
+> :warning: Names of Environment Modules might be different on your cluster. They may use lower case names, for example `module load maven`.
+> Type `module avail` to list all available modules on your cluster.
+> Any Apache Maven version compatible with JDK 8 is acceptable for the installation.
+
 Make sure that the Java Development Kit (JDK) 8 and Apache Maven are available in your cluster by trying the following:
 * `javac -version` if a message with a version number in the 1.8 series is displayed, then JDK 8 is installed.
   *  If the version is not in the 1.8 series or the command is not found, then try to load a Java module (in the 1.8 series) on your cluster, for example `module load Java/1.8.0_202`. 
