@@ -181,8 +181,8 @@ parReportTasks();
 username = "dd-20-36-01";
 
 // Get the rank of the node and number of nodes available:
-myRank = parseInt(parGetRank());
-size = parseInt(parGetSize());
+myRank = parGetRank();
+size = parGetSize();
 
 experimentDirectory="bruno";
 // Input folder
