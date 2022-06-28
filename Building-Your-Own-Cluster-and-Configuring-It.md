@@ -167,7 +167,7 @@ In order to use Open MPI we need to compile it from sources as the Open MPI in U
     * `tar xvfz openmpi-4.1.1.tar.gz`
   * Configure the Open MPI to install to shared directory, enable OpenPBS and Java bindings.
     * `cd openmpi-4.1.1`
-    * `./configure --prefix=/mnt/shared/openmpi/ --with-tm=/opt/pbs --enable-mpi-java`
+    * `./configure --prefix=/mnt/shared/openmpi/ --with-tm=/opt/pbs`
   * Compile and install the binaries and register the libraries
     * `sudo make install`
     * `sudo ldconfig`   
