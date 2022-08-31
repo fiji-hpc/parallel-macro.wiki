@@ -43,3 +43,5 @@ You can follow each one of the worksheets in order or you may skip some of them 
 1. [Troubleshooting instructions](Troubleshooting-Instructions) :bug: :hammer:
 
 1. [Progress Logs](Progress-Logs) (Details about the file format of the logs.)
+
+1. [How to Setup the Remote Part Automatically Using the Helper Script](How-to-Setup-the-Remote-Part-Automatically-Using-the-Helper-Script) 🪄 
