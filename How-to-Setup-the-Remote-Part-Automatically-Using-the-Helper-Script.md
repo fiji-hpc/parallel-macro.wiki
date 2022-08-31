@@ -21,14 +21,14 @@
   ```
 
 ### Install custom Open MPI module
-> ℹ️ In this example a cluster with the PBS Professional was used. The script is compatible with IBM Spectrum LSF and Slurm Workload Manager. The steps are similar. 
+> ℹ️ In this example a cluster with the *PBS Professional* was used. The script is compatible with *IBM Spectrum LSF* and *Slurm Workload Manager*. The steps are similar. 
 
 * Run the script with the first option: 
   ``` bash
   bash fiji-hpc-helper.sh -openMpiModule
   ``` 
 
-* An example of the output on a supercomputer with the scheduler "PBS Professional" could be this:
+* An example of the output on a supercomputer with the scheduler *PBS Professional* could be this:
   ``` text
   * Note: More details can be monitored in the currently populated log file fiji-hpc-helper-1661966490.log
   * Custom Open MPI Environment Module installation selected.
