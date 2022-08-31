@@ -21,6 +21,8 @@
   ```
 
 ### Install custom Open MPI module
+> ℹ️ In this example a cluster with the PBS Professional was used. The script is compatible with IBM Spectrum LSF and Slurm Workload Manager. The steps are similar. 
+
 * Run the script with the first option: 
   ``` bash
   bash fiji-hpc-helper.sh -openMpiModule
@@ -115,6 +117,9 @@
   exit
   ```
 
+> ℹ️ Keep note of the custom module name. You may need to enter the custom module name in the [Advanced Settings](https://github.com/fiji-hpc/parallel-macro/wiki/Troubleshooting-Instructions#advanced-settings) `OpenMpi/4.1.1-GCC8.3.0-CustomModule` of the parallel paradigm profile settings if it is not detected automatically by HPC Workflow Manager.
+
+
 ### Install Fiji with the parallel macro and OpenMPI Ops plugins
 * Run the script with the second option specified:
   ``` text
@@ -143,7 +148,7 @@
   * Installation of Fiji with the parallel macro and OpenMPI Ops plugins finished SUCCESSFULLY!
   * Generated log file: fiji-hpc-helper-1661966241.log
   ```
-* The remote parts of the Parallel Tools should now be installed!
+* The remote parts of the HPC-ParallelTools should now be installed!
 
 ### Clean Up
 * Run the helper script with the clean up option enabled:
@@ -171,3 +176,6 @@
   * Directory scijava-parallel-mpi deleted!
   ```
 * Close the terminal window.
+
+### Help and Issues Reporting
+Please report any issues or ask for help for the helper script in the [issue tracker](https://github.com/fiji-hpc/parallel-macro/issues).
