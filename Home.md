@@ -17,7 +17,9 @@ If you do not have access to an HPC cluster, you can try to set up and use a vir
 - [The official web page about this whole project](https://fiji-hpc.github.io/hpc-parallel-tools/)
 - [Wiki page of the project](https://imagej.net/HPC_Workflow_Manager) on [imagej.net](https://imagej.net/)
 
-## Reporting issues
+## Reporting issues, asking for help, leaving feedback
 I'm sure issues will come across :( <br/>
-[Please, tell us here.](https://github.com/fiji-hpc/parallel-macro/issues)
+Parallelization and/or its realization is not an easy topic.
+
+[**Please, feel absolutely free** to tell us.](https://github.com/fiji-hpc/parallel-macro/issues)
 
