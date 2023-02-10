@@ -16,21 +16,36 @@ This is a difficult topic. Parallelization and/or its realization is known to be
 On the email(s) below we offer assistance, which is, however, naturally limited by our own experience and time availability.<br/>
 :sos: :email: `vladimir.ulman` at `vsb.cz`
 
-## Leave feedback, wishes, report issues
+## Leave feedback and wishes, Report issues
 Issues are likely to come across :( <br/>
 Please [tell us here](https://github.com/fiji-hpc/parallel-macro/issues) or on the email(s) above.
 
 ***
 # The Short Guide
 
+The HPC Workflow Manager suite consists of a GUI-enabled local Fiji client, and of a Fiji, tailored with the Parallel Macro and OpenMPI Ops, available on the remote side. The guide starts by setting up the server/cluster side first.
+
 ## Remote cluster
+*Choose exactly one of the options, or none if you're already set up.*
 
-1. [Building your own cluster and configuring it](Building-Your-Own-Cluster-and-Configuring-It) (If you have access to an HPC cluster then skip this step.)
-    1. [Additional Useful Information](Additional-Useful-Information) (If you have access to an HPC cluster then skip this step.)
+If you have access to a cluster/supercomputer and want to use it:
+1. [Comfortably install cluster-side tools](How-to-Setup-the-Remote-Part-Automatically-Using-the-Helper-Script)
+1. [Manually install cluster-side tools](How-to-install-Parallel-Macro)
+    1. Note: The cluster-side tools are technically the [Parallel Macro](https://github.com/fiji-hpc/parallel-macro)
+       and [OpenMPI Ops](https://github.com/fiji-hpc/scijava-parallel-mpi)
 
-1. [How to install Parallel Macro](How-to-install-Parallel-Macro)
+Otherwise, obtaining your own testbed:
+1. [Download and use your own cluster](Downloading-Your-Own-Cluster-and-Accessing-It)
+    1. Note: Gets you a small homemade cluster
+
+1. [Building from scratch your own cluster and configuring it](Building-Your-Own-Cluster-and-Configuring-It)
+    1. Note: You will learn and understand everything that's behind the scenes
+    1. [Additional Useful Information](Additional-Useful-Information)
+
 
 ## Local computer
+*First time here? Please, follow the worksheets in order for the best experience.*
+
 1. [How to install HPC Workflow Manager client](How-to-install-HPC-Workflow-Manager-client)
 
 1. [How to set up the paradigm for Parallel Macro](How-to-set-up-the-paradigm-for-Parallel-Macro)
