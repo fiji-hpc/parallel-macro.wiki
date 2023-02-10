@@ -1,11 +1,27 @@
-This short guide has been designed as a series of *worksheets*. 
-
+# Welcome
+This short guide has been designed as a series of *worksheets*.
 
 The worksheets will show you how to configure and use both:
-* Fiji on the remote cluster (a computer system which will process your macros in parallel),
-* and Fiji on your local computer (e.g. a laptop or desktop computer).
+* Fiji on the remote cluster (a system of several computers that will process your macros in parallel),
+* Fiji on your local computer (a laptop or workstation computer),
+* how to develop a parallelized macro or Jython script,
+* and (optionally) how it can be made to be reporting its progress.
 
-You can follow each one of the worksheets in order or you may skip some of them depending on your remote cluster setup.
+You want to take exactly one option from the *Remote cluster* section, or none if you are already set up.
+
+You probably want to follow the worksheets in order in the *Local computer* section.
+
+## Ask for help
+This is a difficult topic. Parallelization and/or its realization is known to be very hard.
+On the email(s) below we offer assistance, which is, however, naturally limited by our own experience and time availability.<br/>
+:sos: :email: `vladimir.ulman` at `vsb.cz`
+
+## Leave feedback, wishes, report issues
+Issues are likely to come across :( <br/>
+Please [tell us here](https://github.com/fiji-hpc/parallel-macro/issues) or on the email(s) above.
+
+***
+# The Short Guide
 
 ## Remote cluster
 
@@ -43,5 +59,3 @@ You can follow each one of the worksheets in order or you may skip some of them 
 1. [Troubleshooting instructions](Troubleshooting-Instructions) :bug: :hammer:
 
 1. [Progress Logs](Progress-Logs) (Details about the file format of the logs.)
-
-1. [How to Setup the Remote Part Automatically Using the Helper Script](How-to-Setup-the-Remote-Part-Automatically-Using-the-Helper-Script) 🪄 
