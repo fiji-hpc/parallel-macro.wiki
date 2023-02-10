@@ -23,7 +23,7 @@ Please [tell us here](https://github.com/fiji-hpc/parallel-macro/issues) or on t
 ***
 # The Short Guide
 
-The HPC Workflow Manager suite consists of a GUI-enabled local Fiji client, and of a Fiji, tailored with the Parallel Macro and OpenMPI Ops, available on the remote side. The guide starts by setting up the server/cluster side first.
+The HPC Workflow Manager suite consists of a GUI-enabled local Fiji client, and of a Fiji, tailored with the Parallel Macro and OpenMPI Ops, installed on the remote side. The guide starts by setting up the server/cluster side first.
 
 ## Remote cluster
 *Choose exactly one of the options, or none if you're already set up.*
