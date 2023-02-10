@@ -1,0 +1,1 @@
+You can download a pre-made VirtualBox HPC Cluster appliance here. For all three nodes of the appliance the username is fiji and the password is 12345678, use the existing MAC addresses to avoid manual network configuration (during the import to your VirtualBox installation). Once you have set up a functional virtual cluster, you can go through the worksheets of the short guide.
